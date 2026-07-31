@@ -1,0 +1,18 @@
+
+Final full-mouth Figure 3A triangle-scatter generated.
+========================================================================
+Spearman relationship across 12 replicates: rho=0.5639, p=0.056167
+Pearson relationship across 12 replicates: r=0.3776, p=0.226194
+
+Strategy summaries:
+Random          25.83 ± 13.76%    1.573 ± 0.192 Å
+MSM–RMSD        35.95 ± 20.72%    1.878 ± 0.093 Å
+AL+RL           26.00 ±  9.88%    1.901 ± 0.154 Å
+Deep Adaptive   23.56 ± 10.59%    1.686 ± 0.052 Å
+
+Outputs:
+/mnt/d/cypx/paper/figure3_fixed_grid_fullmouth/final_v4/Figure3A_triangle_scatter.png
+/mnt/d/cypx/paper/figure3_fixed_grid_fullmouth/final_v4/Figure3A_triangle_scatter.svg
+/mnt/d/cypx/paper/figure3_fixed_grid_fullmouth/final_v4/Figure3A_triangle_scatter.pdf
+/mnt/d/cypx/paper/figure3_fixed_grid_fullmouth/final_v4/Figure3A_triangle_data.csv
+/mnt/d/cypx/paper/figure3_fixed_grid_fullmouth/final_v4/Figure3A_triangle_summary.txt

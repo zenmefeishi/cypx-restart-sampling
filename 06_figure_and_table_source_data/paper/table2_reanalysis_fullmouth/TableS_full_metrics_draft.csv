@@ -1,0 +1,5 @@
+Strategy,"Final fixed-grid coverage (%), mean ± SD","Final fixed-grid coverage (%), median [range]","Final fixed-grid coverage (%), CV (%)","Robust sparse-state filling (%), mean ± SD","Robust sparse-state filling (%), median [range]","Robust sparse-state filling (%), CV (%)","Mean cycle-wise minimum restart Cα RMSD (Å), mean ± SD","Mean cycle-wise minimum restart Cα RMSD (Å), median [range]","Mean cycle-wise minimum restart Cα RMSD (Å), CV (%)"
+Random,37.76 ± 9.56,35.802 [29.321–48.148],25.33,25.83 ± 13.76,20.942 [15.183–41.361],53.26,1.573 ± 0.192,1.575 [1.381–1.764],12.17
+MSM–RMSD,44.03 ± 14.56,36.728 [34.568–60.802],33.07,35.95 ± 20.72,26.702 [21.466–59.686],57.64,1.878 ± 0.093,1.826 [1.822–1.986],4.98
+AL+RL,36.63 ± 5.74,37.346 [30.556–41.975],15.68,26.00 ± 9.88,28.272 [15.183–34.555],38.01,1.901 ± 0.154,1.956 [1.727–2.021],8.12
+Deep Adaptive,36.73 ± 5.63,33.951 [33.025–43.210],15.33,23.56 ± 10.59,19.372 [15.707–35.602],44.94,1.686 ± 0.052,1.708 [1.627–1.723],3.06

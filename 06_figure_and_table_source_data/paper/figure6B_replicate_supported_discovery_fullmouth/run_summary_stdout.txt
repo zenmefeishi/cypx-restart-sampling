@@ -1,0 +1,35 @@
+
+Building Figure 6B: replicate-supported discovery of baseline-sparse states
+====================================================================================
+Eligible baseline-sparse cells: 191
+[STRATEGY] Random
+  rep1: random; restart frames=40020; robust cells=78
+  rep2: random1; restart frames=40020; robust cells=92
+  rep3: random2; restart frames=40020; robust cells=131
+[STRATEGY] MSM–RMSD
+  rep1: test1; restart frames=40020; robust cells=167
+  rep2: test1_1; restart frames=40020; robust cells=94
+  rep3: test1_2; restart frames=40020; robust cells=104
+[STRATEGY] AL+RL
+  rep1: test2_AL_RL; restart frames=40020; robust cells=118
+  rep2: test2_AL_RL_rep2; restart frames=40020; robust cells=106
+  rep3: test2_AL_RL_rep3; restart frames=40020; robust cells=82
+[STRATEGY] Deep Adaptive
+  rep1: test3_Deep_Adaptive; restart frames=40020; robust cells=89
+  rep2: test3_Deep_Adaptive_1; restart frames=40020; robust cells=111
+  rep3: test3_Deep_Adaptive_2; restart frames=40020; robust cells=81
+Shared baseline FEL contours: loaded
+
+Figure 6B generated.
+Random-unseen eligible cells: 150
+MSM–RMSD strict Random-unseen supported cells: 22
+AL+RL strict Random-unseen supported cells: 15
+Deep Adaptive strict Random-unseen supported cells: 11
+
+Outputs:
+/mnt/d/cypx/paper/figure6B_replicate_supported_discovery_fullmouth/Figure6B_replicate_supported_discovery_fullmouth.png
+/mnt/d/cypx/paper/figure6B_replicate_supported_discovery_fullmouth/Figure6B_replicate_supported_discovery_fullmouth.svg
+/mnt/d/cypx/paper/figure6B_replicate_supported_discovery_fullmouth/Figure6B_replicate_supported_discovery_fullmouth.pdf
+/mnt/d/cypx/paper/figure6B_replicate_supported_discovery_fullmouth/Figure6B_cell_support_fullmouth.csv
+/mnt/d/cypx/paper/figure6B_replicate_supported_discovery_fullmouth/Figure6B_strategy_summary_fullmouth.csv
+/mnt/d/cypx/paper/figure6B_replicate_supported_discovery_fullmouth/Figure6B_summary_fullmouth.txt

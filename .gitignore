@@ -1,0 +1,38 @@
+# Raw molecular-dynamics trajectories
+*.trr
+*.xtc
+
+# GROMACS runtime and restart files
+*.cpt
+*.edr
+*.tpr
+*.prev
+
+# Large intermediate arrays
+*.mmap
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary and backup files
+*.bak
+*.lock
+*~
+*_backup*
+*_old*
+*_wrong*
+bad_*/
+
+# Trajectory-offset caches
+.*_offsets.npz
+.*_offsets.lock
+
+# CAVER intermediate work
+**/caver_work/
+**/caver_batches/
+
+# Operating-system files
+.DS_Store
+Thumbs.db

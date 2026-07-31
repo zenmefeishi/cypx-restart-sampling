@@ -1,0 +1,51 @@
+[OK] Random         rep1: frames=50021, out-grid=0.0000%
+[OK] Random         rep2: frames=50021, out-grid=0.0000%
+[OK] Random         rep3: frames=50021, out-grid=0.0320%
+[OK] MSM–RMSD       rep1: frames=50021, out-grid=0.3658%
+[OK] MSM–RMSD       rep2: frames=50021, out-grid=0.0140%
+[OK] MSM–RMSD       rep3: frames=50021, out-grid=0.1279%
+[OK] AL+RL          rep1: frames=50021, out-grid=0.0100%
+[OK] AL+RL          rep2: frames=50021, out-grid=0.1999%
+[OK] AL+RL          rep3: frames=50021, out-grid=0.0000%
+[OK] Deep Adaptive  rep1: frames=50021, out-grid=0.0000%
+[OK] Deep Adaptive  rep2: frames=50021, out-grid=0.5618%
+[OK] Deep Adaptive  rep3: frames=50021, out-grid=0.0000%
+
+Final Figure 2: three-replicate mean 65 x 65 sampling landscapes
+================================================================================
+CV source: /mnt/d/cypx/_figure3_cv_cache_fullmouth_55_90
+Shared baseline FEL: /mnt/d/cypx/paper/figure2_fixed_grid_occupancy_fel/baseline/Shared_baseline_FEL.npz
+Common physical range: d_mouth=24.0-34.0 Å; d_cover=21.0-29.0 Å
+Histogram grid: 65 x 65
+Minimum raw bin count: 2
+Gaussian smoothing sigma: 1.6 bins
+Support mask threshold: 0.04
+Replicate handling: each replicate was normalized independently; three replicate probability maps were then averaged with equal weight.
+Colored field: relative -kBT ln(Pmean/Pmean,max), not an equilibrium free-energy estimate.
+Dashed gray contours: shared continuous-baseline FEL at 2, 4, 6, and 8 kJ/mol.
+
+Separate panel outputs:
+  Random:
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2A_Random.png
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2A_Random.svg
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2A_Random.pdf
+  MSM–RMSD:
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2B_MSM_RMSD.png
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2B_MSM_RMSD.svg
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2B_MSM_RMSD.pdf
+  AL+RL:
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2C_AL_RL.png
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2C_AL_RL.svg
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2C_AL_RL.pdf
+  Deep Adaptive:
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2D_Deep_Adaptive.png
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2D_Deep_Adaptive.svg
+    /mnt/d/cypx/paper/figure2_final_65x65/Figure2D_Deep_Adaptive.pdf
+
+Composite output:
+  /mnt/d/cypx/paper/figure2_final_65x65/Figure2_final_65x65_composite.png
+  /mnt/d/cypx/paper/figure2_final_65x65/Figure2_final_65x65_composite.svg
+  /mnt/d/cypx/paper/figure2_final_65x65/Figure2_final_65x65_composite.pdf
+
+Numeric grids: /mnt/d/cypx/paper/figure2_final_65x65/Figure2_final_65x65_numeric_grids.npz
+Run metadata: /mnt/d/cypx/paper/figure2_final_65x65/Figure2_final_65x65_run_metadata.csv

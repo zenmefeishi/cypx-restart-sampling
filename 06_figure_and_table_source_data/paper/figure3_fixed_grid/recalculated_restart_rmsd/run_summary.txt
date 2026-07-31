@@ -1,0 +1,23 @@
+
+Restart RMSD recalculation completed.
+============================================================================
+Random         0.1573 ± 0.0192 nm
+MSM–RMSD       0.1878 ± 0.0093 nm
+AL+RL          0.1901 ± 0.0154 nm
+Deep Adaptive  0.1686 ± 0.0052 nm
+
+Kruskal-Wallis: H=7.4615, p=0.058555
+
+Raw PBC breaks corrected: 595
+Residual breaks after unwrapping: 0
+Global min-RMSD range: 0.0000–0.3924 nm
+Values >1.0 nm: 0
+
+Outputs:
+paper/figure3_fixed_grid/recalculated_restart_rmsd/restart_rmsd_per_cycle.csv
+paper/figure3_fixed_grid/recalculated_restart_rmsd/restart_rmsd_per_replicate.csv
+paper/figure3_fixed_grid/recalculated_restart_rmsd/restart_rmsd_strategy_summary.csv
+paper/figure3_fixed_grid/recalculated_restart_rmsd/restart_rmsd_statistics.txt
+paper/figure3_fixed_grid/recalculated_restart_rmsd/restart_rmsd_qc.txt
+paper/figure3_fixed_grid/recalculated_restart_rmsd/Figure3_restart_RMSD_draft.png
+paper/figure3_fixed_grid/recalculated_restart_rmsd/FigureS_restart_RMSD_by_cycle.png

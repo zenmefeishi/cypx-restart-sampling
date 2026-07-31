@@ -1,0 +1,16 @@
+
+Final full-mouth Figure 4 panels generated.
+========================================================================
+/mnt/d/cypx/paper/figure4_fixed_grid_fullmouth/final/Figure4A_fixedgrid_coverage.png
+/mnt/d/cypx/paper/figure4_fixed_grid_fullmouth/final/Figure4B_checkpoint_points.png
+/mnt/d/cypx/paper/figure4_fixed_grid_fullmouth/final/FigureS_fixedgrid_robust_coverage.png
+/mnt/d/cypx/paper/figure4_fixed_grid_fullmouth/final/Figure4B_checkpoint_summary.csv
+
+Formatting settings:
+  Axis-title font size: 18
+  Tick-label font size: 15
+  Legend font size: 15
+  Category font size: 15
+  Grid lines: horizontal only
+  Grid alpha: 0.14
+  Automatic panel letters: disabled

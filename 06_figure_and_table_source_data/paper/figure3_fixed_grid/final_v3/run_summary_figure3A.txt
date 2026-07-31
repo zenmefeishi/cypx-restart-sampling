@@ -1,0 +1,18 @@
+
+Final Figure 3A triangle-scatter generated.
+========================================================================
+Spearman relationship across 12 replicates: rho=0.5324, p=0.074756
+Pearson relationship across 12 replicates: r=0.4161, p=0.178546
+
+Strategy summaries:
+Random          25.56 ± 13.33%    1.573 ± 0.192 Å
+MSM–RMSD        36.61 ± 19.08%    1.878 ± 0.093 Å
+AL+RL           27.81 ± 10.87%    1.901 ± 0.154 Å
+Deep Adaptive   25.39 ± 12.18%    1.686 ± 0.052 Å
+
+Outputs:
+paper/figure3_fixed_grid/final_v3/Figure3A_triangle_scatter.png
+paper/figure3_fixed_grid/final_v3/Figure3A_triangle_scatter.svg
+paper/figure3_fixed_grid/final_v3/Figure3A_triangle_scatter.pdf
+paper/figure3_fixed_grid/final_v3/Figure3A_triangle_data.csv
+paper/figure3_fixed_grid/final_v3/Figure3A_triangle_summary.txt

@@ -1,0 +1,49 @@
+[INFO] Starting final Figure 7A distribution workflow.
+[INFO] MSM–RMSD-specific: selected 31 frames from 3 contributing runs.
+[INFO] AL+RL-specific: selected 16 frames from 3 contributing runs.
+[INFO] Deep-Adaptive-specific: selected 80 frames from 3 contributing runs.
+[INFO] Shared by all three: selected 240 frames from 9 contributing runs.
+[INFO] Baseline TPR: /mnt/d/cypx/random/p0_1us.tpr
+[INFO] Baseline trajectory: /mnt/d/cypx/random/p0_1us.trr
+[INFO] Aligned baseline frames: 1000
+[INFO] Aligned baseline frames: 2000
+[INFO] Aligned baseline frames: 3000
+[INFO] Aligned baseline frames: 4000
+[INFO] Aligned baseline frames: 5000
+[INFO] Aligned baseline frames: 6000
+[INFO] Aligned baseline frames: 7000
+[INFO] Aligned baseline frames: 8000
+[INFO] Aligned baseline frames: 9000
+[INFO] Aligned baseline frames: 10000
+[INFO] Saved aligned baseline cache:
+/mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_aligned_baseline_cache_fullmouth.npz
+[INFO] Loaded aligned rare-state coordinates: MSM–RMSD-specific, n=31
+[INFO] Loaded aligned rare-state coordinates: AL+RL-specific, n=16
+[INFO] Loaded aligned rare-state coordinates: Deep-Adaptive-specific, n=80
+[INFO] Loaded aligned rare-state coordinates: Shared by all three, n=240
+[WARNING] Cα residue numbers differ for /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/structures/MSM_RMSD_specific.pdb; continuing because the Cα count and residue-name order are checked independently.
+[WARNING] Cα residue numbers differ for /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/structures/AL_RL_specific.pdb; continuing because the Cα count and residue-name order are checked independently.
+[WARNING] Cα residue numbers differ for /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/structures/Deep_Adaptive_specific.pdb; continuing because the Cα count and residue-name order are checked independently.
+[WARNING] Cα residue numbers differ for /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/structures/All_three_shared.pdb; continuing because the Cα count and residue-name order are checked independently.
+
+Figure 7A completed.
+==========================================================================================
+Baseline internal control: n=300; median=1.0431 Å; IQR=0.9779–1.1340 Å
+MSM–RMSD-specific: n=31; median=2.3458 Å; IQR=2.1975–2.5570 Å
+  Figure 6D representative: 2.2163 Å
+AL+RL-specific: n=16; median=2.2847 Å; IQR=2.1929–2.4353 Å
+  Figure 6D representative: 2.2008 Å
+Deep-Adaptive-specific: n=80; median=1.8498 Å; IQR=1.7362–2.0006 Å
+  Figure 6D representative: 1.8532 Å
+Shared by all three: n=240; median=1.8188 Å; IQR=1.6657–1.9778 Å
+  Figure 6D representative: 1.6022 Å
+
+Outputs:
+/mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_nearest_baseline_rmsd_values_fullmouth.csv
+/mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_selected_trajectory_frames_fullmouth.csv
+/mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_nearest_baseline_rmsd_summary_fullmouth.csv
+/mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_summary_fullmouth.txt
+/mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_nearest_baseline_rmsd_distribution_fullmouth.png
+/mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_nearest_baseline_rmsd_distribution_fullmouth.svg
+/mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_nearest_baseline_rmsd_distribution_fullmouth.pdf
+/mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_aligned_baseline_cache_fullmouth.npz

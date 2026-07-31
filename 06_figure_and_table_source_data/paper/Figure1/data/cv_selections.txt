@@ -1,0 +1,2 @@
+FES_MOUTH_SEL=cog of ((resnr 55 to 71 or resnr 87 to 90) and name CA) plus cog of (resnr 198 to 203 and name CA)
+FES_COVER_SEL=cog of (resnr 198 to 203 and name CA) plus (resname HEME and name FE)

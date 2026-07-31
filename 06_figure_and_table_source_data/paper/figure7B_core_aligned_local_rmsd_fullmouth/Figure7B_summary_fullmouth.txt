@@ -1,0 +1,39 @@
+Figure 7B summary: core-aligned local gating-region RMSD
+======================================================================================
+
+All structures were aligned using protein Cα atoms excluding residues 55–90 and 198–203. Local mouth and FG-cover RMSDs were then calculated without local re-fitting.
+
+Baseline internal-control median mouth RMSD: 0.7631 Å
+Baseline internal-control median FG-cover RMSD: 0.2788 Å
+
+Mouth residues 55–90
+--------------------
+Baseline internal control: n=300; median=0.7631 Å; IQR=0.6766–0.8676 Å
+MSM–RMSD-specific: n=31; median=1.9162 Å; IQR=1.7493–2.1008 Å
+AL+RL-specific: n=16; median=1.9248 Å; IQR=1.6110–2.3018 Å
+Deep-Adaptive-specific: n=80; median=2.0798 Å; IQR=1.8392–2.4775 Å
+Shared by all three: n=240; median=1.9693 Å; IQR=1.7057–2.1972 Å
+
+FG cover residues 198–203
+-------------------------
+Baseline internal control: n=300; median=0.2788 Å; IQR=0.2374–0.3212 Å
+MSM–RMSD-specific: n=31; median=0.9494 Å; IQR=0.6828–1.1649 Å
+AL+RL-specific: n=16; median=0.4354 Å; IQR=0.3535–0.5542 Å
+Deep-Adaptive-specific: n=80; median=0.3566 Å; IQR=0.2903–0.4483 Å
+Shared by all three: n=240; median=0.3294 Å; IQR=0.2705–0.4430 Å
+
+Figure 6D representative structures
+------------------------------------
+MSM–RMSD-specific: mouth=1.8255 Å; FG cover=1.1668 Å
+AL+RL-specific: mouth=1.6308 Å; FG cover=0.3663 Å
+Deep-Adaptive-specific: mouth=2.2848 Å; FG cover=0.5212 Å
+Shared by all three: mouth=2.0468 Å; FG cover=0.3512 Å
+
+Interpretation caution:
+The displayed n values are trajectory-frame counts, not independent experimental replicates. The distributions are descriptive ensemble comparisons. Any inferential test should use replicate-, cycle-, or block-level resampling.
+
+Figure outputs:
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_core_aligned_local_rmsd_fullmouth.png
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_core_aligned_local_rmsd_fullmouth.svg
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_core_aligned_local_rmsd_fullmouth.pdf
+

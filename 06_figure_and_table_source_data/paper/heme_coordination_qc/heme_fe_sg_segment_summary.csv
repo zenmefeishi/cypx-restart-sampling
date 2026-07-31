@@ -1,0 +1,2 @@
+strategy,run_name,segment,topology,trajectory,n_frames_scanned,stride,time_start_ps,time_end_ps,mean_A,median_A,sd_A,min_A,p05_A,p95_A,max_A,fraction_gt_3A,fraction_gt_4A,diagnostic_class
+Baseline,shared_baseline,p0_1us,/mnt/d/cypx/p0_1us.tpr,/mnt/d/cypx/p0_1us.xtc,10001,1,0.0,1000000.0,5.218845744270508,5.367624404780988,0.9360425284668294,2.0869354668482933,2.7315411112632026,6.3411425011846845,8.87040718143748,0.9341065893410659,0.9019098090190981,likely_unstable

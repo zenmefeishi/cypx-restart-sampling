@@ -1,0 +1,241 @@
+strategy,run,replicate,cycle,tpr,xtc,sampled_frames
+Random,random,1,1,/mnt/d/cypx/random/c01_0p2us.tpr,/mnt/d/cypx/random/c01_0p2us.xtc,201
+Random,random,1,2,/mnt/d/cypx/random/c02_0p2us.tpr,/mnt/d/cypx/random/c02_0p2us.xtc,201
+Random,random,1,3,/mnt/d/cypx/random/c03_0p2us.tpr,/mnt/d/cypx/random/c03_0p2us.xtc,201
+Random,random,1,4,/mnt/d/cypx/random/c04_0p2us.tpr,/mnt/d/cypx/random/c04_0p2us.xtc,201
+Random,random,1,5,/mnt/d/cypx/random/c05_0p2us.tpr,/mnt/d/cypx/random/c05_0p2us.xtc,201
+Random,random,1,6,/mnt/d/cypx/random/c06_0p2us.tpr,/mnt/d/cypx/random/c06_0p2us.xtc,201
+Random,random,1,7,/mnt/d/cypx/random/c07_0p2us.tpr,/mnt/d/cypx/random/c07_0p2us.xtc,201
+Random,random,1,8,/mnt/d/cypx/random/c08_0p2us.tpr,/mnt/d/cypx/random/c08_0p2us.xtc,201
+Random,random,1,9,/mnt/d/cypx/random/c09_0p2us.tpr,/mnt/d/cypx/random/c09_0p2us.xtc,201
+Random,random,1,10,/mnt/d/cypx/random/c10_0p2us.tpr,/mnt/d/cypx/random/c10_0p2us.xtc,201
+Random,random,1,11,/mnt/d/cypx/random/c11_0p2us.tpr,/mnt/d/cypx/random/c11_0p2us.xtc,201
+Random,random,1,12,/mnt/d/cypx/random/c12_0p2us.tpr,/mnt/d/cypx/random/c12_0p2us.xtc,201
+Random,random,1,13,/mnt/d/cypx/random/c13_0p2us.tpr,/mnt/d/cypx/random/c13_0p2us.xtc,201
+Random,random,1,14,/mnt/d/cypx/random/c14_0p2us.tpr,/mnt/d/cypx/random/c14_0p2us.xtc,201
+Random,random,1,15,/mnt/d/cypx/random/c15_0p2us.tpr,/mnt/d/cypx/random/c15_0p2us.xtc,201
+Random,random,1,16,/mnt/d/cypx/random/c16_0p2us.tpr,/mnt/d/cypx/random/c16_0p2us.xtc,201
+Random,random,1,17,/mnt/d/cypx/random/c17_0p2us.tpr,/mnt/d/cypx/random/c17_0p2us.xtc,201
+Random,random,1,18,/mnt/d/cypx/random/c18_0p2us.tpr,/mnt/d/cypx/random/c18_0p2us.xtc,201
+Random,random,1,19,/mnt/d/cypx/random/c19_0p2us.tpr,/mnt/d/cypx/random/c19_0p2us.xtc,201
+Random,random,1,20,/mnt/d/cypx/random/c20_0p2us.tpr,/mnt/d/cypx/random/c20_0p2us.xtc,201
+Random,random1,2,1,/mnt/d/cypx/random1/c01_0p2us.tpr,/mnt/d/cypx/random1/c01_0p2us.xtc,201
+Random,random1,2,2,/mnt/d/cypx/random1/c02_0p2us.tpr,/mnt/d/cypx/random1/c02_0p2us.xtc,201
+Random,random1,2,3,/mnt/d/cypx/random1/c03_0p2us.tpr,/mnt/d/cypx/random1/c03_0p2us.xtc,201
+Random,random1,2,4,/mnt/d/cypx/random1/c04_0p2us.tpr,/mnt/d/cypx/random1/c04_0p2us.xtc,201
+Random,random1,2,5,/mnt/d/cypx/random1/c05_0p2us.tpr,/mnt/d/cypx/random1/c05_0p2us.xtc,201
+Random,random1,2,6,/mnt/d/cypx/random1/c06_0p2us.tpr,/mnt/d/cypx/random1/c06_0p2us.xtc,201
+Random,random1,2,7,/mnt/d/cypx/random1/c07_0p2us.tpr,/mnt/d/cypx/random1/c07_0p2us.xtc,201
+Random,random1,2,8,/mnt/d/cypx/random1/c08_0p2us.tpr,/mnt/d/cypx/random1/c08_0p2us.xtc,201
+Random,random1,2,9,/mnt/d/cypx/random1/c09_0p2us.tpr,/mnt/d/cypx/random1/c09_0p2us.xtc,201
+Random,random1,2,10,/mnt/d/cypx/random1/c10_0p2us.tpr,/mnt/d/cypx/random1/c10_0p2us.xtc,201
+Random,random1,2,11,/mnt/d/cypx/random1/c11_0p2us.tpr,/mnt/d/cypx/random1/c11_0p2us.xtc,201
+Random,random1,2,12,/mnt/d/cypx/random1/c12_0p2us.tpr,/mnt/d/cypx/random1/c12_0p2us.xtc,201
+Random,random1,2,13,/mnt/d/cypx/random1/c13_0p2us.tpr,/mnt/d/cypx/random1/c13_0p2us.xtc,201
+Random,random1,2,14,/mnt/d/cypx/random1/c14_0p2us.tpr,/mnt/d/cypx/random1/c14_0p2us.xtc,201
+Random,random1,2,15,/mnt/d/cypx/random1/c15_0p2us.tpr,/mnt/d/cypx/random1/c15_0p2us.xtc,201
+Random,random1,2,16,/mnt/d/cypx/random1/c16_0p2us.tpr,/mnt/d/cypx/random1/c16_0p2us.xtc,201
+Random,random1,2,17,/mnt/d/cypx/random1/c17_0p2us.tpr,/mnt/d/cypx/random1/c17_0p2us.xtc,201
+Random,random1,2,18,/mnt/d/cypx/random1/c18_0p2us.tpr,/mnt/d/cypx/random1/c18_0p2us.xtc,201
+Random,random1,2,19,/mnt/d/cypx/random1/c19_0p2us.tpr,/mnt/d/cypx/random1/c19_0p2us.xtc,201
+Random,random1,2,20,/mnt/d/cypx/random1/c20_0p2us.tpr,/mnt/d/cypx/random1/c20_0p2us.xtc,201
+Random,random2,3,1,/mnt/d/cypx/random2/c01_0p2us.tpr,/mnt/d/cypx/random2/c01_0p2us.xtc,201
+Random,random2,3,2,/mnt/d/cypx/random2/c02_0p2us.tpr,/mnt/d/cypx/random2/c02_0p2us.xtc,201
+Random,random2,3,3,/mnt/d/cypx/random2/c03_0p2us.tpr,/mnt/d/cypx/random2/c03_0p2us.xtc,201
+Random,random2,3,4,/mnt/d/cypx/random2/c04_0p2us.tpr,/mnt/d/cypx/random2/c04_0p2us.xtc,201
+Random,random2,3,5,/mnt/d/cypx/random2/c05_0p2us.tpr,/mnt/d/cypx/random2/c05_0p2us.xtc,201
+Random,random2,3,6,/mnt/d/cypx/random2/c06_0p2us.tpr,/mnt/d/cypx/random2/c06_0p2us.xtc,201
+Random,random2,3,7,/mnt/d/cypx/random2/c07_0p2us.tpr,/mnt/d/cypx/random2/c07_0p2us.xtc,201
+Random,random2,3,8,/mnt/d/cypx/random2/c08_0p2us.tpr,/mnt/d/cypx/random2/c08_0p2us.xtc,201
+Random,random2,3,9,/mnt/d/cypx/random2/c09_0p2us.tpr,/mnt/d/cypx/random2/c09_0p2us.xtc,201
+Random,random2,3,10,/mnt/d/cypx/random2/c10_0p2us.tpr,/mnt/d/cypx/random2/c10_0p2us.xtc,201
+Random,random2,3,11,/mnt/d/cypx/random2/c11_0p2us.tpr,/mnt/d/cypx/random2/c11_0p2us.xtc,201
+Random,random2,3,12,/mnt/d/cypx/random2/c12_0p2us.tpr,/mnt/d/cypx/random2/c12_0p2us.xtc,201
+Random,random2,3,13,/mnt/d/cypx/random2/c13_0p2us.tpr,/mnt/d/cypx/random2/c13_0p2us.xtc,201
+Random,random2,3,14,/mnt/d/cypx/random2/c14_0p2us.tpr,/mnt/d/cypx/random2/c14_0p2us.xtc,201
+Random,random2,3,15,/mnt/d/cypx/random2/c15_0p2us.tpr,/mnt/d/cypx/random2/c15_0p2us.xtc,201
+Random,random2,3,16,/mnt/d/cypx/random2/c16_0p2us.tpr,/mnt/d/cypx/random2/c16_0p2us.xtc,201
+Random,random2,3,17,/mnt/d/cypx/random2/c17_0p2us.tpr,/mnt/d/cypx/random2/c17_0p2us.xtc,201
+Random,random2,3,18,/mnt/d/cypx/random2/c18_0p2us.tpr,/mnt/d/cypx/random2/c18_0p2us.xtc,201
+Random,random2,3,19,/mnt/d/cypx/random2/c19_0p2us.tpr,/mnt/d/cypx/random2/c19_0p2us.xtc,201
+Random,random2,3,20,/mnt/d/cypx/random2/c20_0p2us.tpr,/mnt/d/cypx/random2/c20_0p2us.xtc,201
+MSM-RMSD,test1,1,1,/mnt/d/cypx/test1/c01_0p2us.tpr,/mnt/d/cypx/test1/c01_0p2us.xtc,201
+MSM-RMSD,test1,1,2,/mnt/d/cypx/test1/c02_0p2us.tpr,/mnt/d/cypx/test1/c02_0p2us.xtc,201
+MSM-RMSD,test1,1,3,/mnt/d/cypx/test1/c03_0p2us.tpr,/mnt/d/cypx/test1/c03_0p2us.xtc,201
+MSM-RMSD,test1,1,4,/mnt/d/cypx/test1/c04_0p2us.tpr,/mnt/d/cypx/test1/c04_0p2us.xtc,201
+MSM-RMSD,test1,1,5,/mnt/d/cypx/test1/c05_0p2us.tpr,/mnt/d/cypx/test1/c05_0p2us.xtc,201
+MSM-RMSD,test1,1,6,/mnt/d/cypx/test1/c06_0p2us.tpr,/mnt/d/cypx/test1/c06_0p2us.xtc,201
+MSM-RMSD,test1,1,7,/mnt/d/cypx/test1/c07_0p2us.tpr,/mnt/d/cypx/test1/c07_0p2us.xtc,201
+MSM-RMSD,test1,1,8,/mnt/d/cypx/test1/c08_0p2us.tpr,/mnt/d/cypx/test1/c08_0p2us.xtc,201
+MSM-RMSD,test1,1,9,/mnt/d/cypx/test1/c09_0p2us.tpr,/mnt/d/cypx/test1/c09_0p2us.xtc,201
+MSM-RMSD,test1,1,10,/mnt/d/cypx/test1/c10_0p2us.tpr,/mnt/d/cypx/test1/c10_0p2us.xtc,201
+MSM-RMSD,test1,1,11,/mnt/d/cypx/test1/c11_0p2us.tpr,/mnt/d/cypx/test1/c11_0p2us.xtc,201
+MSM-RMSD,test1,1,12,/mnt/d/cypx/test1/c12_0p2us.tpr,/mnt/d/cypx/test1/c12_0p2us.xtc,201
+MSM-RMSD,test1,1,13,/mnt/d/cypx/test1/c13_0p2us.tpr,/mnt/d/cypx/test1/c13_0p2us.xtc,201
+MSM-RMSD,test1,1,14,/mnt/d/cypx/test1/c14_0p2us.tpr,/mnt/d/cypx/test1/c14_0p2us.xtc,201
+MSM-RMSD,test1,1,15,/mnt/d/cypx/test1/c15_0p2us.tpr,/mnt/d/cypx/test1/c15_0p2us.xtc,201
+MSM-RMSD,test1,1,16,/mnt/d/cypx/test1/c16_0p2us.tpr,/mnt/d/cypx/test1/c16_0p2us.xtc,201
+MSM-RMSD,test1,1,17,/mnt/d/cypx/test1/c17_0p2us.tpr,/mnt/d/cypx/test1/c17_0p2us.xtc,201
+MSM-RMSD,test1,1,18,/mnt/d/cypx/test1/c18_0p2us.tpr,/mnt/d/cypx/test1/c18_0p2us.xtc,201
+MSM-RMSD,test1,1,19,/mnt/d/cypx/test1/c19_0p2us.tpr,/mnt/d/cypx/test1/c19_0p2us.xtc,201
+MSM-RMSD,test1,1,20,/mnt/d/cypx/test1/c20_0p2us.tpr,/mnt/d/cypx/test1/c20_0p2us.xtc,201
+MSM-RMSD,test1_1,2,1,/mnt/d/cypx/test1_1/c01_0p2us.tpr,/mnt/d/cypx/test1_1/c01_0p2us.xtc,201
+MSM-RMSD,test1_1,2,2,/mnt/d/cypx/test1_1/c02_0p2us.tpr,/mnt/d/cypx/test1_1/c02_0p2us.xtc,201
+MSM-RMSD,test1_1,2,3,/mnt/d/cypx/test1_1/c03_0p2us.tpr,/mnt/d/cypx/test1_1/c03_0p2us.xtc,201
+MSM-RMSD,test1_1,2,4,/mnt/d/cypx/test1_1/c04_0p2us.tpr,/mnt/d/cypx/test1_1/c04_0p2us.xtc,201
+MSM-RMSD,test1_1,2,5,/mnt/d/cypx/test1_1/c05_0p2us.tpr,/mnt/d/cypx/test1_1/c05_0p2us.xtc,201
+MSM-RMSD,test1_1,2,6,/mnt/d/cypx/test1_1/c06_0p2us.tpr,/mnt/d/cypx/test1_1/c06_0p2us.xtc,201
+MSM-RMSD,test1_1,2,7,/mnt/d/cypx/test1_1/c07_0p2us.tpr,/mnt/d/cypx/test1_1/c07_0p2us.xtc,201
+MSM-RMSD,test1_1,2,8,/mnt/d/cypx/test1_1/c08_0p2us.tpr,/mnt/d/cypx/test1_1/c08_0p2us.xtc,201
+MSM-RMSD,test1_1,2,9,/mnt/d/cypx/test1_1/c09_0p2us.tpr,/mnt/d/cypx/test1_1/c09_0p2us.xtc,201
+MSM-RMSD,test1_1,2,10,/mnt/d/cypx/test1_1/c10_0p2us.tpr,/mnt/d/cypx/test1_1/c10_0p2us.xtc,201
+MSM-RMSD,test1_1,2,11,/mnt/d/cypx/test1_1/c11_0p2us.tpr,/mnt/d/cypx/test1_1/c11_0p2us.xtc,201
+MSM-RMSD,test1_1,2,12,/mnt/d/cypx/test1_1/c12_0p2us.tpr,/mnt/d/cypx/test1_1/c12_0p2us.xtc,201
+MSM-RMSD,test1_1,2,13,/mnt/d/cypx/test1_1/c13_0p2us.tpr,/mnt/d/cypx/test1_1/c13_0p2us.xtc,201
+MSM-RMSD,test1_1,2,14,/mnt/d/cypx/test1_1/c14_0p2us.tpr,/mnt/d/cypx/test1_1/c14_0p2us.xtc,201
+MSM-RMSD,test1_1,2,15,/mnt/d/cypx/test1_1/c15_0p2us.tpr,/mnt/d/cypx/test1_1/c15_0p2us.xtc,201
+MSM-RMSD,test1_1,2,16,/mnt/d/cypx/test1_1/c16_0p2us.tpr,/mnt/d/cypx/test1_1/c16_0p2us.xtc,201
+MSM-RMSD,test1_1,2,17,/mnt/d/cypx/test1_1/c17_0p2us.tpr,/mnt/d/cypx/test1_1/c17_0p2us.xtc,201
+MSM-RMSD,test1_1,2,18,/mnt/d/cypx/test1_1/c18_0p2us.tpr,/mnt/d/cypx/test1_1/c18_0p2us.xtc,201
+MSM-RMSD,test1_1,2,19,/mnt/d/cypx/test1_1/c19_0p2us.tpr,/mnt/d/cypx/test1_1/c19_0p2us.xtc,201
+MSM-RMSD,test1_1,2,20,/mnt/d/cypx/test1_1/c20_0p2us.tpr,/mnt/d/cypx/test1_1/c20_0p2us.xtc,201
+MSM-RMSD,test1_2,3,1,/mnt/d/cypx/test1_2/c01_0p2us.tpr,/mnt/d/cypx/test1_2/c01_0p2us.xtc,201
+MSM-RMSD,test1_2,3,2,/mnt/d/cypx/test1_2/c02_0p2us.tpr,/mnt/d/cypx/test1_2/c02_0p2us.xtc,201
+MSM-RMSD,test1_2,3,3,/mnt/d/cypx/test1_2/c03_0p2us.tpr,/mnt/d/cypx/test1_2/c03_0p2us.xtc,201
+MSM-RMSD,test1_2,3,4,/mnt/d/cypx/test1_2/c04_0p2us.tpr,/mnt/d/cypx/test1_2/c04_0p2us.xtc,201
+MSM-RMSD,test1_2,3,5,/mnt/d/cypx/test1_2/c05_0p2us.tpr,/mnt/d/cypx/test1_2/c05_0p2us.xtc,201
+MSM-RMSD,test1_2,3,6,/mnt/d/cypx/test1_2/c06_0p2us.tpr,/mnt/d/cypx/test1_2/c06_0p2us.xtc,201
+MSM-RMSD,test1_2,3,7,/mnt/d/cypx/test1_2/c07_0p2us.tpr,/mnt/d/cypx/test1_2/c07_0p2us.xtc,201
+MSM-RMSD,test1_2,3,8,/mnt/d/cypx/test1_2/c08_0p2us.tpr,/mnt/d/cypx/test1_2/c08_0p2us.xtc,201
+MSM-RMSD,test1_2,3,9,/mnt/d/cypx/test1_2/c09_0p2us.tpr,/mnt/d/cypx/test1_2/c09_0p2us.xtc,201
+MSM-RMSD,test1_2,3,10,/mnt/d/cypx/test1_2/c10_0p2us.tpr,/mnt/d/cypx/test1_2/c10_0p2us.xtc,201
+MSM-RMSD,test1_2,3,11,/mnt/d/cypx/test1_2/c11_0p2us.tpr,/mnt/d/cypx/test1_2/c11_0p2us.xtc,201
+MSM-RMSD,test1_2,3,12,/mnt/d/cypx/test1_2/c12_0p2us.tpr,/mnt/d/cypx/test1_2/c12_0p2us.xtc,201
+MSM-RMSD,test1_2,3,13,/mnt/d/cypx/test1_2/c13_0p2us.tpr,/mnt/d/cypx/test1_2/c13_0p2us.xtc,201
+MSM-RMSD,test1_2,3,14,/mnt/d/cypx/test1_2/c14_0p2us.tpr,/mnt/d/cypx/test1_2/c14_0p2us.xtc,201
+MSM-RMSD,test1_2,3,15,/mnt/d/cypx/test1_2/c15_0p2us.tpr,/mnt/d/cypx/test1_2/c15_0p2us.xtc,201
+MSM-RMSD,test1_2,3,16,/mnt/d/cypx/test1_2/c16_0p2us.tpr,/mnt/d/cypx/test1_2/c16_0p2us.xtc,201
+MSM-RMSD,test1_2,3,17,/mnt/d/cypx/test1_2/c17_0p2us.tpr,/mnt/d/cypx/test1_2/c17_0p2us.xtc,201
+MSM-RMSD,test1_2,3,18,/mnt/d/cypx/test1_2/c18_0p2us.tpr,/mnt/d/cypx/test1_2/c18_0p2us.xtc,201
+MSM-RMSD,test1_2,3,19,/mnt/d/cypx/test1_2/c19_0p2us.tpr,/mnt/d/cypx/test1_2/c19_0p2us.xtc,201
+MSM-RMSD,test1_2,3,20,/mnt/d/cypx/test1_2/c20_0p2us.tpr,/mnt/d/cypx/test1_2/c20_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,1,/mnt/d/cypx/test2_AL_RL/c01_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c01_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,2,/mnt/d/cypx/test2_AL_RL/c02_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c02_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,3,/mnt/d/cypx/test2_AL_RL/c03_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c03_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,4,/mnt/d/cypx/test2_AL_RL/c04_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c04_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,5,/mnt/d/cypx/test2_AL_RL/c05_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c05_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,6,/mnt/d/cypx/test2_AL_RL/c06_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c06_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,7,/mnt/d/cypx/test2_AL_RL/c07_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c07_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,8,/mnt/d/cypx/test2_AL_RL/c08_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c08_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,9,/mnt/d/cypx/test2_AL_RL/c09_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c09_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,10,/mnt/d/cypx/test2_AL_RL/c10_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c10_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,11,/mnt/d/cypx/test2_AL_RL/c11_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c11_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,12,/mnt/d/cypx/test2_AL_RL/c12_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c12_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,13,/mnt/d/cypx/test2_AL_RL/c13_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c13_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,14,/mnt/d/cypx/test2_AL_RL/c14_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c14_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,15,/mnt/d/cypx/test2_AL_RL/c15_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c15_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,16,/mnt/d/cypx/test2_AL_RL/c16_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c16_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,17,/mnt/d/cypx/test2_AL_RL/c17_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c17_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,18,/mnt/d/cypx/test2_AL_RL/c18_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c18_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,19,/mnt/d/cypx/test2_AL_RL/c19_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c19_0p2us.xtc,201
+AL+RL,test2_AL_RL,1,20,/mnt/d/cypx/test2_AL_RL/c20_0p2us.tpr,/mnt/d/cypx/test2_AL_RL/c20_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,1,/mnt/d/cypx/test2_AL_RL_rep2/c01_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c01_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,2,/mnt/d/cypx/test2_AL_RL_rep2/c02_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c02_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,3,/mnt/d/cypx/test2_AL_RL_rep2/c03_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c03_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,4,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,5,/mnt/d/cypx/test2_AL_RL_rep2/c05_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c05_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,6,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,7,/mnt/d/cypx/test2_AL_RL_rep2/c07_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c07_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,8,/mnt/d/cypx/test2_AL_RL_rep2/c08_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c08_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,9,/mnt/d/cypx/test2_AL_RL_rep2/c09_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c09_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,10,/mnt/d/cypx/test2_AL_RL_rep2/c10_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c10_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,11,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,12,/mnt/d/cypx/test2_AL_RL_rep2/c12_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c12_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,13,/mnt/d/cypx/test2_AL_RL_rep2/c13_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c13_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,14,/mnt/d/cypx/test2_AL_RL_rep2/c14_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c14_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,15,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,16,/mnt/d/cypx/test2_AL_RL_rep2/c16_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c16_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,17,/mnt/d/cypx/test2_AL_RL_rep2/c17_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c17_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,18,/mnt/d/cypx/test2_AL_RL_rep2/c18_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c18_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,19,/mnt/d/cypx/test2_AL_RL_rep2/c19_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c19_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep2,2,20,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,1,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,2,/mnt/d/cypx/test2_AL_RL_rep3/c02_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c02_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,3,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,4,/mnt/d/cypx/test2_AL_RL_rep3/c04_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c04_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,5,/mnt/d/cypx/test2_AL_RL_rep3/c05_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c05_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,6,/mnt/d/cypx/test2_AL_RL_rep3/c06_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c06_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,7,/mnt/d/cypx/test2_AL_RL_rep3/c07_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c07_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,8,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,9,/mnt/d/cypx/test2_AL_RL_rep3/c09_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c09_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,10,/mnt/d/cypx/test2_AL_RL_rep3/c10_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c10_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,11,/mnt/d/cypx/test2_AL_RL_rep3/c11_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c11_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,12,/mnt/d/cypx/test2_AL_RL_rep3/c12_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c12_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,13,/mnt/d/cypx/test2_AL_RL_rep3/c13_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c13_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,14,/mnt/d/cypx/test2_AL_RL_rep3/c14_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c14_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,15,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,16,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,17,/mnt/d/cypx/test2_AL_RL_rep3/c17_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c17_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,18,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,19,/mnt/d/cypx/test2_AL_RL_rep3/c19_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c19_0p2us.xtc,201
+AL+RL,test2_AL_RL_rep3,3,20,/mnt/d/cypx/test2_AL_RL_rep3/c20_0p2us.tpr,/mnt/d/cypx/test2_AL_RL_rep3/c20_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,1,/mnt/d/cypx/test3_Deep_Adaptive/c01_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c01_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,2,/mnt/d/cypx/test3_Deep_Adaptive/c02_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c02_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,3,/mnt/d/cypx/test3_Deep_Adaptive/c03_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c03_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,4,/mnt/d/cypx/test3_Deep_Adaptive/c04_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c04_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,5,/mnt/d/cypx/test3_Deep_Adaptive/c05_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c05_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,6,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,7,/mnt/d/cypx/test3_Deep_Adaptive/c07_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c07_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,8,/mnt/d/cypx/test3_Deep_Adaptive/c08_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c08_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,9,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,10,/mnt/d/cypx/test3_Deep_Adaptive/c10_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c10_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,11,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,12,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,13,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,14,/mnt/d/cypx/test3_Deep_Adaptive/c14_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c14_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,15,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,16,/mnt/d/cypx/test3_Deep_Adaptive/c16_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c16_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,17,/mnt/d/cypx/test3_Deep_Adaptive/c17_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c17_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,18,/mnt/d/cypx/test3_Deep_Adaptive/c18_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c18_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,19,/mnt/d/cypx/test3_Deep_Adaptive/c19_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c19_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive,1,20,/mnt/d/cypx/test3_Deep_Adaptive/c20_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive/c20_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,1,/mnt/d/cypx/test3_Deep_Adaptive_1/c01_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c01_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,2,/mnt/d/cypx/test3_Deep_Adaptive_1/c02_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c02_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,3,/mnt/d/cypx/test3_Deep_Adaptive_1/c03_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c03_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,4,/mnt/d/cypx/test3_Deep_Adaptive_1/c04_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c04_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,5,/mnt/d/cypx/test3_Deep_Adaptive_1/c05_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c05_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,6,/mnt/d/cypx/test3_Deep_Adaptive_1/c06_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c06_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,7,/mnt/d/cypx/test3_Deep_Adaptive_1/c07_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c07_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,8,/mnt/d/cypx/test3_Deep_Adaptive_1/c08_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c08_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,9,/mnt/d/cypx/test3_Deep_Adaptive_1/c09_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c09_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,10,/mnt/d/cypx/test3_Deep_Adaptive_1/c10_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c10_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,11,/mnt/d/cypx/test3_Deep_Adaptive_1/c11_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c11_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,12,/mnt/d/cypx/test3_Deep_Adaptive_1/c12_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c12_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,13,/mnt/d/cypx/test3_Deep_Adaptive_1/c13_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c13_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,14,/mnt/d/cypx/test3_Deep_Adaptive_1/c14_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c14_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,15,/mnt/d/cypx/test3_Deep_Adaptive_1/c15_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c15_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,16,/mnt/d/cypx/test3_Deep_Adaptive_1/c16_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c16_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,17,/mnt/d/cypx/test3_Deep_Adaptive_1/c17_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c17_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,18,/mnt/d/cypx/test3_Deep_Adaptive_1/c18_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c18_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,19,/mnt/d/cypx/test3_Deep_Adaptive_1/c19_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c19_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_1,2,20,/mnt/d/cypx/test3_Deep_Adaptive_1/c20_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_1/c20_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,1,/mnt/d/cypx/test3_Deep_Adaptive_2/c01_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c01_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,2,/mnt/d/cypx/test3_Deep_Adaptive_2/c02_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c02_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,3,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,4,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,5,/mnt/d/cypx/test3_Deep_Adaptive_2/c05_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c05_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,6,/mnt/d/cypx/test3_Deep_Adaptive_2/c06_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c06_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,7,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,8,/mnt/d/cypx/test3_Deep_Adaptive_2/c08_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c08_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,9,/mnt/d/cypx/test3_Deep_Adaptive_2/c09_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c09_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,10,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,11,/mnt/d/cypx/test3_Deep_Adaptive_2/c11_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c11_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,12,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,13,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,14,/mnt/d/cypx/test3_Deep_Adaptive_2/c14_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c14_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,15,/mnt/d/cypx/test3_Deep_Adaptive_2/c15_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c15_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,16,/mnt/d/cypx/test3_Deep_Adaptive_2/c16_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c16_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,17,/mnt/d/cypx/test3_Deep_Adaptive_2/c17_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c17_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,18,/mnt/d/cypx/test3_Deep_Adaptive_2/c18_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c18_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,19,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,201
+Deep Adaptive,test3_Deep_Adaptive_2,3,20,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.tpr,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.xtc,201

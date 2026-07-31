@@ -1,0 +1,20 @@
+20: Table 1. Matched computational design and controlled variables for cross-strategy comparison of iter
+62: A multilayer perceptron f_θ : R^2 → R (two hidden layers of 64 units) is fit by minimizing mean-squa
+64: After retraining, each of the K candidates receives a network score ŷ_i = f_θ(x_m,i, x_c,i). Optiona
+66: The same ε-greedy policy (ε = 0.12) is applied to S_i^deep, and θ is refit at every cycle so that th
+67: Structural comparison metrics
+68: Pairwise Cα RMSD values for novelty scoring were computed after least-squares fitting of protein Cα 
+69: Data analysis
+70: Strategy comparison used the unified post-processing pipeline described above. For each of the three
+71: Table 2. Sampling-efficiency metrics for four restart-selection strategies (replicate 1, merged traj
+72: Abbreviations: MSM coverage, fraction of 18 × 18 CV states visited; effective FEL area, fraction of 
+74: References
+75: [1] Y. Wang, Y. Li, Conformational gating governs ligand recognition in Bacillus subtilis cytochrome
+76: [2] Y. Wang, Y. Li, The CYP134 Family in Gram-Positive Bacteria: From Bacillus to Beyond, an Orphan 
+77: [3] D. E. Kleiman, H. Nadeem, D. Shukla, Adaptive Sampling Methods for Molecular Dynamics in the Era
+78: [4] H. Wan, V. A. Voelz, Adaptive Markov state model estimation using short reseeding trajectories, 
+79: [5] Z. Shamsi, K. J. Cheng, D. Shukla, Reinforcement Learning Based Adaptive Sampling: REAPing Rewar
+80: [6] D. E. Kleiman, D. Shukla, Multi-Agent Reinforcement Learning-based Adaptive Sampling for Conform
+81: [7] A. Pérez, P. Herrera-Nieto, S. Doerr, G. De Fabritiis, AdaptiveBandit: A Multi-armed Bandit Fram
+82: [8] D. K. Sarkar, B. Surpeta, J. Brezovsky, Incorporating Prior Knowledge in the Seeds of Adaptive S
+83: [9] S. Doerr, V. A. Voelz, G. R. Bowman, Enhanced Modeling via Network Theory: Adaptive Sampling of 

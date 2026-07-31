@@ -1,0 +1,7 @@
+Sampling strategy	Final fixed-grid coverage (%)	Mean minimum restart Cα RMSD (Å)
+Random	37.76 ± 9.56	1.573 ± 0.192
+MSM–RMSD	44.03 ± 14.56	1.878 ± 0.093
+AL+RL	36.63 ± 5.74	1.901 ± 0.154
+Deep Adaptive	36.73 ± 5.63	1.686 ± 0.052
+Exact permutation p, unadjusted	0.9006	0.0293
+Holm-adjusted pᵃ	1.0000	0.0879

@@ -1,0 +1,4 @@
+metric_key,metric,observed_H,asymptotic_p,exact_permutation_p,holm_adjusted_exact_p_across_3_metrics,epsilon_squared_exploratory,number_of_exact_assignments
+final_fixed_grid_coverage_percent,Final fixed-grid coverage (%),0.7435897435897445,0.8629064020333628,0.9005844155844156,1.0,0.0,369600
+robust_sparse_state_filling_percent,Robust sparse-state filling (%),1.0678362573099467,0.7848436559543479,0.8196753246753247,1.0,0.0,369600
+mean_cyclewise_minimum_restart_ca_rmsd_A,Mean cycle-wise minimum restart Cα RMSD (Å),7.461538461538467,0.058554972459289256,0.029285714285714286,0.08785714285714286,0.5576923076923084,369600

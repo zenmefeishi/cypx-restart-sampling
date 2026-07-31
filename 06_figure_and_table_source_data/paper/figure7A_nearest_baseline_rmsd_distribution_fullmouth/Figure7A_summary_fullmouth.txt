@@ -1,0 +1,56 @@
+Figure 7A nearest-baseline RMSD distribution summary
+==========================================================================================
+
+All frames were aligned to the same stable Cα core before nearest-baseline comparison.
+Baseline internal control excludes reference frames within ±5.0 ns of each query frame.
+Frame-level distributions are descriptive because MD frames are temporally correlated.
+
+Baseline internal control
+-------------------------
+n = 300
+Global Cα RMSD median [Q1, Q3] = 1.0431 [0.9779, 1.1340] Å
+Global Cα RMSD range = 0.7522–2.1160 Å
+Mouth RMSD median = 1.0650 Å
+Cover RMSD median = 0.7186 Å
+
+MSM–RMSD-specific
+-----------------
+n = 31
+Global Cα RMSD median [Q1, Q3] = 2.3458 [2.1975, 2.5570] Å
+Global Cα RMSD range = 1.9954–3.5199 Å
+Mouth RMSD median = 2.3783 Å
+Cover RMSD median = 2.0622 Å
+Figure 6D representative-frame RMSD = 2.2163 Å
+
+AL+RL-specific
+--------------
+n = 16
+Global Cα RMSD median [Q1, Q3] = 2.2847 [2.1929, 2.4353] Å
+Global Cα RMSD range = 1.9818–2.7065 Å
+Mouth RMSD median = 2.5895 Å
+Cover RMSD median = 1.0061 Å
+Figure 6D representative-frame RMSD = 2.2008 Å
+
+Deep-Adaptive-specific
+----------------------
+n = 80
+Global Cα RMSD median [Q1, Q3] = 1.8498 [1.7362, 2.0006] Å
+Global Cα RMSD range = 1.4850–3.2406 Å
+Mouth RMSD median = 2.7499 Å
+Cover RMSD median = 1.0853 Å
+Figure 6D representative-frame RMSD = 1.8532 Å
+
+Shared by all three
+-------------------
+n = 240
+Global Cα RMSD median [Q1, Q3] = 1.8188 [1.6657, 1.9778] Å
+Global Cα RMSD range = 1.1664–3.1997 Å
+Mouth RMSD median = 2.5178 Å
+Cover RMSD median = 1.0831 Å
+Figure 6D representative-frame RMSD = 1.6022 Å
+
+Figure outputs:
+  /mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_nearest_baseline_rmsd_distribution_fullmouth.png
+  /mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_nearest_baseline_rmsd_distribution_fullmouth.svg
+  /mnt/d/cypx/paper/figure7A_nearest_baseline_rmsd_distribution_fullmouth/Figure7A_nearest_baseline_rmsd_distribution_fullmouth.pdf
+

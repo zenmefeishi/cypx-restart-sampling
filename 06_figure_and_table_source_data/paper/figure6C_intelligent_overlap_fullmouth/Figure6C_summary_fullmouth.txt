@@ -1,0 +1,27 @@
+Figure 6C intelligent-strategy overlap summary
+==================================================================================
+
+Definition: eligible baseline-sparse cell with Random support <2 and strategy support >=2.
+
+Eligible baseline-sparse cells: 191
+Eligible cells not replicate-supported by Random: 150
+Union of the three intelligent discovery sets: 32
+
+Set sizes:
+  MSM–RMSD: 22
+  AL+RL: 15
+  Deep Adaptive: 11
+
+Exact intersections:
+  Deep Adaptive only: 8
+  AL+RL only: 1
+  AL+RL ∩ Deep Adaptive: 1
+  MSM–RMSD only: 9
+  MSM–RMSD ∩ Deep Adaptive: 0
+  MSM–RMSD ∩ AL+RL: 11
+  All three: 2
+
+Pairwise Jaccard indices:
+  MSM–RMSD vs AL+RL: 0.5417
+  MSM–RMSD vs Deep Adaptive: 0.0645
+  AL+RL vs Deep Adaptive: 0.1304

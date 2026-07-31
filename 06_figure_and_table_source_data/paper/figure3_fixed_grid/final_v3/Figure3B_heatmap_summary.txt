@@ -1,0 +1,28 @@
+Final Figure 3B restart-novelty heatmap summary
+========================================================================
+
+Metric:
+Minimum C-alpha RMSD of each restart structure to all previously
+selected restart structures.
+
+Units: angstroms
+
+Global range: 0.000000–3.924169 Å
+Heatmap color scale: 0.0–4.0 Å
+
+Per-replicate means:
+Random         replicate 1: 1.381 ± 0.271 Å
+Random         replicate 2: 1.575 ± 0.552 Å
+Random         replicate 3: 1.764 ± 0.392 Å
+MSM–RMSD       replicate 1: 1.826 ± 0.306 Å
+MSM–RMSD       replicate 2: 1.986 ± 0.568 Å
+MSM–RMSD       replicate 3: 1.822 ± 0.487 Å
+AL+RL          replicate 1: 1.956 ± 0.429 Å
+AL+RL          replicate 2: 2.021 ± 0.625 Å
+AL+RL          replicate 3: 1.727 ± 0.340 Å
+Deep Adaptive  replicate 1: 1.627 ± 0.652 Å
+Deep Adaptive  replicate 2: 1.723 ± 0.415 Å
+Deep Adaptive  replicate 3: 1.708 ± 0.381 Å
+
+Exact zero-novelty events:
+Deep Adaptive replicate 1, cycle 19, closest prior cycle 17

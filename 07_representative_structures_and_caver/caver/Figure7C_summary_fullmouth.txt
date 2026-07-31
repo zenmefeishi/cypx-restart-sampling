@@ -1,0 +1,82 @@
+Figure 7C — CAVER heme-access bottleneck analysis of all exact Figure 6C cells
+====================================================================================================
+
+Metric:
+  widest bottleneck radius among all CAVER tunnels reported for each snapshot
+  snapshots with no detected tunnel were assigned a bottleneck radius of 0 Å
+
+CAVER probe radius = 0.900 Å
+CAVER shell radius = 3.000 Å
+CAVER shell depth = 4.000 Å
+Mean aligned heme-Fe starting point = (41.8300, 38.0600, 46.8800) Å
+Aligned heme-Fe coordinate SD = (0.0000, 0.0000, 0.0000) Å
+
+Analysis hierarchy:
+  frame bottleneck -> supporting-run median -> strategy median -> cell median
+
+Rare-state frames analyzed = 1134
+Supporting run×cell observations = 105
+Supporting strategy×cell observations = 48
+Cell-level observations = 32
+Baseline-control snapshots = 300
+
+Baseline internal control:
+  median = 0.9817 Å
+  IQR = 0.9017–1.0313 Å
+  95th percentile = 1.0816 Å
+  tunnel detection fraction = 0.7567
+
+Overall rare-state tunnel detection fraction = 0.8757
+Cells above baseline bottleneck p95 = 0/32
+
+MSM–RMSD only
+-------------
+  n_cells = 9
+  median cell bottleneck = 1.0180 Å
+  bottleneck range = 0.7495–1.0416 Å
+  median cell detection fraction = 0.8667
+
+AL+RL only
+----------
+  n_cells = 1
+  median cell bottleneck = 0.9992 Å
+  bottleneck range = 0.9992–0.9992 Å
+  median cell detection fraction = 0.8333
+
+Deep Adaptive only
+------------------
+  n_cells = 8
+  median cell bottleneck = 0.9993 Å
+  bottleneck range = 0.9892–1.0321 Å
+  median cell detection fraction = 0.8458
+
+MSM–RMSD + AL+RL only
+---------------------
+  n_cells = 11
+  median cell bottleneck = 1.0113 Å
+  bottleneck range = 0.7644–1.0434 Å
+  median cell detection fraction = 0.9167
+
+AL+RL + Deep Adaptive only
+--------------------------
+  n_cells = 1
+  median cell bottleneck = 1.0118 Å
+  bottleneck range = 1.0118–1.0118 Å
+  median cell detection fraction = 0.8333
+
+All three
+---------
+  n_cells = 2
+  median cell bottleneck = 1.0114 Å
+  bottleneck range = 1.0098–1.0130 Å
+  median cell detection fraction = 0.8520
+
+Figure outputs:
+  /mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_caver_bottleneck_all_exact_cells_fullmouth.png
+  /mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_caver_bottleneck_all_exact_cells_fullmouth.svg
+  /mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_caver_bottleneck_all_exact_cells_fullmouth.pdf
+
+Interpretation note:
+  CAVER reports geometric tunnels from the heme-proximal starting point to bulk solvent.
+  A larger bottleneck radius indicates a geometrically wider detected route, not a direct transport rate.
+  Every Figure 6C cell contributes one equally weighted point after equal run and strategy weighting.

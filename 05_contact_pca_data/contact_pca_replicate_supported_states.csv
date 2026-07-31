@@ -1,0 +1,13 @@
+space,strategy,replicate_supported_cells,replicate_supported_coverage_pct
+PC1-PC2,Random,84,13.44
+PC1-PC2,MSM-RMSD,63,10.08
+PC1-PC2,AL+RL,102,16.32
+PC1-PC2,Deep Adaptive,55,8.799999999999999
+PC1-PC3,Random,83,13.28
+PC1-PC3,MSM-RMSD,75,12.0
+PC1-PC3,AL+RL,74,11.84
+PC1-PC3,Deep Adaptive,58,9.28
+PC2-PC3,Random,88,14.08
+PC2-PC3,MSM-RMSD,88,14.08
+PC2-PC3,AL+RL,117,18.72
+PC2-PC3,Deep Adaptive,57,9.120000000000001

@@ -1,0 +1,8 @@
+intersection_code,intersection_label,compact_label,msm_rmsd_member,al_rl_member,deep_adaptive_member,degree,grid_cell_count
+110,MSM–RMSD ∩ AL+RL,MSM + AL+RL,True,True,False,2,11
+100,MSM–RMSD only,MSM only,True,False,False,1,9
+001,Deep Adaptive only,Deep only,False,False,True,1,8
+111,All three,All three,True,True,True,3,2
+011,AL+RL ∩ Deep Adaptive,AL+RL + Deep,False,True,True,2,1
+010,AL+RL only,AL+RL only,False,True,False,1,1
+101,MSM–RMSD ∩ Deep Adaptive,MSM + Deep,True,False,True,2,0

@@ -1,0 +1,19 @@
+Figure 6A pooled robust support summary
+================================================================================
+
+Grid: 18 x 18; d_mouth=24.0-34.0 Å; d_cover=21.0-29.0 Å
+Robust threshold: >=3 frames
+
+Pooled robust support definition: union of fixed-grid cells containing >=3 frames in at least one of the 12 final pools.
+
+Total fixed-grid cells: 324
+Outside pooled robust support: 80/324 (24.69%)
+Pooled robust support: 244/324 (75.31%)
+
+Baseline-sparse (<3 frames): 191/244 (78.28%)
+Baseline-robust (>=3 frames): 53/244 (21.72%)
+
+Shared baseline FEL contours loaded: True
+
+Metrics cross-check passed: pooled robust support=244 cells.
+Metrics cross-check passed: baseline-sparse cells=191.

@@ -1,0 +1,5 @@
+Sampling strategy,Eligible baseline-sparse cells,Support by 0 replicates,Support by >=1 replicate,Support by >=2 replicates,Support by all 3 replicates,Random-unseen and supported by >=2 strategy replicates
+Random,191,98,93,41,14,0
+MSM–RMSD,191,64,127,54,25,22
+AL+RL,191,108,83,48,16,15
+Deep Adaptive,191,103,88,30,15,11

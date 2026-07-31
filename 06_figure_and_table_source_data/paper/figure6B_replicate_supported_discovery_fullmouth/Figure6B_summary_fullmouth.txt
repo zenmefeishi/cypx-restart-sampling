@@ -1,0 +1,41 @@
+Figure 6B replicate-supported discovery summary
+====================================================================================
+
+Grid: 18 x 18; d_mouth=24.0-34.0 Å; d_cover=21.0-29.0 Å
+Eligible state definition: pooled-robust-support cells with <3 baseline frames.
+Replicate robust discovery: >=3 restart-only frames pooled across cycles 1–20 of that replicate.
+Replicate-supported discovery: robustly discovered by >=2 of three replicates.
+Strict intelligent discovery: no Random replicate robustly discovered the cell, while >=2 intelligent-strategy replicates did.
+
+Eligible baseline-sparse cells: 191
+Random-unseen eligible cells: 150/191
+
+Random
+  Support by 0 replicates: 98
+  Support by >=1 replicate: 93
+  Support by >=2 replicates: 41
+  Support by all 3 replicates: 14
+  Random-unseen and supported by >=2 strategy replicates: 0
+
+MSM–RMSD
+  Support by 0 replicates: 64
+  Support by >=1 replicate: 127
+  Support by >=2 replicates: 54
+  Support by all 3 replicates: 25
+  Random-unseen and supported by >=2 strategy replicates: 22
+
+AL+RL
+  Support by 0 replicates: 108
+  Support by >=1 replicate: 83
+  Support by >=2 replicates: 48
+  Support by all 3 replicates: 16
+  Random-unseen and supported by >=2 strategy replicates: 15
+
+Deep Adaptive
+  Support by 0 replicates: 103
+  Support by >=1 replicate: 88
+  Support by >=2 replicates: 30
+  Support by all 3 replicates: 15
+  Random-unseen and supported by >=2 strategy replicates: 11
+
+Shared baseline FEL contours loaded: True

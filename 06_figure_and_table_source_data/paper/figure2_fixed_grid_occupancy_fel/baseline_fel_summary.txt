@@ -1,0 +1,12 @@
+
+Shared baseline FEL generated.
+========================================================================
+Input: /mnt/d/cypx/random/FES_fullmouth_55_90/cv_p0_1us.csv
+Frames: total=10001, in fixed range=10001
+Fixed range: mouth=24.0-34.0 Å; cover=21.0-29.0 Å
+FEL minimum: d_mouth=29.308 Å, d_cover=25.492 Å
+
+PNG: /mnt/d/cypx/paper/figure2_fixed_grid_occupancy_fel/baseline/Shared_baseline_FEL.png
+SVG: /mnt/d/cypx/paper/figure2_fixed_grid_occupancy_fel/baseline/Shared_baseline_FEL.svg
+PDF: /mnt/d/cypx/paper/figure2_fixed_grid_occupancy_fel/baseline/Shared_baseline_FEL.pdf
+NPZ: /mnt/d/cypx/paper/figure2_fixed_grid_occupancy_fel/baseline/Shared_baseline_FEL.npz

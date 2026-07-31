@@ -1,0 +1,72 @@
+[INFO] Starting Figure 7C CAVER bottleneck workflow.
+[INFO] Loaded 1134 decorrelated rare-state frames.
+[INFO] Loaded 300 baseline-control query frames.
+[INFO] Existing aligned PDB preparation is valid; skipping extraction.
+[INFO] Mean aligned Fe starting point: (41.8300, 38.0600, 46.8800) Å
+[INFO] Fe coordinate SD: (0.0000, 0.0000, 0.0000) Å
+[INFO] Running CAVER in 29 batches of at most 50 snapshots.
+[INFO] Java heap per batch: 4000 MB.
+[INFO] CAVER batch_000 (1/29): 50 snapshots [baseline_000000.pdb ... baseline_000049.pdb]
+[INFO] Completed batch_000: 833 reported tunnel rows.
+[INFO] CAVER batch_001 (2/29): 50 snapshots [baseline_000050.pdb ... baseline_000099.pdb]
+[INFO] Completed batch_001: 874 reported tunnel rows.
+[INFO] CAVER batch_002 (3/29): 50 snapshots [baseline_000100.pdb ... baseline_000149.pdb]
+[INFO] Completed batch_002: 918 reported tunnel rows.
+[INFO] CAVER batch_003 (4/29): 50 snapshots [baseline_000150.pdb ... baseline_000199.pdb]
+[INFO] Completed batch_003: 1010 reported tunnel rows.
+[INFO] CAVER batch_004 (5/29): 50 snapshots [baseline_000200.pdb ... baseline_000249.pdb]
+[INFO] Completed batch_004: 916 reported tunnel rows.
+[INFO] CAVER batch_005 (6/29): 50 snapshots [baseline_000250.pdb ... baseline_000299.pdb]
+[INFO] Completed batch_005: 1052 reported tunnel rows.
+[INFO] CAVER batch_006 (7/29): 50 snapshots [rare_000000.pdb ... rare_000049.pdb]
+[INFO] Completed batch_006: 836 reported tunnel rows.
+[INFO] CAVER batch_007 (8/29): 50 snapshots [rare_000050.pdb ... rare_000099.pdb]
+[INFO] Completed batch_007: 747 reported tunnel rows.
+[INFO] CAVER batch_008 (9/29): 50 snapshots [rare_000100.pdb ... rare_000149.pdb]
+[INFO] Completed batch_008: 1005 reported tunnel rows.
+[INFO] CAVER batch_009 (10/29): 50 snapshots [rare_000150.pdb ... rare_000199.pdb]
+[INFO] Completed batch_009: 812 reported tunnel rows.
+[INFO] CAVER batch_010 (11/29): 50 snapshots [rare_000200.pdb ... rare_000249.pdb]
+[INFO] Completed batch_010: 916 reported tunnel rows.
+[INFO] CAVER batch_011 (12/29): 50 snapshots [rare_000250.pdb ... rare_000299.pdb]
+[INFO] Completed batch_011: 993 reported tunnel rows.
+[INFO] CAVER batch_012 (13/29): 50 snapshots [rare_000300.pdb ... rare_000349.pdb]
+[INFO] Completed batch_012: 936 reported tunnel rows.
+[INFO] CAVER batch_013 (14/29): 50 snapshots [rare_000350.pdb ... rare_000399.pdb]
+[INFO] Completed batch_013: 841 reported tunnel rows.
+[INFO] CAVER batch_014 (15/29): 50 snapshots [rare_000400.pdb ... rare_000449.pdb]
+[INFO] Completed batch_014: 1058 reported tunnel rows.
+[INFO] CAVER batch_015 (16/29): 50 snapshots [rare_000450.pdb ... rare_000499.pdb]
+[INFO] Completed batch_015: 969 reported tunnel rows.
+[INFO] CAVER batch_016 (17/29): 50 snapshots [rare_000500.pdb ... rare_000549.pdb]
+[INFO] Completed batch_016: 1089 reported tunnel rows.
+[INFO] CAVER batch_017 (18/29): 50 snapshots [rare_000550.pdb ... rare_000599.pdb]
+[INFO] Completed batch_017: 1174 reported tunnel rows.
+[INFO] CAVER batch_018 (19/29): 50 snapshots [rare_000600.pdb ... rare_000649.pdb]
+[INFO] Completed batch_018: 961 reported tunnel rows.
+[INFO] CAVER batch_019 (20/29): 50 snapshots [rare_000650.pdb ... rare_000699.pdb]
+[INFO] Completed batch_019: 1154 reported tunnel rows.
+[INFO] CAVER batch_020 (21/29): 50 snapshots [rare_000700.pdb ... rare_000749.pdb]
+[INFO] Completed batch_020: 840 reported tunnel rows.
+[INFO] CAVER batch_021 (22/29): 50 snapshots [rare_000750.pdb ... rare_000799.pdb]
+[INFO] Completed batch_021: 926 reported tunnel rows.
+[INFO] CAVER batch_022 (23/29): 50 snapshots [rare_000800.pdb ... rare_000849.pdb]
+[INFO] Completed batch_022: 983 reported tunnel rows.
+[INFO] CAVER batch_023 (24/29): 50 snapshots [rare_000850.pdb ... rare_000899.pdb]
+[INFO] Completed batch_023: 1020 reported tunnel rows.
+[INFO] CAVER batch_024 (25/29): 50 snapshots [rare_000900.pdb ... rare_000949.pdb]
+[INFO] Completed batch_024: 1043 reported tunnel rows.
+[INFO] CAVER batch_025 (26/29): 50 snapshots [rare_000950.pdb ... rare_000999.pdb]
+[INFO] Completed batch_025: 1045 reported tunnel rows.
+[INFO] CAVER batch_026 (27/29): 50 snapshots [rare_001000.pdb ... rare_001049.pdb]
+[INFO] Completed batch_026: 1078 reported tunnel rows.
+[INFO] CAVER batch_027 (28/29): 50 snapshots [rare_001050.pdb ... rare_001099.pdb]
+[INFO] Completed batch_027: 1147 reported tunnel rows.
+[INFO] CAVER batch_028 (29/29): 34 snapshots [rare_001100.pdb ... rare_001133.pdb]
+[INFO] Completed batch_028: 709 reported tunnel rows.
+
+[INFO] Combined CAVER table written:
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/caver_work/caver_out/analysis/tunnel_characteristics.csv
+[INFO] Combined tunnel rows: 27885
+
+CAVER execution completed. Run with --parse-only to parse and draw.

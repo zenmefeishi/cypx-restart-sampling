@@ -1,0 +1,22 @@
+Restart RMSD quality control
+========================================================================
+
+Structures processed: 240
+C-alpha atoms per structure: 380
+Minimum-RMSD values: 228
+
+PBC-chain checks:
+Raw adjacent-distance breaks >0.8 nm: 595
+Adjacent-distance breaks >0.8 nm after unwrapping: 0
+
+Global minimum-RMSD range:
+Minimum: 0.000000 nm
+Median:  0.171576 nm
+Mean:    0.175963 nm
+Maximum: 0.392417 nm
+
+Values above diagnostic thresholds:
+>0.5 nm: 0
+>1.0 nm: 0
+
+No residual chain-continuity warnings were detected.

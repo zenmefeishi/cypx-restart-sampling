@@ -1,0 +1,1 @@
+Figure S2. Replicate-resolved free-energy landscapes for four restart-selection strategies. Each panel shows the FEL from one independent stochastic replicate using the merged trajectory pool (1.0 µs shared baseline plus completed 0.2 µs segments). Rows: random, MSM–RMSD, AL+RL, and deep adaptive (4×3 grid). Identical CV, binning, smoothing, and masking as in Fig. 2.

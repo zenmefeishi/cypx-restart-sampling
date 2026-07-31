@@ -1,0 +1,13 @@
+contact_pca_coverage_by_run.csv	3409
+contact_pca_exact_statistics.csv	245
+contact_pca_explained_variance.csv	691
+contact_pca_grid_parameters.json	811
+contact_pca_model.npz	625723
+contact_pca_replicate_supported_states.csv	410
+contact_pca_scores.csv.gz	2703150
+contact_pca_strategy_summary.csv	675
+contact_pca_supported_state_maps.npz	3121
+frame_metadata.csv	2176746
+residue_representatives.csv	7360
+selected_contact_features.csv	574222
+trajectory_manifest.csv	26044

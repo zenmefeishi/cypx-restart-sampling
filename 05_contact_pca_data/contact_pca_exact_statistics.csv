@@ -1,0 +1,3 @@
+space,metric,kruskal_wallis_H,exact_permutation_p,n_labelled_assignments,holm_adjusted_p
+PC1-PC2,occupied_coverage_pct,1.5641025641025692,0.7126623376623377,369600,1.0
+PC1-PC2,robust_coverage_pct,1.7692307692307736,0.6694155844155845,369600,1.0

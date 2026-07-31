@@ -1,0 +1,13 @@
+Sampling strategy,Replicate,Final fixed-grid coverage (%),Robust sparse-state filling (%),Mean cycle-wise minimum restart Cα RMSD (Å)
+Random,1,29.32,15.18,1.381
+Random,2,35.80,20.94,1.575
+Random,3,48.15,41.36,1.764
+MSM–RMSD,1,60.80,59.69,1.826
+MSM–RMSD,2,34.57,21.47,1.986
+MSM–RMSD,3,36.73,26.70,1.822
+AL+RL,1,41.98,34.55,1.956
+AL+RL,2,37.35,28.27,2.021
+AL+RL,3,30.56,15.18,1.727
+Deep Adaptive,1,33.95,19.37,1.627
+Deep Adaptive,2,43.21,35.60,1.723
+Deep Adaptive,3,33.02,15.71,1.708

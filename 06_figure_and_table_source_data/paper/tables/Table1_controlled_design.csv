@@ -1,0 +1,8 @@
+Item,Setting
+Starting structure,Equilibrated apo CypX (CHARMM-GUI)
+Shared baseline,1.0 µs (p0_1us)
+Extension budget,20 × 0.2 µs per replicate (5.0 µs total)
+Collective variables,"d_mouth, d_cover (identical selections)"
+Analysis protocols,Identical FEL / MSM / RMSD pipelines
+Varied factor,Restart selection: Random / MSM–RMSD / AL+RL / Deep Adaptive
+Replicates,n = 3 independent selection seeds per strategy

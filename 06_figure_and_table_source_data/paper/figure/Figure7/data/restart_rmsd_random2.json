@@ -1,0 +1,82 @@
+{
+  "source": "gmx_ca",
+  "per_cycle": [
+    {
+      "cycle": 2,
+      "min_rmsd_nm": 0.2381324
+    },
+    {
+      "cycle": 3,
+      "min_rmsd_nm": 0.1172037
+    },
+    {
+      "cycle": 4,
+      "min_rmsd_nm": 0.1810665
+    },
+    {
+      "cycle": 5,
+      "min_rmsd_nm": 0.1667574
+    },
+    {
+      "cycle": 6,
+      "min_rmsd_nm": 0.2096951
+    },
+    {
+      "cycle": 7,
+      "min_rmsd_nm": 0.1469031
+    },
+    {
+      "cycle": 8,
+      "min_rmsd_nm": 0.1277981
+    },
+    {
+      "cycle": 9,
+      "min_rmsd_nm": 0.1535083
+    },
+    {
+      "cycle": 10,
+      "min_rmsd_nm": 0.2355645
+    },
+    {
+      "cycle": 11,
+      "min_rmsd_nm": 0.1235566
+    },
+    {
+      "cycle": 12,
+      "min_rmsd_nm": 0.2226644
+    },
+    {
+      "cycle": 13,
+      "min_rmsd_nm": 0.1829002
+    },
+    {
+      "cycle": 14,
+      "min_rmsd_nm": 0.1284607
+    },
+    {
+      "cycle": 15,
+      "min_rmsd_nm": 0.2338487
+    },
+    {
+      "cycle": 16,
+      "min_rmsd_nm": 0.1741372
+    },
+    {
+      "cycle": 17,
+      "min_rmsd_nm": 0.2067076
+    },
+    {
+      "cycle": 18,
+      "min_rmsd_nm": 0.162369
+    },
+    {
+      "cycle": 19,
+      "min_rmsd_nm": 0.1666501
+    },
+    {
+      "cycle": 20,
+      "min_rmsd_nm": 0.1666527
+    }
+  ],
+  "mean_min_rmsd_nm": 0.17603033157894737
+}

@@ -1,0 +1,2 @@
+strategy,run_name,n_segments,median_of_segment_medians_A,max_segment_p95_A,max_segment_max_A,median_fraction_gt_3A,max_fraction_gt_4A,n_likely_unstable
+Baseline,shared_baseline,1,5.367624404780988,6.3411425011846845,8.87040718143748,0.9341065893410659,0.9019098090190981,1

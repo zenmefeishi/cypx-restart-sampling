@@ -1,0 +1,30 @@
+[LOAD] Random         rep1: random
+[LOAD] Random         rep2: random1
+[LOAD] Random         rep3: random2
+[LOAD] MSM–RMSD       rep1: test1
+[LOAD] MSM–RMSD       rep2: test1_1
+[LOAD] MSM–RMSD       rep3: test1_2
+[LOAD] AL+RL          rep1: test2_AL_RL
+[LOAD] AL+RL          rep2: test2_AL_RL_rep2
+[LOAD] AL+RL          rep3: test2_AL_RL_rep3
+[LOAD] Deep Adaptive  rep1: test3_Deep_Adaptive
+[LOAD] Deep Adaptive  rep2: test3_Deep_Adaptive_1
+[LOAD] Deep Adaptive  rep3: test3_Deep_Adaptive_2
+
+Full-mouth Figure 3 fixed-grid metrics completed.
+============================================================================
+Baseline-sparse states (<3 frames): 271
+Common robust-support states: 244
+Baseline-sparse states within common support: 191
+
+Main metrics, mean ± SD:
+Random         coverage= 37.76 ±  9.56%   sparse fill= 25.83 ± 13.76%
+MSM–RMSD       coverage= 44.03 ± 14.56%   sparse fill= 35.95 ± 20.72%
+AL+RL          coverage= 36.63 ±  5.74%   sparse fill= 26.00 ±  9.88%
+Deep Adaptive  coverage= 36.73 ±  5.63%   sparse fill= 23.56 ± 10.59%
+
+Outputs:
+/mnt/d/cypx/paper/figure3_fixed_grid_fullmouth/figure3_fixedgrid_metrics.csv
+/mnt/d/cypx/paper/figure3_fixed_grid_fullmouth/figure3_fixedgrid_summary.csv
+/mnt/d/cypx/paper/figure3_fixed_grid_fullmouth/baseline_and_common_support_grid.csv
+/mnt/d/cypx/paper/figure3_fixed_grid_fullmouth/figure3_fixedgrid_statistics.txt

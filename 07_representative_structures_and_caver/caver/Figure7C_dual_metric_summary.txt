@@ -1,0 +1,27 @@
+Figure 7C — dual-metric horizontal forest plot
+========================================================================================
+Bottleneck mode: detected-only-recomputed
+
+Baseline bottleneck reference:
+  median = 1.0039 Å
+  IQR = 0.9684–1.0461 Å
+  p95 = 1.0858 Å
+
+Tunnel detection:
+  baseline = 0.7567 (Wilson 95% CI 0.7051–0.8018)
+  rare states = 0.8757
+
+Cells above baseline bottleneck p95 = 0/32
+
+Exact classes:
+  MSM–RMSD only: n=9; median bottleneck=1.0284 Å; median detection fraction=0.8667
+  AL+RL only: n=1; median bottleneck=1.0111 Å; median detection fraction=0.8333
+  Deep Adaptive only: n=8; median bottleneck=1.0174 Å; median detection fraction=0.8458
+  MSM–RMSD + AL+RL only: n=11; median bottleneck=1.0231 Å; median detection fraction=0.9167
+  AL+RL + Deep Adaptive only: n=1; median bottleneck=1.0209 Å; median detection fraction=0.8333
+  All three: n=2; median bottleneck=1.0158 Å; median detection fraction=0.8520
+
+Figures:
+  /mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_dual_metric_forest_fullmouth.png
+  /mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_dual_metric_forest_fullmouth.svg
+  /mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_dual_metric_forest_fullmouth.pdf

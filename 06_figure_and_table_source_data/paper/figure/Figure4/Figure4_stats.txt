@@ -1,0 +1,15 @@
+Per-replicate MSM coverage (%) at checkpoints:
+
+k = 10:
+  Random: n=3  mean=61.63  sd=7.57  values=[69.44, 54.32, 61.11]
+  MSM–RMSD: n=3  mean=60.19  sd=7.68  values=[66.98, 61.73, 51.85]
+  AL+RL: n=3  mean=65.12  sd=2.74  values=[62.96, 68.21, 64.20]
+  Deep Adaptive: n=3  mean=57.82  sd=6.51  values=[61.42, 50.31, 61.73]
+
+k = 20:
+  Random: n=3  mean=61.32  sd=4.43  values=[66.36, 58.02, 59.57]
+  MSM–RMSD: n=3  mean=63.48  sd=7.59  values=[72.22, 59.57, 58.64]
+  AL+RL: n=3  mean=63.99  sd=4.52  values=[68.83, 59.88, 63.27]
+  Deep Adaptive: n=3  mean=65.23  sd=3.93  values=[62.65, 63.27, 69.75]
+
+Kruskal–Wallis across strategies at k=20: p = 0.5911

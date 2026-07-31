@@ -1,0 +1,5 @@
+strategy,folder,FEL_min_d_mouth_A,FEL_min_d_cover_A,selected_source,selected_time_ps,selected_d_mouth_A,selected_d_cover_A,trajectory,tpr,output_pdb
+Random,random,29.041875,24.6588125,p0_1us,637800.0,29.049999999999997,24.660000000000004,p0_1us.xtc,p0_1us.tpr,Fig6_Random_lowestFEL.pdb
+MSM_RMSD,test1,28.791375000000002,23.9299375,c15_0p2us,600.0,28.79,23.93,c15_0p2us.xtc,c15_0p2us.tpr,Fig6_MSM_RMSD_lowestFEL.pdb
+AL_RL,test2_AL_RL,29.041875,25.7000625,c02_0p2us,109400.0,29.04,25.7,c02_0p2us.xtc,c02_0p2us.tpr,Fig6_AL_RL_lowestFEL.pdb
+Deep_Adaptive,test3_Deep_Adaptive,30.043875,24.6588125,c06_0p2us,131600.0,30.04,24.660000000000004,c06_0p2us.xtc,c06_0p2us.tpr,Fig6_Deep_Adaptive_lowestFEL.pdb

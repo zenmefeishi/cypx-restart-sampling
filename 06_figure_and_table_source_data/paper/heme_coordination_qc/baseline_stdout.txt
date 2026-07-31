@@ -1,0 +1,44 @@
+[INFO] Jobs to scan: 1
+CypX heme coordination topology report
+========================================================================
+Reference topology: /mnt/d/cypx/p0_1us.tpr
+Reference trajectory: /mnt/d/cypx/p0_1us.xtc
+Heme Fe: index=6029, name=FE, resname=HEME, resid=381, segid=seg_1_HEME
+Axial SG: index=5239, name=SG, resname=CYS, resid=330, segid=seg_0_PROA
+Initial minimum-image Fe–SG distance: 2.6458 Å
+Explicit Fe–SG bond present in topology: False
+SG bonded to hydrogen in topology: True
+Fe bonded atoms: NA:HEME381(index=6030), NB:HEME381(index=6031), NC:HEME381(index=6032), ND:HEME381(index=6033)
+SG bonded atoms: CB:CYS330(index=5236), HG1:CYS330(index=5240)
+
+Interpretation note:
+A ferric P450 cysteinate Fe–S distance is normally expected near the low-2 Å range.
+The thresholds used by this script are screening thresholds and should be interpreted
+together with the force-field/topology model.
+[INFO] Baseline       shared_baseline          p0_1us       using p0_1us.xtc
+
+CypX heme Fe–SG coordination QC summary
+========================================================================
+Scope: baseline
+Stride: 1
+Jobs scanned: 1
+Successful jobs: 1
+Problem-screened segments: 1
+
+Reference topology checks:
+  Fe atom: index=6029, name=FE, resname=HEME, resid=381, segid=seg_1_HEME
+  SG atom: index=5239, name=SG, resname=CYS, resid=330, segid=seg_0_PROA
+  Initial Fe–SG: 2.6458 Å
+  Explicit Fe–SG bond: False
+  SG bonded to H: True
+
+Files:
+  /mnt/d/cypx/paper/heme_coordination_qc/topology_coordination_report.txt
+  /mnt/d/cypx/paper/heme_coordination_qc/heme_fe_sg_framewise.csv.gz
+  /mnt/d/cypx/paper/heme_coordination_qc/heme_fe_sg_segment_summary.csv
+  /mnt/d/cypx/paper/heme_coordination_qc/heme_fe_sg_run_summary.csv
+  /mnt/d/cypx/paper/heme_coordination_qc/heme_fe_sg_problem_segments.csv
+
+[WARNING] Potentially problematic segments:
+strategy        run_name segment  median_A    p95_A    max_A  fraction_gt_3A  fraction_gt_4A diagnostic_class
+Baseline shared_baseline  p0_1us  5.367624 6.341143 8.870407        0.934107         0.90191  likely_unstable

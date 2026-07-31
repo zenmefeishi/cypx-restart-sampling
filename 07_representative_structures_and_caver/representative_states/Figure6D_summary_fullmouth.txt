@@ -1,0 +1,56 @@
+Figure 6D representative rare-state structure summary
+======================================================================================
+
+Selection definition: eligible baseline-sparse state, Random support <2, intelligent-strategy support >=2.
+Each final structure is linked to a real restart-trajectory frame inside the selected fixed-grid cell.
+
+MSM–RMSD-specific
+-----------------
+Selected cell: x_index=4, y_index=2
+Cell center: d_mouth=26.5000 Å; d_cover=22.1111 Å
+Support counts: Random=0; MSM–RMSD=3; AL+RL=1; Deep Adaptive=0
+Selected frame: MSM–RMSD; test1; c08_0p2us; frame=1765; time=176500.000000 ps
+Frame coordinates: d_mouth=26.4300 Å; d_cover=22.1000 Å
+Trajectory: /mnt/d/cypx/test1/c08_0p2us.xtc
+Topology: /mnt/d/cypx/test1/c08_0p2us.tpr
+
+AL+RL-specific
+--------------
+Selected cell: x_index=12, y_index=15
+Cell center: d_mouth=30.9444 Å; d_cover=27.8889 Å
+Support counts: Random=1; MSM–RMSD=1; AL+RL=2; Deep Adaptive=1
+Selected frame: AL+RL; test2_AL_RL_rep2; c15_0p2us; frame=941; time=94100.000000 ps
+Frame coordinates: d_mouth=31.0000 Å; d_cover=27.9000 Å
+Trajectory: /mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.xtc
+Topology: /mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.tpr
+
+Deep-Adaptive-specific
+----------------------
+Selected cell: x_index=14, y_index=10
+Cell center: d_mouth=32.0556 Å; d_cover=25.6667 Å
+Support counts: Random=0; MSM–RMSD=1; AL+RL=1; Deep Adaptive=3
+Selected frame: Deep Adaptive; test3_Deep_Adaptive_2; c03_0p2us; frame=1768; time=176800.000000 ps
+Frame coordinates: d_mouth=32.0500 Å; d_cover=25.7300 Å
+Trajectory: /mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc
+Topology: /mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+
+Shared by all three
+-------------------
+Selected cell: x_index=13, y_index=11
+Cell center: d_mouth=31.5000 Å; d_cover=26.1111 Å
+Support counts: Random=0; MSM–RMSD=3; AL+RL=2; Deep Adaptive=3
+Selected frame: Deep Adaptive; test3_Deep_Adaptive_2; c20_0p2us; frame=260; time=26000.000000 ps
+Frame coordinates: d_mouth=31.5000 Å; d_cover=26.1100 Å
+Trajectory: /mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.xtc
+Topology: /mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.tpr
+
+Selection-map outputs:
+  /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/Figure6D_state_selection_map_fullmouth.png
+  /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/Figure6D_state_selection_map_fullmouth.svg
+  /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/Figure6D_state_selection_map_fullmouth.pdf
+
+Extraction script: /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/extract_figure6D_representative_frames.sh
+ChimeraX master script: /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/chimerax/render_all_figure6D.cxc
+
+Final structure panel not assembled because one or more render PNG files are still missing.
+Run the extraction script, then render the four structures with ChimeraX, and rerun this Python script.

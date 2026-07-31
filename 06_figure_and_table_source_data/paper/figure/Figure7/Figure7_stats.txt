@@ -1,0 +1,5 @@
+Per-strategy summary (all cycles × reps):
+  Random: n=57 median=0.151 mean=0.157 IQR=[0.128,0.179] nm
+  MSM–RMSD: n=57 median=0.182 mean=0.188 IQR=[0.160,0.209] nm
+  AL+RL: n=57 median=0.183 mean=0.190 IQR=[0.166,0.216] nm
+  Deep Adaptive: n=57 median=0.164 mean=0.168 IQR=[0.139,0.191] nm

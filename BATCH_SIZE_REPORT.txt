@@ -1,0 +1,30 @@
+JCIM GitHub release size report
+Generated: 2026-07-31T14:47:08+08:00
+
+7.5M	/mnt/d/cypx/jcim_github_release/01_workflows_and_simulation_inputs
+772K	/mnt/d/cypx/jcim_github_release/02_final_analysis_scripts
+60K	/mnt/d/cypx/jcim_github_release/03_restart_selection_records
+26M	/mnt/d/cypx/jcim_github_release/04_gating_coordinate_data
+5.9M	/mnt/d/cypx/jcim_github_release/05_contact_pca_data
+132M	/mnt/d/cypx/jcim_github_release/06_figure_and_table_source_data
+17M	/mnt/d/cypx/jcim_github_release/07_representative_structures_and_caver
+
+Total:
+189M	/mnt/d/cypx/jcim_github_release
+
+Archives:
+16K	/mnt/d/cypx/jcim_github_batches/00_repository_root_files.tar.gz
+2.2M	/mnt/d/cypx/jcim_github_batches/01_workflows_and_simulation_inputs.tar.gz
+2.2M	/mnt/d/cypx/jcim_github_batches/01_workflows_and_simulation_inputs.zip
+148K	/mnt/d/cypx/jcim_github_batches/02_final_analysis_scripts.tar.gz
+176K	/mnt/d/cypx/jcim_github_batches/02_final_analysis_scripts.zip
+12K	/mnt/d/cypx/jcim_github_batches/03_restart_selection_records.tar.gz
+16K	/mnt/d/cypx/jcim_github_batches/03_restart_selection_records.zip
+5.1M	/mnt/d/cypx/jcim_github_batches/04_gating_coordinate_data.tar.gz
+5.3M	/mnt/d/cypx/jcim_github_batches/04_gating_coordinate_data.zip
+3.7M	/mnt/d/cypx/jcim_github_batches/05_contact_pca_data.tar.gz
+3.7M	/mnt/d/cypx/jcim_github_batches/05_contact_pca_data.zip
+91M	/mnt/d/cypx/jcim_github_batches/06_figure_and_table_source_data.tar.gz
+91M	/mnt/d/cypx/jcim_github_batches/06_figure_and_table_source_data.zip
+3.3M	/mnt/d/cypx/jcim_github_batches/07_representative_structures_and_caver.tar.gz
+3.3M	/mnt/d/cypx/jcim_github_batches/07_representative_structures_and_caver.zip

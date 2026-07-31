@@ -1,0 +1,253 @@
+strategy,bundle,cycle,metric,value_pct
+Random,random,0,msm_coverage,58.641975308641975
+Random,random,1,msm_coverage,58.95061728395062
+Random,random,2,msm_coverage,58.95061728395062
+Random,random,3,msm_coverage,59.5679012345679
+Random,random,4,msm_coverage,60.49382716049383
+Random,random,5,msm_coverage,63.888888888888886
+Random,random,6,msm_coverage,67.28395061728395
+Random,random,7,msm_coverage,67.90123456790124
+Random,random,8,msm_coverage,67.90123456790124
+Random,random,9,msm_coverage,67.90123456790124
+Random,random,10,msm_coverage,69.44444444444444
+Random,random,11,msm_coverage,70.37037037037037
+Random,random,12,msm_coverage,70.37037037037037
+Random,random,13,msm_coverage,68.20987654320987
+Random,random,14,msm_coverage,67.28395061728395
+Random,random,15,msm_coverage,67.5925925925926
+Random,random,16,msm_coverage,67.5925925925926
+Random,random,17,msm_coverage,65.4320987654321
+Random,random,18,msm_coverage,65.4320987654321
+Random,random,19,msm_coverage,65.4320987654321
+Random,random,20,msm_coverage,66.35802469135803
+Random,random1,0,msm_coverage,58.641975308641975
+Random,random1,1,msm_coverage,59.5679012345679
+Random,random1,2,msm_coverage,62.65432098765432
+Random,random1,3,msm_coverage,56.48148148148148
+Random,random1,4,msm_coverage,58.02469135802469
+Random,random1,5,msm_coverage,54.01234567901235
+Random,random1,6,msm_coverage,54.01234567901235
+Random,random1,7,msm_coverage,54.01234567901235
+Random,random1,8,msm_coverage,54.01234567901235
+Random,random1,9,msm_coverage,54.01234567901235
+Random,random1,10,msm_coverage,54.32098765432099
+Random,random1,11,msm_coverage,54.93827160493827
+Random,random1,12,msm_coverage,54.93827160493827
+Random,random1,13,msm_coverage,55.24691358024691
+Random,random1,14,msm_coverage,55.24691358024691
+Random,random1,15,msm_coverage,58.02469135802469
+Random,random1,16,msm_coverage,58.02469135802469
+Random,random1,17,msm_coverage,58.02469135802469
+Random,random1,18,msm_coverage,58.02469135802469
+Random,random1,19,msm_coverage,58.02469135802469
+Random,random1,20,msm_coverage,58.02469135802469
+Random,random2,0,msm_coverage,58.641975308641975
+Random,random2,1,msm_coverage,59.876543209876544
+Random,random2,2,msm_coverage,63.888888888888886
+Random,random2,3,msm_coverage,60.18518518518518
+Random,random2,4,msm_coverage,60.18518518518518
+Random,random2,5,msm_coverage,59.5679012345679
+Random,random2,6,msm_coverage,59.5679012345679
+Random,random2,7,msm_coverage,60.80246913580247
+Random,random2,8,msm_coverage,60.80246913580247
+Random,random2,9,msm_coverage,60.80246913580247
+Random,random2,10,msm_coverage,61.111111111111114
+Random,random2,11,msm_coverage,61.111111111111114
+Random,random2,12,msm_coverage,63.58024691358025
+Random,random2,13,msm_coverage,63.58024691358025
+Random,random2,14,msm_coverage,60.49382716049383
+Random,random2,15,msm_coverage,58.333333333333336
+Random,random2,16,msm_coverage,58.333333333333336
+Random,random2,17,msm_coverage,59.876543209876544
+Random,random2,18,msm_coverage,59.876543209876544
+Random,random2,19,msm_coverage,59.5679012345679
+Random,random2,20,msm_coverage,59.5679012345679
+MSM–RMSD,test1,0,msm_coverage,58.641975308641975
+MSM–RMSD,test1,1,msm_coverage,66.04938271604938
+MSM–RMSD,test1,2,msm_coverage,63.888888888888886
+MSM–RMSD,test1,3,msm_coverage,69.44444444444444
+MSM–RMSD,test1,4,msm_coverage,66.66666666666667
+MSM–RMSD,test1,5,msm_coverage,69.75308641975309
+MSM–RMSD,test1,6,msm_coverage,69.75308641975309
+MSM–RMSD,test1,7,msm_coverage,63.888888888888886
+MSM–RMSD,test1,8,msm_coverage,65.74074074074075
+MSM–RMSD,test1,9,msm_coverage,66.9753086419753
+MSM–RMSD,test1,10,msm_coverage,66.9753086419753
+MSM–RMSD,test1,11,msm_coverage,70.67901234567901
+MSM–RMSD,test1,12,msm_coverage,70.67901234567901
+MSM–RMSD,test1,13,msm_coverage,70.67901234567901
+MSM–RMSD,test1,14,msm_coverage,71.29629629629629
+MSM–RMSD,test1,15,msm_coverage,72.22222222222223
+MSM–RMSD,test1,16,msm_coverage,72.53086419753086
+MSM–RMSD,test1,17,msm_coverage,72.53086419753086
+MSM–RMSD,test1,18,msm_coverage,71.91358024691358
+MSM–RMSD,test1,19,msm_coverage,72.22222222222223
+MSM–RMSD,test1,20,msm_coverage,72.22222222222223
+MSM–RMSD,test1_1,0,msm_coverage,58.641975308641975
+MSM–RMSD,test1_1,1,msm_coverage,62.03703703703704
+MSM–RMSD,test1_1,2,msm_coverage,62.03703703703704
+MSM–RMSD,test1_1,3,msm_coverage,62.65432098765432
+MSM–RMSD,test1_1,4,msm_coverage,62.96296296296296
+MSM–RMSD,test1_1,5,msm_coverage,61.72839506172839
+MSM–RMSD,test1_1,6,msm_coverage,62.03703703703704
+MSM–RMSD,test1_1,7,msm_coverage,62.96296296296296
+MSM–RMSD,test1_1,8,msm_coverage,60.49382716049383
+MSM–RMSD,test1_1,9,msm_coverage,61.111111111111114
+MSM–RMSD,test1_1,10,msm_coverage,61.72839506172839
+MSM–RMSD,test1_1,11,msm_coverage,62.03703703703704
+MSM–RMSD,test1_1,12,msm_coverage,64.50617283950618
+MSM–RMSD,test1_1,13,msm_coverage,64.50617283950618
+MSM–RMSD,test1_1,14,msm_coverage,64.81481481481481
+MSM–RMSD,test1_1,15,msm_coverage,65.12345679012346
+MSM–RMSD,test1_1,16,msm_coverage,65.12345679012346
+MSM–RMSD,test1_1,17,msm_coverage,59.25925925925926
+MSM–RMSD,test1_1,18,msm_coverage,59.25925925925926
+MSM–RMSD,test1_1,19,msm_coverage,59.25925925925926
+MSM–RMSD,test1_1,20,msm_coverage,59.5679012345679
+MSM–RMSD,test1_2,0,msm_coverage,58.641975308641975
+MSM–RMSD,test1_2,1,msm_coverage,56.79012345679013
+MSM–RMSD,test1_2,2,msm_coverage,56.17283950617284
+MSM–RMSD,test1_2,3,msm_coverage,60.18518518518518
+MSM–RMSD,test1_2,4,msm_coverage,60.80246913580247
+MSM–RMSD,test1_2,5,msm_coverage,62.03703703703704
+MSM–RMSD,test1_2,6,msm_coverage,54.629629629629626
+MSM–RMSD,test1_2,7,msm_coverage,48.76543209876543
+MSM–RMSD,test1_2,8,msm_coverage,49.382716049382715
+MSM–RMSD,test1_2,9,msm_coverage,50.617283950617285
+MSM–RMSD,test1_2,10,msm_coverage,51.851851851851855
+MSM–RMSD,test1_2,11,msm_coverage,51.851851851851855
+MSM–RMSD,test1_2,12,msm_coverage,53.39506172839506
+MSM–RMSD,test1_2,13,msm_coverage,54.01234567901235
+MSM–RMSD,test1_2,14,msm_coverage,54.01234567901235
+MSM–RMSD,test1_2,15,msm_coverage,54.01234567901235
+MSM–RMSD,test1_2,16,msm_coverage,54.01234567901235
+MSM–RMSD,test1_2,17,msm_coverage,54.01234567901235
+MSM–RMSD,test1_2,18,msm_coverage,58.333333333333336
+MSM–RMSD,test1_2,19,msm_coverage,58.641975308641975
+MSM–RMSD,test1_2,20,msm_coverage,58.641975308641975
+AL+RL,test2_AL_RL,0,msm_coverage,58.641975308641975
+AL+RL,test2_AL_RL,1,msm_coverage,65.74074074074075
+AL+RL,test2_AL_RL,2,msm_coverage,67.28395061728395
+AL+RL,test2_AL_RL,3,msm_coverage,67.28395061728395
+AL+RL,test2_AL_RL,4,msm_coverage,54.629629629629626
+AL+RL,test2_AL_RL,5,msm_coverage,55.24691358024691
+AL+RL,test2_AL_RL,6,msm_coverage,62.96296296296296
+AL+RL,test2_AL_RL,7,msm_coverage,62.96296296296296
+AL+RL,test2_AL_RL,8,msm_coverage,60.18518518518518
+AL+RL,test2_AL_RL,9,msm_coverage,62.03703703703704
+AL+RL,test2_AL_RL,10,msm_coverage,62.96296296296296
+AL+RL,test2_AL_RL,11,msm_coverage,61.72839506172839
+AL+RL,test2_AL_RL,12,msm_coverage,63.27160493827161
+AL+RL,test2_AL_RL,13,msm_coverage,62.65432098765432
+AL+RL,test2_AL_RL,14,msm_coverage,64.50617283950618
+AL+RL,test2_AL_RL,15,msm_coverage,64.81481481481481
+AL+RL,test2_AL_RL,16,msm_coverage,64.81481481481481
+AL+RL,test2_AL_RL,17,msm_coverage,66.66666666666667
+AL+RL,test2_AL_RL,18,msm_coverage,66.66666666666667
+AL+RL,test2_AL_RL,19,msm_coverage,66.66666666666667
+AL+RL,test2_AL_RL,20,msm_coverage,68.82716049382717
+AL+RL,test2_AL_RL_rep2,0,msm_coverage,58.641975308641975
+AL+RL,test2_AL_RL_rep2,1,msm_coverage,62.03703703703704
+AL+RL,test2_AL_RL_rep2,2,msm_coverage,62.34567901234568
+AL+RL,test2_AL_RL_rep2,3,msm_coverage,62.34567901234568
+AL+RL,test2_AL_RL_rep2,4,msm_coverage,63.888888888888886
+AL+RL,test2_AL_RL_rep2,5,msm_coverage,65.4320987654321
+AL+RL,test2_AL_RL_rep2,6,msm_coverage,66.9753086419753
+AL+RL,test2_AL_RL_rep2,7,msm_coverage,67.90123456790124
+AL+RL,test2_AL_RL_rep2,8,msm_coverage,67.90123456790124
+AL+RL,test2_AL_RL_rep2,9,msm_coverage,67.90123456790124
+AL+RL,test2_AL_RL_rep2,10,msm_coverage,68.20987654320987
+AL+RL,test2_AL_RL_rep2,11,msm_coverage,70.37037037037037
+AL+RL,test2_AL_RL_rep2,12,msm_coverage,73.45679012345678
+AL+RL,test2_AL_RL_rep2,13,msm_coverage,73.45679012345678
+AL+RL,test2_AL_RL_rep2,14,msm_coverage,67.28395061728395
+AL+RL,test2_AL_RL_rep2,15,msm_coverage,64.81481481481481
+AL+RL,test2_AL_RL_rep2,16,msm_coverage,64.81481481481481
+AL+RL,test2_AL_RL_rep2,17,msm_coverage,62.34567901234568
+AL+RL,test2_AL_RL_rep2,18,msm_coverage,62.34567901234568
+AL+RL,test2_AL_RL_rep2,19,msm_coverage,62.34567901234568
+AL+RL,test2_AL_RL_rep2,20,msm_coverage,59.876543209876544
+AL+RL,test2_AL_RL_rep3,0,msm_coverage,58.641975308641975
+AL+RL,test2_AL_RL_rep3,1,msm_coverage,63.58024691358025
+AL+RL,test2_AL_RL_rep3,2,msm_coverage,64.19753086419753
+AL+RL,test2_AL_RL_rep3,3,msm_coverage,63.888888888888886
+AL+RL,test2_AL_RL_rep3,4,msm_coverage,64.81481481481481
+AL+RL,test2_AL_RL_rep3,5,msm_coverage,65.12345679012346
+AL+RL,test2_AL_RL_rep3,6,msm_coverage,65.12345679012346
+AL+RL,test2_AL_RL_rep3,7,msm_coverage,65.74074074074075
+AL+RL,test2_AL_RL_rep3,8,msm_coverage,67.5925925925926
+AL+RL,test2_AL_RL_rep3,9,msm_coverage,68.20987654320987
+AL+RL,test2_AL_RL_rep3,10,msm_coverage,64.19753086419753
+AL+RL,test2_AL_RL_rep3,11,msm_coverage,64.81481481481481
+AL+RL,test2_AL_RL_rep3,12,msm_coverage,62.03703703703704
+AL+RL,test2_AL_RL_rep3,13,msm_coverage,62.03703703703704
+AL+RL,test2_AL_RL_rep3,14,msm_coverage,62.65432098765432
+AL+RL,test2_AL_RL_rep3,15,msm_coverage,62.65432098765432
+AL+RL,test2_AL_RL_rep3,16,msm_coverage,62.96296296296296
+AL+RL,test2_AL_RL_rep3,17,msm_coverage,63.58024691358025
+AL+RL,test2_AL_RL_rep3,18,msm_coverage,64.50617283950618
+AL+RL,test2_AL_RL_rep3,19,msm_coverage,64.50617283950618
+AL+RL,test2_AL_RL_rep3,20,msm_coverage,63.27160493827161
+Deep Adaptive,test3_Deep_Adaptive,0,msm_coverage,58.641975308641975
+Deep Adaptive,test3_Deep_Adaptive,1,msm_coverage,58.95061728395062
+Deep Adaptive,test3_Deep_Adaptive,2,msm_coverage,61.72839506172839
+Deep Adaptive,test3_Deep_Adaptive,3,msm_coverage,57.71604938271605
+Deep Adaptive,test3_Deep_Adaptive,4,msm_coverage,57.71604938271605
+Deep Adaptive,test3_Deep_Adaptive,5,msm_coverage,58.333333333333336
+Deep Adaptive,test3_Deep_Adaptive,6,msm_coverage,60.49382716049383
+Deep Adaptive,test3_Deep_Adaptive,7,msm_coverage,61.111111111111114
+Deep Adaptive,test3_Deep_Adaptive,8,msm_coverage,61.41975308641975
+Deep Adaptive,test3_Deep_Adaptive,9,msm_coverage,61.111111111111114
+Deep Adaptive,test3_Deep_Adaptive,10,msm_coverage,61.41975308641975
+Deep Adaptive,test3_Deep_Adaptive,11,msm_coverage,61.41975308641975
+Deep Adaptive,test3_Deep_Adaptive,12,msm_coverage,59.876543209876544
+Deep Adaptive,test3_Deep_Adaptive,13,msm_coverage,59.876543209876544
+Deep Adaptive,test3_Deep_Adaptive,14,msm_coverage,59.876543209876544
+Deep Adaptive,test3_Deep_Adaptive,15,msm_coverage,60.18518518518518
+Deep Adaptive,test3_Deep_Adaptive,16,msm_coverage,61.111111111111114
+Deep Adaptive,test3_Deep_Adaptive,17,msm_coverage,61.41975308641975
+Deep Adaptive,test3_Deep_Adaptive,18,msm_coverage,62.03703703703704
+Deep Adaptive,test3_Deep_Adaptive,19,msm_coverage,60.80246913580247
+Deep Adaptive,test3_Deep_Adaptive,20,msm_coverage,62.65432098765432
+Deep Adaptive,test3_Deep_Adaptive_1,0,msm_coverage,58.641975308641975
+Deep Adaptive,test3_Deep_Adaptive_1,1,msm_coverage,58.641975308641975
+Deep Adaptive,test3_Deep_Adaptive_1,2,msm_coverage,62.34567901234568
+Deep Adaptive,test3_Deep_Adaptive_1,3,msm_coverage,66.9753086419753
+Deep Adaptive,test3_Deep_Adaptive_1,4,msm_coverage,60.80246913580247
+Deep Adaptive,test3_Deep_Adaptive_1,5,msm_coverage,61.111111111111114
+Deep Adaptive,test3_Deep_Adaptive_1,6,msm_coverage,61.41975308641975
+Deep Adaptive,test3_Deep_Adaptive_1,7,msm_coverage,61.41975308641975
+Deep Adaptive,test3_Deep_Adaptive_1,8,msm_coverage,60.18518518518518
+Deep Adaptive,test3_Deep_Adaptive_1,9,msm_coverage,60.18518518518518
+Deep Adaptive,test3_Deep_Adaptive_1,10,msm_coverage,50.30864197530864
+Deep Adaptive,test3_Deep_Adaptive_1,11,msm_coverage,50.30864197530864
+Deep Adaptive,test3_Deep_Adaptive_1,12,msm_coverage,50.30864197530864
+Deep Adaptive,test3_Deep_Adaptive_1,13,msm_coverage,50.30864197530864
+Deep Adaptive,test3_Deep_Adaptive_1,14,msm_coverage,50.30864197530864
+Deep Adaptive,test3_Deep_Adaptive_1,15,msm_coverage,50.617283950617285
+Deep Adaptive,test3_Deep_Adaptive_1,16,msm_coverage,60.49382716049383
+Deep Adaptive,test3_Deep_Adaptive_1,17,msm_coverage,60.80246913580247
+Deep Adaptive,test3_Deep_Adaptive_1,18,msm_coverage,63.27160493827161
+Deep Adaptive,test3_Deep_Adaptive_1,19,msm_coverage,63.27160493827161
+Deep Adaptive,test3_Deep_Adaptive_1,20,msm_coverage,63.27160493827161
+Deep Adaptive,test3_Deep_Adaptive_2,0,msm_coverage,58.641975308641975
+Deep Adaptive,test3_Deep_Adaptive_2,1,msm_coverage,57.407407407407405
+Deep Adaptive,test3_Deep_Adaptive_2,2,msm_coverage,58.95061728395062
+Deep Adaptive,test3_Deep_Adaptive_2,3,msm_coverage,58.02469135802469
+Deep Adaptive,test3_Deep_Adaptive_2,4,msm_coverage,60.49382716049383
+Deep Adaptive,test3_Deep_Adaptive_2,5,msm_coverage,59.5679012345679
+Deep Adaptive,test3_Deep_Adaptive_2,6,msm_coverage,61.111111111111114
+Deep Adaptive,test3_Deep_Adaptive_2,7,msm_coverage,61.41975308641975
+Deep Adaptive,test3_Deep_Adaptive_2,8,msm_coverage,61.111111111111114
+Deep Adaptive,test3_Deep_Adaptive_2,9,msm_coverage,61.41975308641975
+Deep Adaptive,test3_Deep_Adaptive_2,10,msm_coverage,61.72839506172839
+Deep Adaptive,test3_Deep_Adaptive_2,11,msm_coverage,62.03703703703704
+Deep Adaptive,test3_Deep_Adaptive_2,12,msm_coverage,62.65432098765432
+Deep Adaptive,test3_Deep_Adaptive_2,13,msm_coverage,63.27160493827161
+Deep Adaptive,test3_Deep_Adaptive_2,14,msm_coverage,63.58024691358025
+Deep Adaptive,test3_Deep_Adaptive_2,15,msm_coverage,63.58024691358025
+Deep Adaptive,test3_Deep_Adaptive_2,16,msm_coverage,66.35802469135803
+Deep Adaptive,test3_Deep_Adaptive_2,17,msm_coverage,66.9753086419753
+Deep Adaptive,test3_Deep_Adaptive_2,18,msm_coverage,66.9753086419753
+Deep Adaptive,test3_Deep_Adaptive_2,19,msm_coverage,67.90123456790124
+Deep Adaptive,test3_Deep_Adaptive_2,20,msm_coverage,69.75308641975309

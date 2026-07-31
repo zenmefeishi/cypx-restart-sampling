@@ -1,0 +1,4 @@
+strategy,discovery_set_size,random_support_definition,strategy_support_definition
+MSM–RMSD,22,<2 replicates,>=2 replicates
+AL+RL,15,<2 replicates,>=2 replicates
+Deep Adaptive,11,<2 replicates,>=2 replicates

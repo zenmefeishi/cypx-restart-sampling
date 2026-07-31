@@ -1,0 +1,8 @@
+Kruskal-Wallis p-values (strategy groups, rep-level):
+  msm_coverage_pct: 0.5911
+  fel_area_pct: 0.5062
+  sparse_fill_pct: 0.5777
+  closed_oversample_pct: 0.157
+  mean_restart_rmsd_nm: 0.05855
+
+Note: Kruskal–Wallis uses rep-level values (n=3 per strategy when all replicates are available).

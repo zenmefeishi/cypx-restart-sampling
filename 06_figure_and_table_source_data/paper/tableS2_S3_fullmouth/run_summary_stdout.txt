@@ -1,0 +1,21 @@
+
+Tables S2 and S3 generated.
+==================================================================================
+
+Table S2:
+Final fixed-grid coverage (%): H=0.7436; asymptotic p=0.8629; exact p=0.9006; Holm p=1.0000; epsilon²=0.0000
+Robust sparse-state filling (%): H=1.0678; asymptotic p=0.7848; exact p=0.8197; Holm p=1.0000; epsilon²=0.0000
+Mean cycle-wise minimum restart Cα RMSD (Å): H=7.4615; asymptotic p=0.0586; exact p=0.0293; Holm p=0.0879; epsilon²=0.5577
+
+Table S3:
+Final fixed-grid coverage (%) vs Robust sparse-state filling (%): rho=0.9912; p=3.99e-10; Very strong positive; nominally significant
+Final fixed-grid coverage (%) vs Mean cycle-wise minimum restart Cα RMSD (Å): rho=0.5175; p=0.0849; Moderate positive; not nominally significant
+Robust sparse-state filling (%) vs Mean cycle-wise minimum restart Cα RMSD (Å): rho=0.5639; p=0.0562; Moderate positive; not nominally significant
+
+Outputs:
+/mnt/d/cypx/paper/tableS2_S3_fullmouth/TableS2_statistical_tests.csv
+/mnt/d/cypx/paper/tableS2_S3_fullmouth/TableS2_statistical_tests_word_ready.tsv
+/mnt/d/cypx/paper/tableS2_S3_fullmouth/TableS3_metric_correlations.csv
+/mnt/d/cypx/paper/tableS2_S3_fullmouth/TableS3_metric_correlations_word_ready.tsv
+/mnt/d/cypx/paper/tableS2_S3_fullmouth/TableS2_S3_combined_word_ready.tsv
+/mnt/d/cypx/paper/tableS2_S3_fullmouth/TableS2_S3_caption_and_footnotes.txt

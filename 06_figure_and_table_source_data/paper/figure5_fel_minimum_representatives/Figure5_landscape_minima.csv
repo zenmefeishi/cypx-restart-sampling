@@ -1,0 +1,5 @@
+strategy,landscape_key,probability_key,x_index,y_index,grid_min_d_mouth_A,grid_min_d_cover_A,grid_min_relative_value_kJ_mol,mean_probability_at_minimum,x_left_A,x_right_A,y_lower_A,y_upper_A,probability_max_x_index,probability_max_y_index,minimum_matches_probability_maximum
+Random,Random_relative_landscape_kJ_mol,Random_mean_probability,32,34,29.0,25.246153846153845,-0.0,0.005340549316665863,28.923076923076923,29.076923076923077,25.184615384615384,25.307692307692307,32,34,True
+MSM–RMSD,MSM_RMSD_relative_landscape_kJ_mol,MSM_RMSD_mean_probability,30,30,28.692307692307693,24.753846153846155,-0.0,0.003777916040734282,28.615384615384617,28.76923076923077,24.692307692307693,24.815384615384616,30,30,True
+AL+RL,ALplusRL_relative_landscape_kJ_mol,ALplusRL_mean_probability,37,32,29.76923076923077,25.0,-0.0,0.0036800637682188955,29.692307692307693,29.846153846153847,24.93846153846154,25.06153846153846,37,32,True
+Deep Adaptive,Deep_Adaptive_relative_landscape_kJ_mol,Deep_Adaptive_mean_probability,38,29,29.923076923076923,24.630769230769232,-0.0,0.0036550580509254085,29.846153846153847,30.0,24.56923076923077,24.692307692307693,38,29,True

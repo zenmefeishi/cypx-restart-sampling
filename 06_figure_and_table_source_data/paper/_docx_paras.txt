@@ -1,0 +1,39 @@
+15: Materials and Methods
+16: Molecular dynamics system and simulation protocol
+17: All-atom molecular dynamics (MD) simulations of Bacillus subtilis cytochrome P450 CypX were carried out in GROMACS using
+18: Iterative resampling workflow
+19: After the shared 1.0 µs baseline, four restart-selection protocols were evaluated under matched computational budgets. E
+20: Collective variables and two-dimensional free-energy landscapes
+21: The mouth coordinate (d_mouth) reports opening at the substrate-channel entrance and was defined as the center-of-geomet
+22: Two-dimensional free-energy landscapes (FELs) were constructed on the (d_mouth, d_cover) plane following a unified histo
+23: Joint distributions were estimated with two-dimensional histograms using 80 bins per axis by default. For short pooled t
+25: where k_B = 0.008314 kJ mol⁻¹ K⁻¹. Reliability of each grid point was assessed from the unsmoothed occupancy: bins with 
+26: Landscapes were rendered as filled contours on a regular grid using the turbo colormap, with iso-energy lines overlaid a
+27: Markov state model discretization
+28: Intelligent selection schemes used a lightweight Markov state model (MSM) proxy built from the current trajectory pool. 
+29: Restart-selection strategies
+30: Four restart-selection protocols were compared, all branching from the same CypX 1.0 µs baseline. Intelligent schemes sh
+34: where indices are clamped to [0, N_b - 1]. Let n_occ(s) denote the occupancy count of state s and n_out(s) the number of
+36: Structural novelty relative to previously used restart structures is quantified as the minimum Cα RMSD (nm) to any earli
+37: Random resampling.
+38: As the unbiased baseline, each cycle selected a trajectory and time point uniformly at random from the pool, correspondi
+40: MSM–RMSD diversity sampling.
+41: For each candidate frame in state s, the combined selection score balances exploration of under-sampled MSM bins with ge
+43: with default weights w_MSM = w_RMSD = 1.0. The restart frame for the cycle is
+45: Active-learning / reinforcement-learning (AL+RL) scoring.
+46: AL+RL selection augments the MSM and RMSD terms with CV-based biases that promote open-like mouth geometries and penaliz
+48: where clip(x, 0, 1) restricts x to [0, 1]. The crowded-closed penalty for state s is
+50: and the scalar reward for candidate i is
+52: with default weights w_MSM = 1.0, w_RMSD = 1.0, w_open = 0.35, and w_cc = 0.85. Selection follows an ε-greedy rule (ε = 
+54: Deep adaptive sampling.
+55: Deep adaptive sampling replaces the hand-crafted reward with a neural CV scorer trained each cycle against MSM-derived t
+58: For each pooled frame, the teacher target is
+60: A multilayer perceptron f_θ : R^2 → R (two hidden layers of 64 units) is fit by minimizing mean-squared error on a subsa
+62: After retraining, each of the K candidates receives a network score ŷ_i = f_θ(x_m,i, x_c,i). Optionally, RMSD novelty ma
+64: The same ε-greedy policy (ε = 0.12) is applied to S_i^deep, and θ is refit at every cycle so that the scorer tracks the 
+65: Structural comparison metrics
+66: Pairwise Cα RMSD values for novelty scoring were computed after least-squares fitting of protein Cα atoms. Reference coo
+67: Data analysis
+68: Strategy comparison used the unified post-processing pipeline described above. For each of the three independent replica
+70: References
+71: [1] Y. Wang, Y. Li, Conformational gating governs ligand recognition in Bacillus subtilis cytochrome P450 CypX, Phys. Ch

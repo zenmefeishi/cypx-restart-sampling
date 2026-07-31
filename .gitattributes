@@ -1,0 +1,31 @@
+* text=auto
+
+*.py      text eol=lf
+*.sh      text eol=lf
+*.md      text eol=lf
+*.txt     text eol=lf
+*.json    text eol=lf
+*.jsonl   text eol=lf
+*.csv     text eol=lf
+*.tsv     text eol=lf
+*.xvg     text eol=lf
+*.mdp     text eol=lf
+*.top     text eol=lf
+*.itp     text eol=lf
+*.ndx     text eol=lf
+*.gro     text eol=lf
+*.pdb     text eol=lf
+*.cxc     text eol=lf
+*.svg     text eol=lf
+
+*.npz     binary
+*.npy     binary
+*.gz      binary
+*.zip     binary
+*.tar     binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.pdf     binary
+*.xlsx    binary
+*.docx    binary

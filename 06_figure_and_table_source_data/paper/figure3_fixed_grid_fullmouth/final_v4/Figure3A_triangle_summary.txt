@@ -1,0 +1,19 @@
+Final full-mouth Figure 3A triangle-scatter summary
+========================================================================
+
+Plot definition:
+Filled symbols represent independent replicates.
+Thin lightly shaded polygons connect the three replicates
+of each strategy for visual grouping only.
+Large open symbols represent strategy means.
+The polygons do not represent confidence regions.
+
+Across all 12 independent replicates:
+Spearman rho=0.563924, p=0.056167
+Pearson r=0.377631, p=0.226194
+
+Strategy summaries:
+Random         sparse filling = 25.83 ± 13.76%; restart RMSD = 1.573 ± 0.192 Å; polygon area = 1.434592
+MSM–RMSD       sparse filling = 35.95 ± 20.72%; restart RMSD = 1.878 ± 0.093 Å; polygon area = 2.718106
+AL+RL          sparse filling = 26.00 ± 9.88%; restart RMSD = 1.901 ± 0.154 Å; polygon area = 1.350574
+Deep Adaptive  sparse filling = 23.56 ± 10.59%; restart RMSD = 1.686 ± 0.052 Å; polygon area = 0.832453

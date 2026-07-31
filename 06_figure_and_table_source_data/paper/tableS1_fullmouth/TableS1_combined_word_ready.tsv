@@ -1,0 +1,23 @@
+Table S1A. Replicate-level exploration metrics
+
+Sampling strategy	Replicate	Final fixed-grid coverage (%)	Robust sparse-state filling (%)	Mean cycle-wise minimum restart Cα RMSD (Å)
+Random	1	29.32	15.18	1.381
+Random	2	35.80	20.94	1.575
+Random	3	48.15	41.36	1.764
+MSM–RMSD	1	60.80	59.69	1.826
+MSM–RMSD	2	34.57	21.47	1.986
+MSM–RMSD	3	36.73	26.70	1.822
+AL+RL	1	41.98	34.55	1.956
+AL+RL	2	37.35	28.27	2.021
+AL+RL	3	30.56	15.18	1.727
+Deep Adaptive	1	33.95	19.37	1.627
+Deep Adaptive	2	43.21	35.60	1.723
+Deep Adaptive	3	33.02	15.71	1.708
+
+Table S1B. Descriptive statistics across three replicates
+
+Sampling strategy	Final fixed-grid coverage (%), mean ± SD	Final fixed-grid coverage (%), median [range]	Final fixed-grid coverage (%), CV (%)	Robust sparse-state filling (%), mean ± SD	Robust sparse-state filling (%), median [range]	Robust sparse-state filling (%), CV (%)	Mean cycle-wise minimum restart Cα RMSD (Å), mean ± SD	Mean cycle-wise minimum restart Cα RMSD (Å), median [range]	Mean cycle-wise minimum restart Cα RMSD (Å), CV (%)
+Random	37.76 ± 9.56	35.80 [29.32–48.15]	25.33	25.83 ± 13.76	20.94 [15.18–41.36]	53.26	1.573 ± 0.192	1.575 [1.381–1.764]	12.17
+MSM–RMSD	44.03 ± 14.56	36.73 [34.57–60.80]	33.07	35.95 ± 20.72	26.70 [21.47–59.69]	57.64	1.878 ± 0.093	1.826 [1.822–1.986]	4.98
+AL+RL	36.63 ± 5.74	37.35 [30.56–41.98]	15.68	26.00 ± 9.88	28.27 [15.18–34.55]	38.01	1.901 ± 0.154	1.956 [1.727–2.021]	8.12
+Deep Adaptive	36.73 ± 5.63	33.95 [33.02–43.21]	15.33	23.56 ± 10.59	19.37 [15.71–35.60]	44.94	1.686 ± 0.052	1.708 [1.627–1.723]	3.06

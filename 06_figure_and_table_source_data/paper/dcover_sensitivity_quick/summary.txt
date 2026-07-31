@@ -1,0 +1,13 @@
+CypX d_cover sensitivity analysis
+============================================================
+Pearson r = 0.668155
+Spearman rho = 0.659808
+Median |delta| = 0.7158 A
+P95 |delta| = 1.7368 A
+Coverage-rank Spearman rho = nan
+
+Replicate-supported sparse-cell overlap:
+Random         current=  0 fixed=  0 shared=  0 Jaccard=1.000
+MSM–RMSD       current=  0 fixed=  0 shared=  0 Jaccard=1.000
+AL+RL          current=  0 fixed=  0 shared=  0 Jaccard=1.000
+Deep Adaptive  current=  0 fixed=  0 shared=  0 Jaccard=1.000

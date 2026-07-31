@@ -1,0 +1,4 @@
+Metric 1	Metric 2	Spearman ρ	p	Interpretation
+Final fixed-grid coverage (%)	Robust sparse-state filling (%)	0.9912	3.99e-10	Very strong positive; nominally significant
+Final fixed-grid coverage (%)	Mean cycle-wise minimum restart Cα RMSD (Å)	0.5175	0.0849	Moderate positive; not nominally significant
+Robust sparse-state filling (%)	Mean cycle-wise minimum restart Cα RMSD (Å)	0.5639	0.0562	Moderate positive; not nominally significant

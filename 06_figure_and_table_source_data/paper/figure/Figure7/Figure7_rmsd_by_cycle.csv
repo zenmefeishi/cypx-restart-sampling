@@ -1,0 +1,229 @@
+strategy,bundle,rep,cycle,min_rmsd_nm
+Random,random,1,2,0.174120
+Random,random,1,3,0.153931
+Random,random,1,4,0.129838
+Random,random,1,5,0.151136
+Random,random,1,6,0.139278
+Random,random,1,7,0.092356
+Random,random,1,8,0.141318
+Random,random,1,9,0.122428
+Random,random,1,10,0.117238
+Random,random,1,11,0.110639
+Random,random,1,12,0.184907
+Random,random,1,13,0.125844
+Random,random,1,14,0.155065
+Random,random,1,15,0.107955
+Random,random,1,16,0.109241
+Random,random,1,17,0.178050
+Random,random,1,18,0.129635
+Random,random,1,19,0.113069
+Random,random,1,20,0.173187
+Random,random1,2,2,0.110907
+Random,random1,2,3,0.317692
+Random,random1,2,4,0.184483
+Random,random1,2,5,0.209638
+Random,random1,2,6,0.128361
+Random,random1,2,7,0.086469
+Random,random1,2,8,0.196418
+Random,random1,2,9,0.133122
+Random,random1,2,10,0.153419
+Random,random1,2,11,0.178683
+Random,random1,2,12,0.131480
+Random,random1,2,13,0.222709
+Random,random1,2,14,0.148197
+Random,random1,2,15,0.138309
+Random,random1,2,16,0.163289
+Random,random1,2,17,0.092813
+Random,random1,2,18,0.151288
+Random,random1,2,19,0.084624
+Random,random1,2,20,0.150924
+Random,random2,3,2,0.238132
+Random,random2,3,3,0.117204
+Random,random2,3,4,0.181066
+Random,random2,3,5,0.166757
+Random,random2,3,6,0.209695
+Random,random2,3,7,0.146903
+Random,random2,3,8,0.127798
+Random,random2,3,9,0.153508
+Random,random2,3,10,0.235565
+Random,random2,3,11,0.123557
+Random,random2,3,12,0.222664
+Random,random2,3,13,0.182900
+Random,random2,3,14,0.128461
+Random,random2,3,15,0.233849
+Random,random2,3,16,0.174137
+Random,random2,3,17,0.206708
+Random,random2,3,18,0.162369
+Random,random2,3,19,0.166650
+Random,random2,3,20,0.166653
+MSM–RMSD,test1,1,2,0.193516
+MSM–RMSD,test1,1,3,0.178736
+MSM–RMSD,test1,1,4,0.230595
+MSM–RMSD,test1,1,5,0.144782
+MSM–RMSD,test1,1,6,0.167134
+MSM–RMSD,test1,1,7,0.227741
+MSM–RMSD,test1,1,8,0.190832
+MSM–RMSD,test1,1,9,0.197370
+MSM–RMSD,test1,1,10,0.152874
+MSM–RMSD,test1,1,11,0.194893
+MSM–RMSD,test1,1,12,0.179136
+MSM–RMSD,test1,1,13,0.135056
+MSM–RMSD,test1,1,14,0.188475
+MSM–RMSD,test1,1,15,0.183800
+MSM–RMSD,test1,1,16,0.184146
+MSM–RMSD,test1,1,17,0.193928
+MSM–RMSD,test1,1,18,0.216468
+MSM–RMSD,test1,1,19,0.197317
+MSM–RMSD,test1,1,20,0.108388
+MSM–RMSD,test1_1,2,2,0.144437
+MSM–RMSD,test1_1,2,3,0.207928
+MSM–RMSD,test1_1,2,4,0.220360
+MSM–RMSD,test1_1,2,5,0.122345
+MSM–RMSD,test1_1,2,6,0.299338
+MSM–RMSD,test1_1,2,7,0.163425
+MSM–RMSD,test1_1,2,8,0.134171
+MSM–RMSD,test1_1,2,9,0.183713
+MSM–RMSD,test1_1,2,10,0.227822
+MSM–RMSD,test1_1,2,11,0.208525
+MSM–RMSD,test1_1,2,12,0.263970
+MSM–RMSD,test1_1,2,13,0.189645
+MSM–RMSD,test1_1,2,14,0.171587
+MSM–RMSD,test1_1,2,15,0.326434
+MSM–RMSD,test1_1,2,16,0.161239
+MSM–RMSD,test1_1,2,17,0.251179
+MSM–RMSD,test1_1,2,18,0.129709
+MSM–RMSD,test1_1,2,19,0.158863
+MSM–RMSD,test1_1,2,20,0.208339
+MSM–RMSD,test1_2,3,2,0.290386
+MSM–RMSD,test1_2,3,3,0.227171
+MSM–RMSD,test1_2,3,4,0.170188
+MSM–RMSD,test1_2,3,5,0.181602
+MSM–RMSD,test1_2,3,6,0.208666
+MSM–RMSD,test1_2,3,7,0.163906
+MSM–RMSD,test1_2,3,8,0.164333
+MSM–RMSD,test1_2,3,9,0.154844
+MSM–RMSD,test1_2,3,10,0.257686
+MSM–RMSD,test1_2,3,11,0.136903
+MSM–RMSD,test1_2,3,12,0.170225
+MSM–RMSD,test1_2,3,13,0.169280
+MSM–RMSD,test1_2,3,14,0.126461
+MSM–RMSD,test1_2,3,15,0.278198
+MSM–RMSD,test1_2,3,16,0.170267
+MSM–RMSD,test1_2,3,17,0.135938
+MSM–RMSD,test1_2,3,18,0.123348
+MSM–RMSD,test1_2,3,19,0.160291
+MSM–RMSD,test1_2,3,20,0.171566
+AL+RL,test2_AL_RL,1,2,0.221212
+AL+RL,test2_AL_RL,1,3,0.267772
+AL+RL,test2_AL_RL,1,4,0.247322
+AL+RL,test2_AL_RL,1,5,0.244312
+AL+RL,test2_AL_RL,1,6,0.215682
+AL+RL,test2_AL_RL,1,7,0.172994
+AL+RL,test2_AL_RL,1,8,0.220507
+AL+RL,test2_AL_RL,1,9,0.189365
+AL+RL,test2_AL_RL,1,10,0.108917
+AL+RL,test2_AL_RL,1,11,0.176483
+AL+RL,test2_AL_RL,1,12,0.238526
+AL+RL,test2_AL_RL,1,13,0.172353
+AL+RL,test2_AL_RL,1,14,0.191219
+AL+RL,test2_AL_RL,1,15,0.217657
+AL+RL,test2_AL_RL,1,16,0.187017
+AL+RL,test2_AL_RL,1,17,0.109728
+AL+RL,test2_AL_RL,1,18,0.206176
+AL+RL,test2_AL_RL,1,19,0.167541
+AL+RL,test2_AL_RL,1,20,0.156163
+AL+RL,test2_AL_RL_rep2,2,2,0.392456
+AL+RL,test2_AL_RL_rep2,2,3,0.262325
+AL+RL,test2_AL_RL_rep2,2,4,0.203507
+AL+RL,test2_AL_RL_rep2,2,5,0.192025
+AL+RL,test2_AL_RL_rep2,2,6,0.181948
+AL+RL,test2_AL_RL_rep2,2,7,0.172476
+AL+RL,test2_AL_RL_rep2,2,8,0.168402
+AL+RL,test2_AL_RL_rep2,2,9,0.168778
+AL+RL,test2_AL_RL_rep2,2,10,0.169097
+AL+RL,test2_AL_RL_rep2,2,11,0.167376
+AL+RL,test2_AL_RL_rep2,2,12,0.195999
+AL+RL,test2_AL_RL_rep2,2,13,0.151365
+AL+RL,test2_AL_RL_rep2,2,14,0.137893
+AL+RL,test2_AL_RL_rep2,2,15,0.258233
+AL+RL,test2_AL_RL_rep2,2,16,0.224034
+AL+RL,test2_AL_RL_rep2,2,17,0.146070
+AL+RL,test2_AL_RL_rep2,2,18,0.156074
+AL+RL,test2_AL_RL_rep2,2,19,0.295041
+AL+RL,test2_AL_RL_rep2,2,20,0.189822
+AL+RL,test2_AL_RL_rep3,3,2,0.193332
+AL+RL,test2_AL_RL_rep3,3,3,0.182141
+AL+RL,test2_AL_RL_rep3,3,4,0.188248
+AL+RL,test2_AL_RL_rep3,3,5,0.171033
+AL+RL,test2_AL_RL_rep3,3,6,0.229176
+AL+RL,test2_AL_RL_rep3,3,7,0.164997
+AL+RL,test2_AL_RL_rep3,3,8,0.215243
+AL+RL,test2_AL_RL_rep3,3,9,0.172649
+AL+RL,test2_AL_RL_rep3,3,10,0.123593
+AL+RL,test2_AL_RL_rep3,3,11,0.128907
+AL+RL,test2_AL_RL_rep3,3,12,0.217569
+AL+RL,test2_AL_RL_rep3,3,13,0.166210
+AL+RL,test2_AL_RL_rep3,3,14,0.115892
+AL+RL,test2_AL_RL_rep3,3,15,0.182764
+AL+RL,test2_AL_RL_rep3,3,16,0.210415
+AL+RL,test2_AL_RL_rep3,3,17,0.148721
+AL+RL,test2_AL_RL_rep3,3,18,0.193255
+AL+RL,test2_AL_RL_rep3,3,19,0.155037
+AL+RL,test2_AL_RL_rep3,3,20,0.122548
+Deep Adaptive,test3_Deep_Adaptive,1,2,0.186033
+Deep Adaptive,test3_Deep_Adaptive,1,3,0.324289
+Deep Adaptive,test3_Deep_Adaptive,1,4,0.125008
+Deep Adaptive,test3_Deep_Adaptive,1,5,0.226819
+Deep Adaptive,test3_Deep_Adaptive,1,6,0.172098
+Deep Adaptive,test3_Deep_Adaptive,1,7,0.109146
+Deep Adaptive,test3_Deep_Adaptive,1,8,0.130614
+Deep Adaptive,test3_Deep_Adaptive,1,9,0.163608
+Deep Adaptive,test3_Deep_Adaptive,1,10,0.154980
+Deep Adaptive,test3_Deep_Adaptive,1,11,0.186790
+Deep Adaptive,test3_Deep_Adaptive,1,12,0.126726
+Deep Adaptive,test3_Deep_Adaptive,1,13,0.154368
+Deep Adaptive,test3_Deep_Adaptive,1,14,0.105632
+Deep Adaptive,test3_Deep_Adaptive,1,15,0.150697
+Deep Adaptive,test3_Deep_Adaptive,1,16,0.246528
+Deep Adaptive,test3_Deep_Adaptive,1,17,0.194756
+Deep Adaptive,test3_Deep_Adaptive,1,18,0.169186
+Deep Adaptive,test3_Deep_Adaptive,1,19,0.000000
+Deep Adaptive,test3_Deep_Adaptive,1,20,0.153073
+Deep Adaptive,test3_Deep_Adaptive_1,2,2,0.194872
+Deep Adaptive,test3_Deep_Adaptive_1,2,3,0.227616
+Deep Adaptive,test3_Deep_Adaptive_1,2,4,0.154227
+Deep Adaptive,test3_Deep_Adaptive_1,2,5,0.190681
+Deep Adaptive,test3_Deep_Adaptive_1,2,6,0.112020
+Deep Adaptive,test3_Deep_Adaptive_1,2,7,0.130200
+Deep Adaptive,test3_Deep_Adaptive_1,2,8,0.238048
+Deep Adaptive,test3_Deep_Adaptive_1,2,9,0.108597
+Deep Adaptive,test3_Deep_Adaptive_1,2,10,0.142922
+Deep Adaptive,test3_Deep_Adaptive_1,2,11,0.216471
+Deep Adaptive,test3_Deep_Adaptive_1,2,12,0.218907
+Deep Adaptive,test3_Deep_Adaptive_1,2,13,0.180559
+Deep Adaptive,test3_Deep_Adaptive_1,2,14,0.134352
+Deep Adaptive,test3_Deep_Adaptive_1,2,15,0.132369
+Deep Adaptive,test3_Deep_Adaptive_1,2,16,0.178699
+Deep Adaptive,test3_Deep_Adaptive_1,2,17,0.139385
+Deep Adaptive,test3_Deep_Adaptive_1,2,18,0.229255
+Deep Adaptive,test3_Deep_Adaptive_1,2,19,0.188563
+Deep Adaptive,test3_Deep_Adaptive_1,2,20,0.155432
+Deep Adaptive,test3_Deep_Adaptive_2,3,2,0.187362
+Deep Adaptive,test3_Deep_Adaptive_2,3,3,0.179146
+Deep Adaptive,test3_Deep_Adaptive_2,3,4,0.188800
+Deep Adaptive,test3_Deep_Adaptive_2,3,5,0.193637
+Deep Adaptive,test3_Deep_Adaptive_2,3,6,0.139251
+Deep Adaptive,test3_Deep_Adaptive_2,3,7,0.181517
+Deep Adaptive,test3_Deep_Adaptive_2,3,8,0.142620
+Deep Adaptive,test3_Deep_Adaptive_2,3,9,0.184097
+Deep Adaptive,test3_Deep_Adaptive_2,3,10,0.129375
+Deep Adaptive,test3_Deep_Adaptive_2,3,11,0.285661
+Deep Adaptive,test3_Deep_Adaptive_2,3,12,0.112460
+Deep Adaptive,test3_Deep_Adaptive_2,3,13,0.207455
+Deep Adaptive,test3_Deep_Adaptive_2,3,14,0.151237
+Deep Adaptive,test3_Deep_Adaptive_2,3,15,0.171880
+Deep Adaptive,test3_Deep_Adaptive_2,3,16,0.160531
+Deep Adaptive,test3_Deep_Adaptive_2,3,17,0.146405
+Deep Adaptive,test3_Deep_Adaptive_2,3,18,0.192923
+Deep Adaptive,test3_Deep_Adaptive_2,3,19,0.142656
+Deep Adaptive,test3_Deep_Adaptive_2,3,20,0.142556

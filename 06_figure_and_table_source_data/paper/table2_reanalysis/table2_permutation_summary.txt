@@ -1,0 +1,50 @@
+Exact permutation analysis for revised Table 2
+==============================================================================
+
+Replicate-level observations: 12
+Strategies: 4
+Replicates per strategy: 3
+Exact labelled assignments: 369600
+
+Overall tests:
+
+Final fixed-grid coverage (%)
+  H = 1.153846
+  Asymptotic p = 0.764094
+  Exact permutation p = 0.805649
+  Exploratory epsilon-squared = 0.000000
+
+Robust sparse-state filling (%)
+  H = 1.042105
+  Asymptotic p = 0.791065
+  Exact permutation p = 0.827922
+  Exploratory epsilon-squared = 0.000000
+
+Mean cycle-wise minimum restart Cα RMSD (Å)
+  H = 7.461538
+  Asymptotic p = 0.058555
+  Exact permutation p = 0.029286
+  Exploratory epsilon-squared = 0.557692
+
+Spearman correlations among metrics:
+  Final fixed-grid coverage (%) vs Robust sparse-state filling (%): rho=0.959721, p=0.000001
+  Final fixed-grid coverage (%) vs Mean cycle-wise minimum restart Cα RMSD (Å): rho=0.573427, p=0.051266
+  Robust sparse-state filling (%) vs Mean cycle-wise minimum restart Cα RMSD (Å): rho=0.532400, p=0.074756
+
+Strategy summaries:
+Random
+  Final fixed-grid coverage (%): 35.905350 ± 9.010725; median=31.172840; range=30.246914–46.296296; CV=25.10%
+  Robust sparse-state filling (%): 25.561313 ± 13.334631; median=18.652850; range=17.098446–40.932642; CV=52.17%
+  Mean cycle-wise minimum restart Cα RMSD (Å): 1.573447 ± 0.191524; median=1.575015; range=1.381144–1.764182; CV=12.17%
+MSM–RMSD
+  Final fixed-grid coverage (%): 43.004115 ± 12.764252; median=36.419753; range=34.876543–57.716049; CV=29.68%
+  Robust sparse-state filling (%): 36.614853 ± 19.082089; median=27.461140; range=23.834197–58.549223; CV=52.12%
+  Mean cycle-wise minimum restart Cα RMSD (Å): 1.877936 ± 0.093444; median=1.826287; range=1.821717–1.985804; CV=4.98%
+AL+RL
+  Final fixed-grid coverage (%): 36.522634 ± 5.987442; median=39.506173; range=29.629630–40.432099; CV=16.39%
+  Robust sparse-state filling (%): 27.806563 ± 10.872602; median=31.606218; range=15.544041–36.269430; CV=39.10%
+  Mean cycle-wise minimum restart Cα RMSD (Å): 1.901450 ± 0.154364; median=1.955923; range=1.727235–2.021191; CV=8.12%
+Deep Adaptive
+  Final fixed-grid coverage (%): 36.316872 ± 7.040375; median=32.407407; range=32.098765–44.444444; CV=19.39%
+  Robust sparse-state filling (%): 25.388601 ± 12.184431; median=19.689119; range=17.098446–39.378238; CV=47.99%
+  Mean cycle-wise minimum restart Cα RMSD (Å): 1.685670 ± 0.051628; median=1.707595; range=1.626697–1.722717; CV=3.06%

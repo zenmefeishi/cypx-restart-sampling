@@ -1,0 +1,106 @@
+[LOAD] Random: peak center=(29.0000, 25.2462) Å
+[LOAD] MSM–RMSD: peak center=(28.6923, 24.7538) Å
+[LOAD] AL+RL: peak center=(29.7692, 25.0000) Å
+[LOAD] Deep Adaptive: peak center=(29.9231, 24.6308) Å
+
+Figure 5 representative-frame candidate search
+================================================================================
+Numeric probability grids: /mnt/d/cypx/paper/figure2_final_65x65/Figure2_final_65x65_numeric_grids.npz
+CV cache root: /mnt/d/cypx/_figure3_cv_cache
+Distance mode: angstrom; x-bin width=0.153846 Å; y-bin width=0.123077 Å
+Top candidates per strategy/scope: 20
+
+Random
+------
+Peak bin: x=32, y=34; d_mouth=28.9231-29.0769 Å; d_cover=25.1846-25.3077 Å
+Peak center: d_mouth=29.0000 Å; d_cover=25.2462 Å
+Mean probability at peak: 5.3405493167e-03
+Raw real-frame records searched: 150063
+
+  Scope: pooled_all
+    Best overall: rep1 random/p0_1us, frame=7642, time=764200.000000 ps
+    CV: d_mouth=29.000000 Å, d_cover=25.250000 Å
+    Distance to peak: 0.003846 Å (0.031250 bin units)
+    Inside exact peak bin: True
+    Shared baseline frame: True
+
+  Scope: restart_only
+    Best overall: rep2 random1/c08_0p2us, frame=1128, time=112800.000000 ps
+    CV: d_mouth=29.000000 Å, d_cover=25.250000 Å
+    Distance to peak: 0.003846 Å (0.031250 bin units)
+    Inside exact peak bin: True
+    Shared baseline frame: False
+
+MSM–RMSD
+--------
+Peak bin: x=30, y=30; d_mouth=28.6154-28.7692 Å; d_cover=24.6923-24.8154 Å
+Peak center: d_mouth=28.6923 Å; d_cover=24.7538 Å
+Mean probability at peak: 3.7779160407e-03
+Raw real-frame records searched: 150063
+
+  Scope: pooled_all
+    Best overall: rep1 test1/c08_0p2us, frame=686, time=68600.000000 ps
+    CV: d_mouth=28.690000 Å, d_cover=24.750000 Å
+    Distance to peak: 0.004485 Å (0.034664 bin units)
+    Inside exact peak bin: True
+    Shared baseline frame: False
+
+  Scope: restart_only
+    Best overall: rep1 test1/c08_0p2us, frame=686, time=68600.000000 ps
+    CV: d_mouth=28.690000 Å, d_cover=24.750000 Å
+    Distance to peak: 0.004485 Å (0.034664 bin units)
+    Inside exact peak bin: True
+    Shared baseline frame: False
+
+AL+RL
+-----
+Peak bin: x=37, y=32; d_mouth=29.6923-29.8462 Å; d_cover=24.9385-25.0615 Å
+Peak center: d_mouth=29.7692 Å; d_cover=25.0000 Å
+Mean probability at peak: 3.6800637682e-03
+Raw real-frame records searched: 150063
+
+  Scope: pooled_all
+    Best overall: rep1 test2_AL_RL/p0_1us, frame=5772, time=577200.000000 ps
+    CV: d_mouth=29.770000 Å, d_cover=25.000000 Å
+    Distance to peak: 0.000769 Å (0.005000 bin units)
+    Inside exact peak bin: True
+    Shared baseline frame: True
+
+  Scope: restart_only
+    Best overall: rep2 test2_AL_RL_rep2/c09_0p2us, frame=818, time=81800.000000 ps
+    CV: d_mouth=29.770000 Å, d_cover=25.000000 Å
+    Distance to peak: 0.000769 Å (0.005000 bin units)
+    Inside exact peak bin: True
+    Shared baseline frame: False
+
+Deep Adaptive
+-------------
+Peak bin: x=38, y=29; d_mouth=29.8462-30.0000 Å; d_cover=24.5692-24.6923 Å
+Peak center: d_mouth=29.9231 Å; d_cover=24.6308 Å
+Mean probability at peak: 3.6550580509e-03
+Raw real-frame records searched: 150063
+
+  Scope: pooled_all
+    Best overall: rep1 test3_Deep_Adaptive/c14_0p2us, frame=41, time=4100.000000 ps
+    CV: d_mouth=29.920000 Å, d_cover=24.630000 Å
+    Distance to peak: 0.003172 Å (0.020954 bin units)
+    Inside exact peak bin: True
+    Shared baseline frame: False
+
+  Scope: restart_only
+    Best overall: rep1 test3_Deep_Adaptive/c14_0p2us, frame=41, time=4100.000000 ps
+    CV: d_mouth=29.920000 Å, d_cover=24.630000 Å
+    Distance to peak: 0.003172 Å (0.020954 bin units)
+    Inside exact peak bin: True
+    Shared baseline frame: False
+
+Outputs
+-------
+Peak bins: /mnt/d/cypx/paper/figure5_representative_candidates/Figure5_peak_bins.csv
+Best candidates: /mnt/d/cypx/paper/figure5_representative_candidates/Figure5_best_candidates.csv
+Top candidates: /mnt/d/cypx/paper/figure5_representative_candidates/Figure5_top_candidates.csv
+Extraction commands: /mnt/d/cypx/paper/figure5_representative_candidates/Figure5_extract_candidates.sh
+
+Recommended first inspection
+----------------------------
+Compare pooled_all and restart_only candidates. If pooled_all selects the shared p0 baseline for several strategies, use restart_only candidates to visualize strategy-specific post-restart sampling, while reporting that rule explicitly.

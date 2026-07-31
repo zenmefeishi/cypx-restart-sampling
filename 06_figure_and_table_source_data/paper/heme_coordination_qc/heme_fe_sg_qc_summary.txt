@@ -1,0 +1,21 @@
+CypX heme Fe–SG coordination QC summary
+========================================================================
+Scope: baseline
+Stride: 1
+Jobs scanned: 1
+Successful jobs: 1
+Problem-screened segments: 1
+
+Reference topology checks:
+  Fe atom: index=6029, name=FE, resname=HEME, resid=381, segid=seg_1_HEME
+  SG atom: index=5239, name=SG, resname=CYS, resid=330, segid=seg_0_PROA
+  Initial Fe–SG: 2.6458 Å
+  Explicit Fe–SG bond: False
+  SG bonded to H: True
+
+Files:
+  /mnt/d/cypx/paper/heme_coordination_qc/topology_coordination_report.txt
+  /mnt/d/cypx/paper/heme_coordination_qc/heme_fe_sg_framewise.csv.gz
+  /mnt/d/cypx/paper/heme_coordination_qc/heme_fe_sg_segment_summary.csv
+  /mnt/d/cypx/paper/heme_coordination_qc/heme_fe_sg_run_summary.csv
+  /mnt/d/cypx/paper/heme_coordination_qc/heme_fe_sg_problem_segments.csv

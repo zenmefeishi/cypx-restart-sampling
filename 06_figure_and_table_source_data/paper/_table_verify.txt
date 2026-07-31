@@ -1,0 +1,7 @@
+P19: After the shared 1.0 µs baseline, four restart-selection protocols were evaluated under matched computational budgets. Each protoc
+P20: Table 1. Matched computational design and controlled variables for cross-strategy comparison of iterative resampling. All strategi
+P70: Strategy comparison used the unified post-processing pipeline described above. For each of the three independent replicates per se
+P71: Table 2. Sampling-efficiency metrics for four restart-selection strategies (replicate 1, merged trajectory pools). Values are comp
+TABLES: 2
+T0 rows=13 cols=3 head=['category', 'variable', 'protocol']
+T1 rows=5 cols=6 head=['Strategy', 'MSM coverage / %', 'Effective FEL area / %', 'Sparse-bin fill / %', 'Closed oversampling / %', 'Mean min Cα RMSD / nm']

@@ -1,0 +1,68 @@
+Figure 7B — all exact Figure 6C cells: core-aligned local gating-region RMSD
+====================================================================================================
+
+Analysis hierarchy:
+  local frame RMSD -> supporting-run median -> strategy median -> cell median
+
+Decorrelated trajectory frames analyzed: 1134
+Supporting run×cell observations: 105
+Supporting strategy×cell observations: 48
+Cell-level observations: 32
+
+Mouth baseline internal control:
+  median = 0.7591 Å
+  IQR = 0.6703–0.8565 Å
+  95th percentile = 1.0606 Å
+  cells above baseline p95 = 32/32
+
+FG-cover baseline internal control:
+  median = 0.2727 Å
+  IQR = 0.2374–0.3140 Å
+  95th percentile = 0.4107 Å
+  cells above baseline p95 = 24/32
+
+MSM–RMSD only
+-------------
+  n_cells = 9
+  mouth median = 2.4197 Å; range = 1.5003–2.6915 Å
+  FG-cover median = 1.0258 Å; range = 0.4785–1.3059 Å
+
+AL+RL only
+----------
+  n_cells = 1
+  mouth median = 1.7804 Å; range = 1.7804–1.7804 Å
+  FG-cover median = 0.4257 Å; range = 0.4257–0.4257 Å
+
+Deep Adaptive only
+------------------
+  n_cells = 8
+  mouth median = 2.0595 Å; range = 1.7245–3.0993 Å
+  FG-cover median = 0.3692 Å; range = 0.3160–0.4415 Å
+
+MSM–RMSD + AL+RL only
+---------------------
+  n_cells = 11
+  mouth median = 1.9703 Å; range = 1.4883–2.3603 Å
+  FG-cover median = 0.7789 Å; range = 0.4350–0.9902 Å
+
+AL+RL + Deep Adaptive only
+--------------------------
+  n_cells = 1
+  mouth median = 1.8768 Å; range = 1.8768–1.8768 Å
+  FG-cover median = 0.2893 Å; range = 0.2893–0.2893 Å
+
+All three
+---------
+  n_cells = 2
+  mouth median = 1.9147 Å; range = 1.8609–1.9684 Å
+  FG-cover median = 0.3364 Å; range = 0.3265–0.3464 Å
+
+Figure outputs:
+  /mnt/d/cypx/paper/figure7B_all_exact_cells_local_rmsd_fullmouth/Figure7B_all_exact_cells_local_rmsd_fullmouth.png
+  /mnt/d/cypx/paper/figure7B_all_exact_cells_local_rmsd_fullmouth/Figure7B_all_exact_cells_local_rmsd_fullmouth.svg
+  /mnt/d/cypx/paper/figure7B_all_exact_cells_local_rmsd_fullmouth/Figure7B_all_exact_cells_local_rmsd_fullmouth.pdf
+
+Interpretation note:
+  Structures were aligned using the stable protein Cα core, excluding residues 55–90 and 198–203.
+  Mouth and FG-cover RMSDs were calculated without local refitting, preserving their displacement relative to the core.
+  Every Figure 6C cell contributes one equally weighted point after equal run and strategy weighting.

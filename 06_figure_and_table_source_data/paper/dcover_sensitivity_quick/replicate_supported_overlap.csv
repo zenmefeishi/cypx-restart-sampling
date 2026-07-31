@@ -1,0 +1,5 @@
+strategy,current_n,fixed_n,intersection,union,jaccard
+Random,0,0,0,0,1.0
+MSM–RMSD,0,0,0,0,1.0
+AL+RL,0,0,0,0,1.0
+Deep Adaptive,0,0,0,0,1.0

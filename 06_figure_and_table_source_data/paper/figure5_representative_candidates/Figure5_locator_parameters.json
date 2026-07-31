@@ -1,0 +1,36 @@
+{
+  "numeric_npz": "/mnt/d/cypx/paper/figure2_final_65x65/Figure2_final_65x65_numeric_grids.npz",
+  "cache_root": "/mnt/d/cypx/_figure3_cv_cache",
+  "distance_mode": "angstrom",
+  "top_n": 20,
+  "deduplicate_top_candidates": true,
+  "trajconv_group_number": 1,
+  "strategies": [
+    "Random",
+    "MSM–RMSD",
+    "AL+RL",
+    "Deep Adaptive"
+  ],
+  "runs": {
+    "Random": [
+      "random",
+      "random1",
+      "random2"
+    ],
+    "MSM–RMSD": [
+      "test1",
+      "test1_1",
+      "test1_2"
+    ],
+    "AL+RL": [
+      "test2_AL_RL",
+      "test2_AL_RL_rep2",
+      "test2_AL_RL_rep3"
+    ],
+    "Deep Adaptive": [
+      "test3_Deep_Adaptive",
+      "test3_Deep_Adaptive_1",
+      "test3_Deep_Adaptive_2"
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+[INFO] Starting Figure 7A all-exact-cell workflow.
+[INFO] Skipped 292 cells with no replicate-supported intelligent-strategy membership.
+[INFO] Exact Figure 6C intersection-cell counts:
+[INFO]   MSM–RMSD only: 9 cells
+[INFO]   AL+RL only: 1 cells
+[INFO]   Deep Adaptive only: 8 cells
+[INFO]   MSM–RMSD + AL+RL only: 11 cells
+[INFO]   AL+RL + Deep Adaptive only: 1 cells
+[INFO]   All three: 2 cells
+[INFO] Loaded CV data: test1, 20 cycles
+[INFO] Loaded CV data: test1_1, 20 cycles
+[INFO] Loaded CV data: test1_2, 20 cycles
+[INFO] Loaded CV data: test2_AL_RL, 20 cycles
+[INFO] Loaded CV data: test2_AL_RL_rep2, 20 cycles
+[INFO] Loaded CV data: test2_AL_RL_rep3, 20 cycles
+[INFO] Loaded CV data: test3_Deep_Adaptive, 20 cycles
+[INFO] Loaded CV data: test3_Deep_Adaptive_1, 20 cycles
+[INFO] Loaded CV data: test3_Deep_Adaptive_2, 20 cycles
+[INFO] x04_y02 | MSM–RMSD only: selected 26 frames
+[INFO] x05_y01 | MSM–RMSD only: selected 16 frames
+[INFO] x05_y08 | MSM–RMSD only: selected 30 frames
+[INFO] x05_y09 | MSM–RMSD only: selected 19 frames
+[INFO] x06_y11 | MSM–RMSD only: selected 27 frames
+[INFO] x06_y12 | MSM–RMSD only: selected 18 frames
+[INFO] x07_y14 | MSM–RMSD only: selected 17 frames
+[INFO] x10_y17 | MSM–RMSD only: selected 23 frames
+[INFO] x11_y17 | MSM–RMSD only: selected 15 frames
+[INFO] x12_y15 | AL+RL only: selected 12 frames
+[INFO] x13_y06 | Deep Adaptive only: selected 21 frames
+[INFO] x13_y13 | Deep Adaptive only: selected 27 frames
+[INFO] x14_y08 | Deep Adaptive only: selected 24 frames
+[INFO] x14_y09 | Deep Adaptive only: selected 37 frames
+[INFO] x14_y10 | Deep Adaptive only: selected 40 frames
+[INFO] x14_y11 | Deep Adaptive only: selected 25 frames
+[INFO] x14_y12 | Deep Adaptive only: selected 21 frames
+[INFO] x14_y13 | Deep Adaptive only: selected 5 frames
+[INFO] x04_y03 | MSM–RMSD + AL+RL only: selected 39 frames
+[INFO] x04_y04 | MSM–RMSD + AL+RL only: selected 52 frames
+[INFO] x04_y05 | MSM–RMSD + AL+RL only: selected 34 frames
+[INFO] x04_y06 | MSM–RMSD + AL+RL only: selected 27 frames
+[INFO] x05_y05 | MSM–RMSD + AL+RL only: selected 62 frames
+[INFO] x05_y06 | MSM–RMSD + AL+RL only: selected 63 frames
+[INFO] x05_y07 | MSM–RMSD + AL+RL only: selected 47 frames
+[INFO] x08_y15 | MSM–RMSD + AL+RL only: selected 39 frames
+[INFO] x09_y16 | MSM–RMSD + AL+RL only: selected 40 frames
+[INFO] x10_y16 | MSM–RMSD + AL+RL only: selected 43 frames
+[INFO] x11_y16 | MSM–RMSD + AL+RL only: selected 41 frames
+[INFO] x13_y12 | AL+RL + Deep Adaptive only: selected 63 frames
+[INFO] x13_y08 | All three: selected 95 frames
+[INFO] x13_y11 | All three: selected 86 frames
+[INFO] Baseline TPR: /mnt/d/cypx/random/p0_1us.tpr
+[INFO] Baseline trajectory: /mnt/d/cypx/random/p0_1us.trr
+[INFO] Aligned baseline frames: 1000
+[INFO] Aligned baseline frames: 2000
+[INFO] Aligned baseline frames: 3000
+[INFO] Aligned baseline frames: 4000
+[INFO] Aligned baseline frames: 5000
+[INFO] Aligned baseline frames: 6000
+[INFO] Aligned baseline frames: 7000
+[INFO] Aligned baseline frames: 8000
+[INFO] Aligned baseline frames: 9000
+[INFO] Aligned baseline frames: 10000
+[INFO] Saved aligned baseline cache:
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_aligned_baseline_cache_pbc_fixed_fullmouth.npz
+[INFO] Loaded selected frames: test1/c03_0p2us, n=9
+[INFO] Loaded selected frames: test1/c04_0p2us, n=15
+[INFO] Loaded selected frames: test1/c05_0p2us, n=3
+[INFO] Loaded selected frames: test1/c07_0p2us, n=19
+[INFO] Loaded selected frames: test1/c08_0p2us, n=46
+[INFO] Loaded selected frames: test1/c09_0p2us, n=11
+[INFO] Loaded selected frames: test1/c10_0p2us, n=12
+[INFO] Loaded selected frames: test1/c11_0p2us, n=23
+[INFO] Loaded selected frames: test1/c12_0p2us, n=2
+[INFO] Loaded selected frames: test1/c13_0p2us, n=9
+[INFO] Loaded selected frames: test1/c14_0p2us, n=19
+[INFO] Loaded selected frames: test1/c16_0p2us, n=9
+[INFO] Loaded selected frames: test1/c17_0p2us, n=2
+[INFO] Loaded selected frames: test1/c18_0p2us, n=15
+[INFO] Loaded selected frames: test1/c20_0p2us, n=43
+[INFO] Loaded selected frames: test1_1/c02_0p2us, n=35
+[INFO] Loaded selected frames: test1_1/c03_0p2us, n=2
+[INFO] Loaded selected frames: test1_1/c04_0p2us, n=1
+[INFO] Loaded selected frames: test1_1/c05_0p2us, n=1
+[INFO] Loaded selected frames: test1_1/c08_0p2us, n=2
+[INFO] Loaded selected frames: test1_1/c11_0p2us, n=1
+[INFO] Loaded selected frames: test1_1/c17_0p2us, n=6
+[INFO] Loaded selected frames: test1_1/c19_0p2us, n=1
+[INFO] Loaded selected frames: test1_1/c20_0p2us, n=3
+[INFO] Loaded selected frames: test1_2/c01_0p2us, n=3
+[INFO] Loaded selected frames: test1_2/c02_0p2us, n=5
+[INFO] Loaded selected frames: test1_2/c03_0p2us, n=2
+[INFO] Loaded selected frames: test1_2/c04_0p2us, n=7
+[INFO] Loaded selected frames: test1_2/c05_0p2us, n=5
+[INFO] Loaded selected frames: test1_2/c06_0p2us, n=21
+[INFO] Loaded selected frames: test1_2/c07_0p2us, n=12
+[INFO] Loaded selected frames: test1_2/c08_0p2us, n=2
+[INFO] Loaded selected frames: test1_2/c10_0p2us, n=37
+[INFO] Loaded selected frames: test1_2/c11_0p2us, n=2
+[INFO] Loaded selected frames: test1_2/c12_0p2us, n=17
+[INFO] Loaded selected frames: test1_2/c15_0p2us, n=1
+[INFO] Loaded selected frames: test1_2/c16_0p2us, n=7
+[INFO] Loaded selected frames: test1_2/c17_0p2us, n=2
+[INFO] Loaded selected frames: test1_2/c18_0p2us, n=70
+[INFO] Loaded selected frames: test1_2/c19_0p2us, n=18
+[INFO] Loaded selected frames: test1_2/c20_0p2us, n=9
+[INFO] Loaded selected frames: test2_AL_RL/c01_0p2us, n=4
+[INFO] Loaded selected frames: test2_AL_RL/c04_0p2us, n=25
+[INFO] Loaded selected frames: test2_AL_RL/c05_0p2us, n=2
+[INFO] Loaded selected frames: test2_AL_RL/c08_0p2us, n=6
+[INFO] Loaded selected frames: test2_AL_RL/c10_0p2us, n=2
+[INFO] Loaded selected frames: test2_AL_RL/c12_0p2us, n=28
+[INFO] Loaded selected frames: test2_AL_RL/c13_0p2us, n=1
+[INFO] Loaded selected frames: test2_AL_RL/c14_0p2us, n=5
+[INFO] Loaded selected frames: test2_AL_RL/c15_0p2us, n=6
+[INFO] Loaded selected frames: test2_AL_RL/c17_0p2us, n=5
+[INFO] Loaded selected frames: test2_AL_RL/c19_0p2us, n=4
+[INFO] Loaded selected frames: test2_AL_RL/c20_0p2us, n=1
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c01_0p2us, n=3
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c04_0p2us, n=4
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c06_0p2us, n=11
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c07_0p2us, n=4
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c11_0p2us, n=13
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c12_0p2us, n=2
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c13_0p2us, n=2
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c14_0p2us, n=11
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c15_0p2us, n=11
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c16_0p2us, n=1
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c17_0p2us, n=3
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c19_0p2us, n=49
+[INFO] Loaded selected frames: test2_AL_RL_rep2/c20_0p2us, n=58
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c01_0p2us, n=4
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c03_0p2us, n=4
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c04_0p2us, n=3
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c06_0p2us, n=1
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c07_0p2us, n=1
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c08_0p2us, n=3
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c10_0p2us, n=1
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c11_0p2us, n=1
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c12_0p2us, n=9
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c13_0p2us, n=1
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c15_0p2us, n=5
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c16_0p2us, n=2
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c17_0p2us, n=4
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c18_0p2us, n=8
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c19_0p2us, n=5
+[INFO] Loaded selected frames: test2_AL_RL_rep3/c20_0p2us, n=2
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c03_0p2us, n=5
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c05_0p2us, n=2
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c06_0p2us, n=9
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c07_0p2us, n=4
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c08_0p2us, n=2
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c09_0p2us, n=10
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c10_0p2us, n=4
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c11_0p2us, n=9
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c12_0p2us, n=17
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c13_0p2us, n=13
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c14_0p2us, n=1
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c15_0p2us, n=14
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c17_0p2us, n=5
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c18_0p2us, n=16
+[INFO] Loaded selected frames: test3_Deep_Adaptive/c19_0p2us, n=9
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c01_0p2us, n=4
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c02_0p2us, n=4
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c04_0p2us, n=1
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c06_0p2us, n=2
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c07_0p2us, n=3
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c08_0p2us, n=2
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c09_0p2us, n=1
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c10_0p2us, n=4
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c12_0p2us, n=17
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c13_0p2us, n=7
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c14_0p2us, n=3
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c15_0p2us, n=1
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c16_0p2us, n=6
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c17_0p2us, n=12
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c18_0p2us, n=6
+[INFO] Loaded selected frames: test3_Deep_Adaptive_1/c20_0p2us, n=2
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c01_0p2us, n=7
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c03_0p2us, n=15
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c04_0p2us, n=8
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c06_0p2us, n=1
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c07_0p2us, n=2
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c10_0p2us, n=10
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c12_0p2us, n=9
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c13_0p2us, n=10
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c14_0p2us, n=6
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c17_0p2us, n=1
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c19_0p2us, n=28
+[INFO] Loaded selected frames: test3_Deep_Adaptive_2/c20_0p2us, n=18
+[INFO] Nearest-baseline RMSD frames: 32/1134
+[INFO] Nearest-baseline RMSD frames: 64/1134
+[INFO] Nearest-baseline RMSD frames: 96/1134
+[INFO] Nearest-baseline RMSD frames: 128/1134
+[INFO] Nearest-baseline RMSD frames: 160/1134
+[INFO] Nearest-baseline RMSD frames: 192/1134
+[INFO] Nearest-baseline RMSD frames: 224/1134
+[INFO] Nearest-baseline RMSD frames: 256/1134
+[INFO] Nearest-baseline RMSD frames: 288/1134
+[INFO] Nearest-baseline RMSD frames: 320/1134
+[INFO] Nearest-baseline RMSD frames: 352/1134
+[INFO] Nearest-baseline RMSD frames: 384/1134
+[INFO] Nearest-baseline RMSD frames: 416/1134
+[INFO] Nearest-baseline RMSD frames: 448/1134
+[INFO] Nearest-baseline RMSD frames: 480/1134
+[INFO] Nearest-baseline RMSD frames: 512/1134
+[INFO] Nearest-baseline RMSD frames: 544/1134
+[INFO] Nearest-baseline RMSD frames: 576/1134
+[INFO] Nearest-baseline RMSD frames: 608/1134
+[INFO] Nearest-baseline RMSD frames: 640/1134
+[INFO] Nearest-baseline RMSD frames: 672/1134
+[INFO] Nearest-baseline RMSD frames: 704/1134
+[INFO] Nearest-baseline RMSD frames: 736/1134
+[INFO] Nearest-baseline RMSD frames: 768/1134
+[INFO] Nearest-baseline RMSD frames: 800/1134
+[INFO] Nearest-baseline RMSD frames: 832/1134
+[INFO] Nearest-baseline RMSD frames: 864/1134
+[INFO] Nearest-baseline RMSD frames: 896/1134
+[INFO] Nearest-baseline RMSD frames: 928/1134
+[INFO] Nearest-baseline RMSD frames: 960/1134
+[INFO] Nearest-baseline RMSD frames: 992/1134
+[INFO] Nearest-baseline RMSD frames: 1024/1134
+[INFO] Nearest-baseline RMSD frames: 1056/1134
+[INFO] Nearest-baseline RMSD frames: 1088/1134
+[INFO] Nearest-baseline RMSD frames: 1120/1134
+[INFO] Nearest-baseline RMSD frames: 1134/1134
+
+Figure 7A completed.
+============================================================================================
+Baseline internal control: median=1.0431 Å; IQR=0.9779–1.1340 Å; p95=1.2609 Å
+Cells above baseline p95: 32/32
+MSM–RMSD only: n_cells=9; median=2.5059 Å; range=1.8418–2.8287 Å
+AL+RL only: n_cells=1; median=2.4258 Å; range=2.4258–2.4258 Å
+Deep Adaptive only: n_cells=8; median=2.0034 Å; range=1.8313–2.2616 Å
+MSM–RMSD + AL+RL only: n_cells=11; median=2.3552 Å; range=1.9558–2.5765 Å
+AL+RL + Deep Adaptive only: n_cells=1; median=1.7300 Å; range=1.7300–1.7300 Å
+All three: n_cells=2; median=1.8230 Å; range=1.7449–1.9011 Å
+
+Outputs:
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_selected_decorrelated_frames_all_exact_cells.csv
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_supporting_run_audit_all_exact_cells.csv
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_frame_level_nearest_baseline_rmsd.csv
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_run_level_summary.csv
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_strategy_level_summary.csv
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_cell_level_summary.csv
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_baseline_internal_control.csv
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_summary_all_exact_cells_fullmouth.txt
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_all_exact_cells_cell_level_rmsd_fullmouth.png
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_all_exact_cells_cell_level_rmsd_fullmouth.svg
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_all_exact_cells_cell_level_rmsd_fullmouth.pdf
+/mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_aligned_baseline_cache_pbc_fixed_fullmouth.npz

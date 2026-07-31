@@ -1,0 +1,71 @@
+Figure 5 full-mouth landscape-minimum representative selection
+================================================================================
+Figure 2 numeric grids: /mnt/d/cypx/paper/figure2_final_65x65/Figure2_final_65x65_numeric_grids.npz
+CV cache: /mnt/d/cypx/_figure3_cv_cache_fullmouth_55_90
+Plot/extraction scope: pooled_all
+Distance mode: angstrom
+Colored landscape interpretation: three-replicate-mean relative negative-log empirical occupancy.
+
+Random
+------
+Exact grid minimum: d_mouth=29.307692 Å, d_cover=25.369231 Å, L=-0.000000 kJ/mol
+Matches probability maximum: True
+Pooled-all nearest frame: rep1 random/p0_1us, time=833200.000 ps, d=(29.310000, 25.370000) Å, distance=0.002433 Å, shared_p0=True
+Restart-only nearest frame: rep3 random2/c03_0p2us, time=61100.000 ps, d=(29.310000, 25.370000) Å, distance=0.002433 Å
+Star plotted from: pooled_all -> random/p0_1us
+
+MSM–RMSD
+--------
+Exact grid minimum: d_mouth=29.000000 Å, d_cover=24.753846 Å, L=-0.000000 kJ/mol
+Matches probability maximum: True
+Pooled-all nearest frame: rep1 test1/p0_1us, time=58700.000 ps, d=(29.000000, 24.750000) Å, distance=0.003846 Å, shared_p0=True
+Restart-only nearest frame: rep2 test1_1/c05_0p2us, time=14300.000 ps, d=(29.000000, 24.750000) Å, distance=0.003846 Å
+Star plotted from: pooled_all -> test1/p0_1us
+
+AL+RL
+-----
+Exact grid minimum: d_mouth=30.076923 Å, d_cover=25.000000 Å, L=-0.000000 kJ/mol
+Matches probability maximum: True
+Pooled-all nearest frame: rep3 test2_AL_RL_rep3/c06_0p2us, time=90900.000 ps, d=(30.080000, 25.000000) Å, distance=0.003077 Å, shared_p0=False
+Restart-only nearest frame: rep3 test2_AL_RL_rep3/c06_0p2us, time=90900.000 ps, d=(30.080000, 25.000000) Å, distance=0.003077 Å
+Star plotted from: pooled_all -> test2_AL_RL_rep3/c06_0p2us
+
+Deep Adaptive
+-------------
+Exact grid minimum: d_mouth=30.384615 Å, d_cover=24.630769 Å, L=-0.000000 kJ/mol
+Matches probability maximum: True
+Pooled-all nearest frame: rep1 test3_Deep_Adaptive/c17_0p2us, time=119400.000 ps, d=(30.380000, 24.630000) Å, distance=0.004679 Å, shared_p0=False
+Restart-only nearest frame: rep1 test3_Deep_Adaptive/c17_0p2us, time=119400.000 ps, d=(30.380000, 24.630000) Å, distance=0.004679 Å
+Star plotted from: pooled_all -> test3_Deep_Adaptive/c17_0p2us
+
+Outputs
+-------
+Landscape minima: /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5_landscape_minima.csv
+Selected frames: /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5_selected_frames.csv
+Top candidates: /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5_top_candidates.csv
+Extraction script: /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5_extract_selected_frames.sh
+
+Separate panels:
+  Random:
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5A_Random_minimum.png
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5A_Random_minimum.svg
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5A_Random_minimum.pdf
+  MSM–RMSD:
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5B_MSM_RMSD_minimum.png
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5B_MSM_RMSD_minimum.svg
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5B_MSM_RMSD_minimum.pdf
+  AL+RL:
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5C_AL_RL_minimum.png
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5C_AL_RL_minimum.svg
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5C_AL_RL_minimum.pdf
+  Deep Adaptive:
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5D_Deep_Adaptive_minimum.png
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5D_Deep_Adaptive_minimum.svg
+    /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5D_Deep_Adaptive_minimum.pdf
+
+Composite:
+  /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5_FEL_minimum_composite.png
+  /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5_FEL_minimum_composite.svg
+  /mnt/d/cypx/paper/figure5_fel_minimum_representatives_fullmouth/Figure5_FEL_minimum_composite.pdf
+
+Recommended manuscript wording: 'real trajectory frames nearest to the minima of the strategy-specific relative sampling landscapes'.

@@ -1,0 +1,66 @@
+[INFO] Starting Figure 7B core-aligned local RMSD workflow.
+[INFO] MSM–RMSD-specific: using 31 Figure 7A frames from 3 contributing runs.
+[INFO] AL+RL-specific: using 16 Figure 7A frames from 3 contributing runs.
+[INFO] Deep-Adaptive-specific: using 80 Figure 7A frames from 3 contributing runs.
+[INFO] Shared by all three: using 240 Figure 7A frames from 9 contributing runs.
+[INFO] Baseline TPR: /mnt/d/cypx/random/p0_1us.tpr
+[INFO] Baseline trajectory: /mnt/d/cypx/random/p0_1us.trr
+[INFO] Core-aligned baseline frames: 1000
+[INFO] Core-aligned baseline frames: 2000
+[INFO] Core-aligned baseline frames: 3000
+[INFO] Core-aligned baseline frames: 4000
+[INFO] Core-aligned baseline frames: 5000
+[INFO] Core-aligned baseline frames: 6000
+[INFO] Core-aligned baseline frames: 7000
+[INFO] Core-aligned baseline frames: 8000
+[INFO] Core-aligned baseline frames: 9000
+[INFO] Core-aligned baseline frames: 10000
+[INFO] Saved Figure 7B baseline cache:
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_core_aligned_baseline_cache_fullmouth.npz
+[INFO] Loaded core-aligned local coordinates: MSM–RMSD-specific, n=31
+[INFO] Loaded core-aligned local coordinates: AL+RL-specific, n=16
+[INFO] Loaded core-aligned local coordinates: Deep-Adaptive-specific, n=80
+[INFO] Loaded core-aligned local coordinates: Shared by all three, n=240
+[INFO] Calculating baseline internal control, n=300.
+[INFO] Baseline internal-control samples completed: 50/300
+[INFO] Baseline internal-control samples completed: 100/300
+[INFO] Baseline internal-control samples completed: 150/300
+[INFO] Baseline internal-control samples completed: 200/300
+[INFO] Baseline internal-control samples completed: 250/300
+[INFO] Baseline internal-control samples completed: 300/300
+[INFO] Completed nearest-baseline local RMSD: MSM–RMSD-specific, n=31
+[INFO] Completed nearest-baseline local RMSD: AL+RL-specific, n=16
+[INFO] Completed nearest-baseline local RMSD: Deep-Adaptive-specific, n=80
+[INFO] Completed nearest-baseline local RMSD: Shared by all three, n=240
+
+Figure 7B completed.
+==========================================================================================
+Mouth residues 55–90
+  Baseline internal control: n=300; median=0.7631 Å; IQR=0.6766–0.8676 Å
+  MSM–RMSD-specific: n=31; median=1.9162 Å; IQR=1.7493–2.1008 Å
+  AL+RL-specific: n=16; median=1.9248 Å; IQR=1.6110–2.3018 Å
+  Deep-Adaptive-specific: n=80; median=2.0798 Å; IQR=1.8392–2.4775 Å
+  Shared by all three: n=240; median=1.9693 Å; IQR=1.7057–2.1972 Å
+
+FG cover residues 198–203
+  Baseline internal control: n=300; median=0.2788 Å; IQR=0.2374–0.3212 Å
+  MSM–RMSD-specific: n=31; median=0.9494 Å; IQR=0.6828–1.1649 Å
+  AL+RL-specific: n=16; median=0.4354 Å; IQR=0.3535–0.5542 Å
+  Deep-Adaptive-specific: n=80; median=0.3566 Å; IQR=0.2903–0.4483 Å
+  Shared by all three: n=240; median=0.3294 Å; IQR=0.2705–0.4430 Å
+
+Figure 6D representative structures
+  MSM–RMSD-specific: mouth=1.8255 Å; cover=1.1668 Å
+  AL+RL-specific: mouth=1.6308 Å; cover=0.3663 Å
+  Deep-Adaptive-specific: mouth=2.2848 Å; cover=0.5212 Å
+  Shared by all three: mouth=2.0468 Å; cover=0.3512 Å
+
+Outputs:
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_local_rmsd_values_fullmouth.csv
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_local_rmsd_summary_fullmouth.csv
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_representative_local_rmsd_fullmouth.csv
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_summary_fullmouth.txt
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_core_aligned_local_rmsd_fullmouth.png
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_core_aligned_local_rmsd_fullmouth.svg
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_core_aligned_local_rmsd_fullmouth.pdf
+/mnt/d/cypx/paper/figure7B_core_aligned_local_rmsd_fullmouth/Figure7B_core_aligned_baseline_cache_fullmouth.npz

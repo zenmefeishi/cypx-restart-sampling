@@ -1,0 +1,4 @@
+metric,observed_H,asymptotic_p,exact_permutation_p,epsilon_squared_exploratory,number_of_exact_assignments
+Final fixed-grid coverage (%),1.1538461538461533,0.7640938305709298,0.8056493506493506,0.0,369600
+Robust sparse-state filling (%),1.0421052631578964,0.7910651899562329,0.827922077922078,0.0,369600
+Mean cycle-wise minimum restart Cα RMSD (Å),7.461538461538467,0.058554972459289256,0.029285714285714286,0.5576923076923084,369600

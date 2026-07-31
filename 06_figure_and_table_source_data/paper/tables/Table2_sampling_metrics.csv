@@ -1,0 +1,5 @@
+strategy,msm_coverage_pct,fel_area_pct,sparse_fill_pct,closed_oversample_pct,mean_restart_rmsd_nm,n_reps,note
+Random,61.3 ± 4.4,17.8 ± 6.1,16.0 ± 8.8,3.8 ± 6.0,0.157 ± 0.019,3,mean ± SD across random/random1/random2
+MSM-RMSD,63.5 ± 7.6,25.1 ± 8.3,25.0 ± 15.9,1.1 ± 1.4,0.188 ± 0.009,3,mean ± SD across test1/test1_1/test1_2
+AL+RL,64.0 ± 4.5,21.2 ± 4.5,17.7 ± 6.2,0.0 ± 0.0,0.190 ± 0.015,3,mean ± SD across test2_AL_RL / _rep2 / _rep3
+Deep Adaptive,65.2 ± 3.9,18.6 ± 2.7,13.9 ± 2.4,17.9 ± 27.7,0.168 ± 0.005,3,mean ± SD across test3_Deep_Adaptive / _1 / _2

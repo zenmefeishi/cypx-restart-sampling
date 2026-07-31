@@ -1,0 +1,7 @@
+Category,Item,Setting
+Matched,Thermodynamics / integrator,"310.15 K, 1 bar; dt = 2 fs; LINCS; save every 100 ps"
+Matched,FEL post-processing,80 × 80 bins; σ = 1.2; mask 0.10; display ≤ 10 kJ mol⁻¹
+Matched,MSM discretization,18 × 18 CV bins; lag = 1 frame (100 ps)
+Matched,AL+RL / Deep hyperparameters,ε = 0.12; K = 12 candidates per cycle (Methods)
+Varied (strategy),Restart-frame rule,Random | MSM–RMSD | ε-greedy AL+RL | Deep adaptive network
+Varied (replicate),Selection RNG seed,Independent --seed per replicate

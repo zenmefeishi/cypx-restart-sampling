@@ -1,0 +1,4 @@
+metric_1,metric_2,spearman_rho,spearman_p
+Final fixed-grid coverage (%),Robust sparse-state filling (%),0.9597212616235344,7.802781650309768e-07
+Final fixed-grid coverage (%),Mean cycle-wise minimum restart Cα RMSD (Å),0.5734265734265735,0.05126558978649144
+Robust sparse-state filling (%),Mean cycle-wise minimum restart Cα RMSD (Å),0.5324001159371432,0.07475628173890239

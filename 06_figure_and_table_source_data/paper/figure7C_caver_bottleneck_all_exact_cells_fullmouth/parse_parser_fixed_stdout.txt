@@ -1,0 +1,34 @@
+[INFO] Starting Figure 7C CAVER bottleneck workflow.
+[INFO] Loaded 1134 decorrelated rare-state frames.
+[INFO] Loaded 300 baseline-control query frames.
+[INFO] Matched CAVER tunnels for 1220/1434 snapshots.
+
+Figure 7C completed.
+================================================================================================
+Baseline bottleneck: median=0.9817 Å; IQR=0.9017–1.0313 Å; p95=1.0816 Å
+Baseline tunnel detection fraction: 0.7567
+Rare-state tunnel detection fraction: 0.8757
+Cells above baseline bottleneck p95: 0/32
+
+MSM–RMSD only: n_cells=9; median bottleneck=1.0180 Å; median detection fraction=0.8667
+AL+RL only: n_cells=1; median bottleneck=0.9992 Å; median detection fraction=0.8333
+Deep Adaptive only: n_cells=8; median bottleneck=0.9993 Å; median detection fraction=0.8458
+MSM–RMSD + AL+RL only: n_cells=11; median bottleneck=1.0113 Å; median detection fraction=0.9167
+AL+RL + Deep Adaptive only: n_cells=1; median bottleneck=1.0118 Å; median detection fraction=0.8333
+All three: n_cells=2; median bottleneck=1.0114 Å; median detection fraction=0.8520
+
+Outputs:
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_snapshot_mapping.csv
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_caver_snapshot_metrics.csv
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_frame_level_bottleneck.csv
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_run_level_bottleneck.csv
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_strategy_level_bottleneck.csv
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_cell_level_bottleneck.csv
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_baseline_bottleneck_control.csv
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_summary_fullmouth.txt
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_caver_bottleneck_all_exact_cells_fullmouth.png
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_caver_bottleneck_all_exact_cells_fullmouth.svg
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_caver_bottleneck_all_exact_cells_fullmouth.pdf
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/caver_work/aligned_pdb_snapshots
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/caver_work/config.txt
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/caver_work/caver_out

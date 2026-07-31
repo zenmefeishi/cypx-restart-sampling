@@ -1,0 +1,4 @@
+Metric	Kruskal–Wallis H	Asymptotic p	Exact permutation p	Holm-adjusted exact pᵃ	Exploratory ε²	Exact assignments
+Final fixed-grid coverage (%)	0.7436	0.8629	0.9006	1.0000	0.0000	369600
+Robust sparse-state filling (%)	1.0678	0.7848	0.8197	1.0000	0.0000	369600
+Mean cycle-wise minimum restart Cα RMSD (Å)	7.4615	0.0586	0.0293	0.0879	0.5577	369600

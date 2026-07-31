@@ -1,0 +1,30 @@
+
+Full-mouth Table 2 analysis completed.
+==================================================================================
+Exact assignments enumerated: 369600
+
+Final fixed-grid coverage (%)
+  H=0.7436, asymptotic p=0.862906, exact p=0.900584, Holm p=1.000000, epsilon²=0.0000
+Robust sparse-state filling (%)
+  H=1.0678, asymptotic p=0.784844, exact p=0.819675, Holm p=1.000000, epsilon²=0.0000
+Mean cycle-wise minimum restart Cα RMSD (Å)
+  H=7.4615, asymptotic p=0.058555, exact p=0.029286, Holm p=0.087857, epsilon²=0.5577
+
+Recommended main Table 2:
+Random                           37.76 ± 9.56       1.573 ± 0.192
+MSM–RMSD                         44.03 ± 14.56      1.878 ± 0.093
+AL+RL                            36.63 ± 5.74       1.901 ± 0.154
+Deep Adaptive                    36.73 ± 5.63       1.686 ± 0.052
+Exact permutation p, unadjusted  0.9006             0.0293
+Holm-adjusted pᵃ                 1.0000             0.0879
+
+Outputs:
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/table2_replicate_values.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/table2_strategy_summary.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/table2_permutation_results.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/table2_metric_correlations.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/Table2_main_draft.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/Table2_main_word_ready.tsv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/TableS_full_metrics_draft.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/Table2_footnote_draft.txt
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/table2_permutation_summary.txt

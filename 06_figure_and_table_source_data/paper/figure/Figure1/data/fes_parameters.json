@@ -1,0 +1,28 @@
+{
+  "trajectory": "d:\\cypx\\test1\\p0_1us.trr",
+  "tpr": "d:\\cypx\\test1\\p0_1us.tpr",
+  "n_frames": 10001,
+  "temp_K": 310.15,
+  "bins": 80,
+  "sigma": 1.2,
+  "count_min": 3,
+  "mask_thr": 0.1,
+  "vmax_kJ_mol": 10.0,
+  "plot_range_A": {
+    "mouth": [
+      26.7,
+      31.240000000000002
+    ],
+    "cover": [
+      22.380000000000003,
+      28.12
+    ]
+  },
+  "mouth_median_A": 28.919999999999998,
+  "cover_median_A": 25.25,
+  "fes_module": "D:\\cypx\\paper\\fes.py",
+  "cv_xvg": [
+    "D:\\cypx\\paper\\figure\\Figure1\\data\\d_mouth_p0_1us.xvg",
+    "D:\\cypx\\paper\\figure\\Figure1\\data\\d_cover_p0_1us.xvg"
+  ]
+}

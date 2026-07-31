@@ -1,0 +1,5 @@
+category,representative_pdb,nearest_mouth_rmsd_A,nearest_mouth_baseline_index,nearest_mouth_baseline_frame,nearest_mouth_baseline_time_ps,nearest_cover_rmsd_A,nearest_cover_baseline_index,nearest_cover_baseline_frame,nearest_cover_baseline_time_ps
+MSM–RMSD-specific,/mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/structures/MSM_RMSD_specific.pdb,1.8254512418536215,781,781,78100.0,1.1668014012068013,9,9,900.0
+AL+RL-specific,/mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/structures/AL_RL_specific.pdb,1.6308176083327788,4648,4648,464800.0,0.36631033933945834,4787,4787,478700.0
+Deep-Adaptive-specific,/mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/structures/Deep_Adaptive_specific.pdb,2.284779288429353,6576,6576,657600.0,0.5212046338578707,4358,4358,435800.0
+Shared by all three,/mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/structures/All_three_shared.pdb,2.0467838231101347,6576,6576,657600.0,0.3511629614330706,429,429,42900.0

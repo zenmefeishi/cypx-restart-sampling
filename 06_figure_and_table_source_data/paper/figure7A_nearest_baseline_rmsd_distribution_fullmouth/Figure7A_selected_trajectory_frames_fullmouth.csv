@@ -1,0 +1,368 @@
+category,strategy,replicate,run_name,segment,frame_index,time_ps,d_mouth_A,d_cover_A,trajectory_file,topology_file
+MSM–RMSD-specific,MSM–RMSD,1,test1,c08_0p2us,908,90800.0,26.65,21.92,/mnt/d/cypx/test1/c08_0p2us.xtc,/mnt/d/cypx/test1/c08_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,2,test1_1,c17_0p2us,426,42600.0,26.34,21.97,/mnt/d/cypx/test1_1/c17_0p2us.xtc,/mnt/d/cypx/test1_1/c17_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,3,test1_2,c06_0p2us,1198,119800.0,26.349999999999998,22.27,/mnt/d/cypx/test1_2/c06_0p2us.xtc,/mnt/d/cypx/test1_2/c06_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c08_0p2us,931,93100.0,26.490000000000002,22.200000000000003,/mnt/d/cypx/test1/c08_0p2us.xtc,/mnt/d/cypx/test1/c08_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,2,test1_1,c17_0p2us,616,61600.0,26.43,22.05,/mnt/d/cypx/test1_1/c17_0p2us.xtc,/mnt/d/cypx/test1_1/c17_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,3,test1_2,c06_0p2us,1288,128800.0,26.68,21.92,/mnt/d/cypx/test1_2/c06_0p2us.xtc,/mnt/d/cypx/test1_2/c06_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c08_0p2us,1098,109800.0,26.74,22.27,/mnt/d/cypx/test1/c08_0p2us.xtc,/mnt/d/cypx/test1/c08_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,2,test1_1,c17_0p2us,618,61800.0,26.709999999999997,22.259999999999998,/mnt/d/cypx/test1_1/c17_0p2us.xtc,/mnt/d/cypx/test1_1/c17_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,3,test1_2,c06_0p2us,1311,131100.0,26.48,22.05,/mnt/d/cypx/test1_2/c06_0p2us.xtc,/mnt/d/cypx/test1_2/c06_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c08_0p2us,1201,120100.0,26.709999999999997,22.32,/mnt/d/cypx/test1/c08_0p2us.xtc,/mnt/d/cypx/test1/c08_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,2,test1_1,c17_0p2us,822,82200.0,26.669999999999998,22.29,/mnt/d/cypx/test1_1/c17_0p2us.xtc,/mnt/d/cypx/test1_1/c17_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,3,test1_2,c10_0p2us,96,9600.0,26.73,22.05,/mnt/d/cypx/test1_2/c10_0p2us.xtc,/mnt/d/cypx/test1_2/c10_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c08_0p2us,1204,120400.0,26.38,21.98,/mnt/d/cypx/test1/c08_0p2us.xtc,/mnt/d/cypx/test1/c08_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,3,test1_2,c10_0p2us,413,41300.0,26.7,22.12,/mnt/d/cypx/test1_2/c10_0p2us.xtc,/mnt/d/cypx/test1_2/c10_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c08_0p2us,1214,121400.0,26.77,22.15,/mnt/d/cypx/test1/c08_0p2us.xtc,/mnt/d/cypx/test1/c08_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,3,test1_2,c10_0p2us,1810,181000.0,26.619999999999997,22.18,/mnt/d/cypx/test1_2/c10_0p2us.xtc,/mnt/d/cypx/test1_2/c10_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c08_0p2us,1276,127600.0,26.560000000000002,22.31,/mnt/d/cypx/test1/c08_0p2us.xtc,/mnt/d/cypx/test1/c08_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,3,test1_2,c19_0p2us,1070,107000.0,26.65,22.330000000000002,/mnt/d/cypx/test1_2/c19_0p2us.xtc,/mnt/d/cypx/test1_2/c19_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c08_0p2us,1280,128000.0,26.32,22.02,/mnt/d/cypx/test1/c08_0p2us.xtc,/mnt/d/cypx/test1/c08_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,3,test1_2,c20_0p2us,1457,145700.0,26.74,22.09,/mnt/d/cypx/test1_2/c20_0p2us.xtc,/mnt/d/cypx/test1_2/c20_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c08_0p2us,1765,176500.0,26.43,22.1,/mnt/d/cypx/test1/c08_0p2us.xtc,/mnt/d/cypx/test1/c08_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c08_0p2us,1998,199800.0,26.31,22.330000000000002,/mnt/d/cypx/test1/c08_0p2us.xtc,/mnt/d/cypx/test1/c08_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c11_0p2us,1929,192900.0,26.38,22.189999999999998,/mnt/d/cypx/test1/c11_0p2us.xtc,/mnt/d/cypx/test1/c11_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c20_0p2us,2,200.0,26.619999999999997,22.14,/mnt/d/cypx/test1/c20_0p2us.xtc,/mnt/d/cypx/test1/c20_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c20_0p2us,30,3000.0,26.64,22.130000000000003,/mnt/d/cypx/test1/c20_0p2us.xtc,/mnt/d/cypx/test1/c20_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c20_0p2us,136,13600.0,26.68,22.189999999999998,/mnt/d/cypx/test1/c20_0p2us.xtc,/mnt/d/cypx/test1/c20_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c20_0p2us,200,20000.0,26.41,22.080000000000002,/mnt/d/cypx/test1/c20_0p2us.xtc,/mnt/d/cypx/test1/c20_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c20_0p2us,283,28300.0,26.29,22.3,/mnt/d/cypx/test1/c20_0p2us.xtc,/mnt/d/cypx/test1/c20_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c20_0p2us,762,76200.0,26.43,22.18,/mnt/d/cypx/test1/c20_0p2us.xtc,/mnt/d/cypx/test1/c20_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c20_0p2us,798,79800.0,26.74,22.21,/mnt/d/cypx/test1/c20_0p2us.xtc,/mnt/d/cypx/test1/c20_0p2us.tpr
+MSM–RMSD-specific,MSM–RMSD,1,test1,c20_0p2us,926,92600.0,26.36,22.0,/mnt/d/cypx/test1/c20_0p2us.xtc,/mnt/d/cypx/test1/c20_0p2us.tpr
+AL+RL-specific,AL+RL,1,test2_AL_RL,c14_0p2us,687,68700.0,30.77,27.7,/mnt/d/cypx/test2_AL_RL/c14_0p2us.xtc,/mnt/d/cypx/test2_AL_RL/c14_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c15_0p2us,740,74000.0,30.75,27.94,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.tpr
+AL+RL-specific,AL+RL,3,test2_AL_RL_rep3,c18_0p2us,1883,188300.0,30.910000000000004,27.75,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.tpr
+AL+RL-specific,AL+RL,1,test2_AL_RL,c14_0p2us,835,83500.0,30.82,27.98,/mnt/d/cypx/test2_AL_RL/c14_0p2us.xtc,/mnt/d/cypx/test2_AL_RL/c14_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c15_0p2us,821,82100.0,30.73,27.7,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.tpr
+AL+RL-specific,AL+RL,1,test2_AL_RL,c14_0p2us,861,86100.0,30.7,27.78,/mnt/d/cypx/test2_AL_RL/c14_0p2us.xtc,/mnt/d/cypx/test2_AL_RL/c14_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c15_0p2us,941,94100.0,31.0,27.9,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c15_0p2us,1092,109200.0,30.81,27.78,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c20_0p2us,333,33300.0,30.77,27.85,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c20_0p2us,339,33900.0,30.830000000000002,27.78,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c20_0p2us,1826,182600.0,30.72,27.79,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c20_0p2us,1833,183300.0,30.84,27.759999999999998,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c20_0p2us,1840,184000.0,30.73,28.02,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c20_0p2us,1850,185000.0,30.75,27.99,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c20_0p2us,1865,186500.0,30.68,27.759999999999998,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.tpr
+AL+RL-specific,AL+RL,2,test2_AL_RL_rep2,c20_0p2us,1867,186700.0,30.68,28.01,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c20_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c05_0p2us,157,15700.0,31.99,25.75,/mnt/d/cypx/test3_Deep_Adaptive/c05_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c05_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c02_0p2us,1139,113900.0,31.840000000000003,25.74,/mnt/d/cypx/test3_Deep_Adaptive_1/c02_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c02_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,667,66700.0,31.869999999999997,25.81,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1398,139800.0,31.83,25.71,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c12_0p2us,478,47800.0,31.78,25.45,/mnt/d/cypx/test3_Deep_Adaptive_1/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,719,71900.0,31.78,25.87,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1737,173700.0,31.880000000000003,25.53,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c12_0p2us,480,48000.0,31.939999999999998,25.51,/mnt/d/cypx/test3_Deep_Adaptive_1/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1764,176400.0,31.9,25.76,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1769,176900.0,31.8,25.470000000000002,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c12_0p2us,879,87900.0,31.79,25.61,/mnt/d/cypx/test3_Deep_Adaptive_1/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1767,176700.0,32.03,25.77,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c07_0p2us,445,44500.0,32.05,25.49,/mnt/d/cypx/test3_Deep_Adaptive/c07_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c07_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c13_0p2us,174,17400.0,32.03,25.45,/mnt/d/cypx/test3_Deep_Adaptive_1/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c13_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1768,176800.0,32.05,25.73,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c07_0p2us,466,46600.0,32.05,25.55,/mnt/d/cypx/test3_Deep_Adaptive/c07_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c07_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c13_0p2us,213,21300.0,31.85,25.55,/mnt/d/cypx/test3_Deep_Adaptive_1/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c13_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1801,180100.0,31.810000000000002,25.74,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,1711,171100.0,32.09,25.61,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c16_0p2us,70,7000.0,32.13,25.470000000000002,/mnt/d/cypx/test3_Deep_Adaptive_1/c16_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c16_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1836,183600.0,31.82,25.72,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,1723,172300.0,31.880000000000003,25.57,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c16_0p2us,520,52000.0,32.26,25.55,/mnt/d/cypx/test3_Deep_Adaptive_1/c16_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c16_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1974,197400.0,31.880000000000003,25.77,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,1913,191300.0,31.79,25.779999999999998,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c17_0p2us,60,6000.0,32.17,25.49,/mnt/d/cypx/test3_Deep_Adaptive_1/c17_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c17_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1993,199300.0,31.79,25.7,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,348,34800.0,31.93,25.470000000000002,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c17_0p2us,161,16100.0,31.83,25.6,/mnt/d/cypx/test3_Deep_Adaptive_1/c17_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c17_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1996,199600.0,31.909999999999997,25.830000000000002,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,635,63500.0,31.92,25.659999999999997,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,2,test3_Deep_Adaptive_1,c17_0p2us,212,21200.0,32.019999999999996,25.560000000000002,/mnt/d/cypx/test3_Deep_Adaptive_1/c17_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c17_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c07_0p2us,288,28800.0,31.840000000000003,25.560000000000002,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,1648,164800.0,31.840000000000003,25.689999999999998,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c07_0p2us,297,29700.0,31.79,25.72,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,1711,171100.0,31.85,25.67,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,215,21500.0,31.79,25.82,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,1832,183200.0,31.880000000000003,25.5,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,343,34300.0,31.939999999999998,25.689999999999998,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,1993,199300.0,31.95,25.61,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,349,34900.0,31.93,25.57,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c13_0p2us,11,1100.0,31.880000000000003,25.790000000000003,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,692,69200.0,31.85,25.76,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c13_0p2us,42,4200.0,31.79,25.49,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,695,69500.0,31.79,25.57,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c13_0p2us,1088,108800.0,31.98,25.76,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,1228,122800.0,31.840000000000003,25.71,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c15_0p2us,330,33000.0,31.82,25.51,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c12_0p2us,263,26300.0,31.8,25.84,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c15_0p2us,412,41200.0,31.95,25.779999999999998,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c12_0p2us,289,28900.0,31.840000000000003,25.560000000000002,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c15_0p2us,416,41600.0,31.95,25.77,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c12_0p2us,291,29100.0,31.840000000000003,25.82,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c15_0p2us,502,50200.0,31.89,25.76,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c13_0p2us,1456,145600.0,31.95,25.74,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c15_0p2us,513,51300.0,32.03,25.8,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c13_0p2us,1473,147300.0,31.85,25.880000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c15_0p2us,688,68800.0,31.78,25.590000000000003,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c13_0p2us,1476,147600.0,31.96,25.73,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c15_0p2us,689,68900.0,31.96,25.73,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c15_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c13_0p2us,1480,148000.0,31.78,25.76,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c19_0p2us,901,90100.0,31.85,25.53,/mnt/d/cypx/test3_Deep_Adaptive/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,906,90600.0,31.869999999999997,25.61,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,1,test3_Deep_Adaptive,c19_0p2us,1874,187400.0,32.26,25.6,/mnt/d/cypx/test3_Deep_Adaptive/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,921,92100.0,31.909999999999997,25.8,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,1058,105800.0,31.82,25.790000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,1430,143000.0,32.019999999999996,25.880000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,1934,193400.0,31.79,25.71,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,1971,197100.0,31.98,25.58,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,1973,197300.0,31.810000000000002,25.689999999999998,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,1978,197800.0,31.92,25.71,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,1986,198600.0,31.79,25.459999999999997,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,1992,199200.0,32.0,25.84,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c20_0p2us,291,29100.0,32.019999999999996,25.55,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c20_0p2us,312,31200.0,31.869999999999997,25.85,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c20_0p2us,331,33100.0,31.810000000000002,25.830000000000002,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c20_0p2us,440,44000.0,31.86,25.81,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c20_0p2us,570,57000.0,31.93,25.880000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c20_0p2us,1460,146000.0,32.05,25.52,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.tpr
+Deep-Adaptive-specific,Deep Adaptive,3,test3_Deep_Adaptive_2,c20_0p2us,1521,152100.0,31.78,25.45,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c20_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c04_0p2us,299,29900.0,31.57,26.009999999999998,/mnt/d/cypx/test1/c04_0p2us.xtc,/mnt/d/cypx/test1/c04_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c08_0p2us,1980,198000.0,31.520000000000003,26.110000000000003,/mnt/d/cypx/test1_1/c08_0p2us.xtc,/mnt/d/cypx/test1_1/c08_0p2us.tpr
+Shared by all three,MSM–RMSD,3,test1_2,c04_0p2us,1883,188300.0,31.32,25.93,/mnt/d/cypx/test1_2/c04_0p2us.xtc,/mnt/d/cypx/test1_2/c04_0p2us.tpr
+Shared by all three,AL+RL,1,test2_AL_RL,c10_0p2us,483,48300.0,31.28,26.12,/mnt/d/cypx/test2_AL_RL/c10_0p2us.xtc,/mnt/d/cypx/test2_AL_RL/c10_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c01_0p2us,1894,189400.0,31.349999999999998,26.080000000000002,/mnt/d/cypx/test2_AL_RL_rep2/c01_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c01_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c01_0p2us,564,56400.0,31.44,25.979999999999997,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c03_0p2us,1509,150900.0,31.44,26.17,/mnt/d/cypx/test3_Deep_Adaptive/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c03_0p2us.tpr
+Shared by all three,Deep Adaptive,2,test3_Deep_Adaptive_1,c01_0p2us,846,84600.0,31.63,26.03,/mnt/d/cypx/test3_Deep_Adaptive_1/c01_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c01_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c01_0p2us,304,30400.0,31.29,26.09,/mnt/d/cypx/test3_Deep_Adaptive_2/c01_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c01_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c04_0p2us,393,39300.0,31.419999999999998,26.17,/mnt/d/cypx/test1/c04_0p2us.xtc,/mnt/d/cypx/test1/c04_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c11_0p2us,1535,153500.0,31.230000000000004,26.07,/mnt/d/cypx/test1_1/c11_0p2us.xtc,/mnt/d/cypx/test1_1/c11_0p2us.tpr
+Shared by all three,MSM–RMSD,3,test1_2,c04_0p2us,1935,193500.0,31.299999999999997,26.200000000000003,/mnt/d/cypx/test1_2/c04_0p2us.xtc,/mnt/d/cypx/test1_2/c04_0p2us.tpr
+Shared by all three,AL+RL,1,test2_AL_RL,c20_0p2us,132,13200.0,31.61,25.979999999999997,/mnt/d/cypx/test2_AL_RL/c20_0p2us.xtc,/mnt/d/cypx/test2_AL_RL/c20_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c04_0p2us,164,16400.0,31.36,26.200000000000003,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c01_0p2us,741,74100.0,31.53,25.89,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c03_0p2us,1920,192000.0,31.29,26.29,/mnt/d/cypx/test3_Deep_Adaptive/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c03_0p2us.tpr
+Shared by all three,Deep Adaptive,2,test3_Deep_Adaptive_1,c01_0p2us,1999,199900.0,31.240000000000002,26.17,/mnt/d/cypx/test3_Deep_Adaptive_1/c01_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c01_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c01_0p2us,1513,151300.0,31.48,26.009999999999998,/mnt/d/cypx/test3_Deep_Adaptive_2/c01_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c01_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c04_0p2us,403,40300.0,31.490000000000002,26.099999999999998,/mnt/d/cypx/test1/c04_0p2us.xtc,/mnt/d/cypx/test1/c04_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c19_0p2us,1332,133200.0,31.28,25.96,/mnt/d/cypx/test1_1/c19_0p2us.xtc,/mnt/d/cypx/test1_1/c19_0p2us.tpr
+Shared by all three,MSM–RMSD,3,test1_2,c04_0p2us,1936,193600.0,31.32,26.03,/mnt/d/cypx/test1_2/c04_0p2us.xtc,/mnt/d/cypx/test1_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c04_0p2us,302,30200.0,31.38,26.16,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c01_0p2us,1456,145600.0,31.57,26.099999999999998,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,588,58800.0,31.36,26.230000000000004,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,2,test3_Deep_Adaptive_1,c02_0p2us,1151,115100.0,31.77,25.97,/mnt/d/cypx/test3_Deep_Adaptive_1/c02_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c02_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c01_0p2us,1645,164500.0,31.419999999999998,25.950000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c01_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c01_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c04_0p2us,999,99900.0,31.29,25.89,/mnt/d/cypx/test1/c04_0p2us.xtc,/mnt/d/cypx/test1/c04_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c20_0p2us,1215,121500.0,31.29,26.03,/mnt/d/cypx/test1_1/c20_0p2us.xtc,/mnt/d/cypx/test1_1/c20_0p2us.tpr
+Shared by all three,MSM–RMSD,3,test1_2,c11_0p2us,1484,148400.0,31.240000000000002,26.240000000000002,/mnt/d/cypx/test1_2/c11_0p2us.xtc,/mnt/d/cypx/test1_2/c11_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c04_0p2us,303,30300.0,31.269999999999996,26.28,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c01_0p2us,1498,149800.0,31.31,25.990000000000002,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,589,58900.0,31.29,26.18,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,2,test3_Deep_Adaptive_1,c06_0p2us,138,13800.0,31.44,25.89,/mnt/d/cypx/test3_Deep_Adaptive_1/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c01_0p2us,1787,178700.0,31.66,26.05,/mnt/d/cypx/test3_Deep_Adaptive_2/c01_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c01_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c04_0p2us,1070,107000.0,31.259999999999998,26.22,/mnt/d/cypx/test1/c04_0p2us.xtc,/mnt/d/cypx/test1/c04_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c20_0p2us,1238,123800.0,31.73,26.110000000000003,/mnt/d/cypx/test1_1/c20_0p2us.xtc,/mnt/d/cypx/test1_1/c20_0p2us.tpr
+Shared by all three,MSM–RMSD,3,test1_2,c11_0p2us,1510,151000.0,31.43,26.16,/mnt/d/cypx/test1_2/c11_0p2us.xtc,/mnt/d/cypx/test1_2/c11_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c04_0p2us,353,35300.0,31.31,26.33,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c01_0p2us,1733,173300.0,31.269999999999996,25.97,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c01_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,975,97500.0,31.560000000000002,26.04,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,2,test3_Deep_Adaptive_1,c12_0p2us,422,42200.0,31.77,25.9,/mnt/d/cypx/test3_Deep_Adaptive_1/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_1/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,28,2800.0,31.44,26.009999999999998,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c16_0p2us,95,9500.0,31.389999999999997,26.16,/mnt/d/cypx/test1/c16_0p2us.xtc,/mnt/d/cypx/test1/c16_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c20_0p2us,1240,124000.0,31.400000000000002,26.28,/mnt/d/cypx/test1_1/c20_0p2us.xtc,/mnt/d/cypx/test1_1/c20_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c04_0p2us,380,38000.0,31.31,26.299999999999997,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c03_0p2us,34,3400.0,31.44,25.979999999999997,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1351,135100.0,31.25,26.06,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,115,11500.0,31.259999999999998,25.979999999999997,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c16_0p2us,154,15400.0,31.490000000000002,26.009999999999998,/mnt/d/cypx/test1/c16_0p2us.xtc,/mnt/d/cypx/test1/c16_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c20_0p2us,1241,124100.0,31.57,26.12,/mnt/d/cypx/test1_1/c20_0p2us.xtc,/mnt/d/cypx/test1_1/c20_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c04_0p2us,398,39800.0,31.38,26.0,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c04_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c03_0p2us,71,7100.0,31.720000000000002,26.09,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1540,154000.0,31.38,26.06,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,185,18500.0,31.5,26.22,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c16_0p2us,171,17100.0,31.74,25.96,/mnt/d/cypx/test1/c16_0p2us.xtc,/mnt/d/cypx/test1/c16_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c20_0p2us,1244,124400.0,31.669999999999998,25.939999999999998,/mnt/d/cypx/test1_1/c20_0p2us.xtc,/mnt/d/cypx/test1_1/c20_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c06_0p2us,75,7500.0,31.349999999999998,26.22,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c03_0p2us,230,23000.0,31.77,26.009999999999998,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1558,155800.0,31.5,26.04,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,426,42600.0,31.44,26.03,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c16_0p2us,193,19300.0,31.5,25.979999999999997,/mnt/d/cypx/test1/c16_0p2us.xtc,/mnt/d/cypx/test1/c16_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c20_0p2us,1345,134500.0,31.299999999999997,26.06,/mnt/d/cypx/test1_1/c20_0p2us.xtc,/mnt/d/cypx/test1_1/c20_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c06_0p2us,368,36800.0,31.73,26.080000000000002,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c03_0p2us,421,42100.0,31.29,26.150000000000002,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1611,161100.0,31.400000000000002,25.96,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,660,66000.0,31.66,25.97,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c17_0p2us,280,28000.0,31.619999999999997,26.22,/mnt/d/cypx/test1/c17_0p2us.xtc,/mnt/d/cypx/test1/c17_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c20_0p2us,1348,134800.0,31.33,26.05,/mnt/d/cypx/test1_1/c20_0p2us.xtc,/mnt/d/cypx/test1_1/c20_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c06_0p2us,456,45600.0,31.259999999999998,26.03,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c03_0p2us,645,64500.0,31.64,26.13,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1685,168500.0,31.75,26.07,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,725,72500.0,31.299999999999997,25.950000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,MSM–RMSD,1,test1,c17_0p2us,1531,153100.0,31.299999999999997,26.09,/mnt/d/cypx/test1/c17_0p2us.xtc,/mnt/d/cypx/test1/c17_0p2us.tpr
+Shared by all three,MSM–RMSD,2,test1_1,c20_0p2us,1353,135300.0,31.36,26.28,/mnt/d/cypx/test1_1/c20_0p2us.xtc,/mnt/d/cypx/test1_1/c20_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c06_0p2us,612,61200.0,31.349999999999998,26.16,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c03_0p2us,690,69000.0,31.48,26.13,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1817,181700.0,31.5,26.269999999999996,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,773,77300.0,31.38,26.09,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c06_0p2us,648,64800.0,31.33,26.03,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c03_0p2us,1236,123600.0,31.66,26.13,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c03_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1827,182700.0,31.66,25.97,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1364,136400.0,31.269999999999996,26.31,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c06_0p2us,687,68700.0,31.38,26.240000000000002,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c04_0p2us,272,27200.0,31.419999999999998,26.240000000000002,/mnt/d/cypx/test2_AL_RL_rep3/c04_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c04_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c06_0p2us,1851,185100.0,31.299999999999997,26.080000000000002,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1850,185000.0,31.299999999999997,26.16,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c06_0p2us,697,69700.0,31.28,26.05,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c04_0p2us,541,54100.0,31.299999999999997,26.17,/mnt/d/cypx/test2_AL_RL_rep3/c04_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c04_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c07_0p2us,415,41500.0,31.230000000000004,26.0,/mnt/d/cypx/test3_Deep_Adaptive/c07_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c07_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1901,190100.0,31.419999999999998,26.099999999999998,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c06_0p2us,897,89700.0,31.41,26.21,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c06_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c04_0p2us,1263,126300.0,31.299999999999997,25.92,/mnt/d/cypx/test2_AL_RL_rep3/c04_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c04_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c07_0p2us,495,49500.0,31.46,26.22,/mnt/d/cypx/test3_Deep_Adaptive/c07_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c07_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c03_0p2us,1966,196600.0,31.509999999999998,25.96,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c03_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c07_0p2us,1750,175000.0,31.29,25.97,/mnt/d/cypx/test2_AL_RL_rep2/c07_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c07_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c05_0p2us,32,3200.0,31.37,26.05,/mnt/d/cypx/test2_AL_RL_rep3/c05_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c05_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c08_0p2us,1186,118600.0,31.490000000000002,26.0,/mnt/d/cypx/test3_Deep_Adaptive/c08_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,13,1300.0,31.36,25.950000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,115,11500.0,31.31,26.110000000000003,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c05_0p2us,39,3900.0,31.38,25.9,/mnt/d/cypx/test2_AL_RL_rep3/c05_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c05_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c08_0p2us,1208,120800.0,31.45,25.93,/mnt/d/cypx/test3_Deep_Adaptive/c08_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,275,27500.0,31.76,26.009999999999998,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,218,21800.0,31.31,26.31,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c05_0p2us,52,5200.0,31.349999999999998,26.04,/mnt/d/cypx/test2_AL_RL_rep3/c05_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c05_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,138,13800.0,31.720000000000002,26.110000000000003,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,374,37400.0,31.589999999999996,26.150000000000002,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,225,22500.0,31.299999999999997,26.299999999999997,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c05_0p2us,814,81400.0,31.45,26.110000000000003,/mnt/d/cypx/test2_AL_RL_rep3/c05_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c05_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,204,20400.0,31.259999999999998,26.07,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,533,53300.0,31.41,26.06,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,239,23900.0,31.25,26.240000000000002,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c06_0p2us,167,16700.0,31.230000000000004,26.04,/mnt/d/cypx/test2_AL_RL_rep3/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,612,61200.0,31.240000000000002,26.05,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,590,59000.0,31.61,26.18,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,246,24600.0,31.709999999999997,26.21,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c06_0p2us,606,60600.0,31.41,25.9,/mnt/d/cypx/test2_AL_RL_rep3/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,613,61300.0,31.709999999999997,26.21,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,767,76700.0,31.57,25.950000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,253,25300.0,31.31,25.89,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c06_0p2us,615,61500.0,31.43,26.12,/mnt/d/cypx/test2_AL_RL_rep3/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,763,76300.0,31.48,26.009999999999998,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,809,80900.0,31.33,26.240000000000002,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,260,26000.0,31.33,26.240000000000002,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c06_0p2us,661,66100.0,31.33,26.17,/mnt/d/cypx/test2_AL_RL_rep3/c06_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c06_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,1505,150500.0,31.46,25.9,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,862,86200.0,31.41,25.910000000000004,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,261,26100.0,31.269999999999996,26.110000000000003,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,3,300.0,31.7,26.06,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,1564,156400.0,31.240000000000002,26.150000000000002,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,889,88900.0,31.5,26.150000000000002,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,263,26300.0,31.619999999999997,26.0,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,17,1700.0,31.619999999999997,26.200000000000003,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,1740,174000.0,31.54,26.29,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,916,91600.0,31.29,25.92,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,434,43400.0,31.48,26.02,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,25,2500.0,31.589999999999996,26.150000000000002,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c09_0p2us,1870,187000.0,31.400000000000002,25.939999999999998,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c09_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,1000,100000.0,31.240000000000002,26.110000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c11_0p2us,1473,147300.0,31.230000000000004,26.269999999999996,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c11_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,62,6200.0,31.33,25.92,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c10_0p2us,443,44300.0,31.43,25.92,/mnt/d/cypx/test3_Deep_Adaptive/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c10_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,1050,105000.0,31.46,26.14,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c15_0p2us,35,3500.0,31.34,25.9,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,90,9000.0,31.400000000000002,26.0,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,750,75000.0,31.37,26.05,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c04_0p2us,1249,124900.0,31.34,26.06,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c04_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c15_0p2us,41,4100.0,31.28,25.990000000000002,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c15_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,106,10600.0,31.389999999999997,26.05,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1240,124000.0,31.349999999999998,26.25,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c06_0p2us,91,9100.0,31.560000000000002,26.29,/mnt/d/cypx/test3_Deep_Adaptive_2/c06_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c06_0p2us.tpr
+Shared by all three,AL+RL,2,test2_AL_RL_rep2,c17_0p2us,1674,167400.0,31.74,26.0,/mnt/d/cypx/test2_AL_RL_rep2/c17_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep2/c17_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,327,32700.0,31.389999999999997,26.33,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1272,127200.0,31.349999999999998,26.009999999999998,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c07_0p2us,107,10700.0,31.259999999999998,25.950000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,578,57800.0,31.520000000000003,26.09,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1284,128400.0,31.240000000000002,26.13,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c07_0p2us,189,18900.0,31.44,25.9,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,614,61400.0,31.33,26.009999999999998,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1291,129100.0,31.31,25.93,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c07_0p2us,302,30200.0,31.75,25.92,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c07_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,745,74500.0,31.29,26.009999999999998,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1328,132800.0,31.349999999999998,25.93,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,57,5700.0,31.520000000000003,26.02,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c08_0p2us,892,89200.0,31.36,26.21,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c08_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1338,133800.0,31.36,26.14,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,305,30500.0,31.240000000000002,25.93,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c11_0p2us,441,44100.0,31.240000000000002,26.28,/mnt/d/cypx/test2_AL_RL_rep3/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1402,140200.0,31.37,26.150000000000002,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,558,55800.0,31.259999999999998,26.13,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c11_0p2us,469,46900.0,31.46,26.009999999999998,/mnt/d/cypx/test2_AL_RL_rep3/c11_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1467,146700.0,31.37,25.910000000000004,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,716,71600.0,31.33,26.07,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c12_0p2us,110,11000.0,31.5,25.979999999999997,/mnt/d/cypx/test2_AL_RL_rep3/c12_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1469,146900.0,31.74,26.04,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,750,75000.0,31.37,26.099999999999998,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c15_0p2us,293,29300.0,31.25,26.28,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1684,168400.0,31.419999999999998,26.0,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,1726,172600.0,31.240000000000002,26.09,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c15_0p2us,698,69800.0,31.349999999999998,25.89,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1689,168900.0,31.41,25.93,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c10_0p2us,1814,181400.0,31.349999999999998,26.009999999999998,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c10_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c15_0p2us,826,82600.0,31.520000000000003,26.230000000000004,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1820,182000.0,31.34,26.04,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c12_0p2us,40,4000.0,31.269999999999996,25.89,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c15_0p2us,1224,122400.0,31.230000000000004,26.32,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c11_0p2us,1870,187000.0,31.419999999999998,25.910000000000004,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c11_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c12_0p2us,94,9400.0,31.509999999999998,25.93,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c15_0p2us,1284,128400.0,31.25,26.19,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,26,2600.0,31.31,26.240000000000002,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c12_0p2us,127,12700.0,31.400000000000002,25.990000000000002,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c15_0p2us,1313,131300.0,31.28,26.31,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,232,23200.0,31.28,26.0,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c12_0p2us,315,31500.0,31.37,26.150000000000002,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c15_0p2us,1381,138100.0,31.28,26.09,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c15_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,504,50400.0,31.230000000000004,26.09,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c12_0p2us,521,52100.0,31.32,26.14,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c16_0p2us,570,57000.0,31.65,26.05,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,565,56500.0,31.41,26.21,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c12_0p2us,961,96100.0,31.57,26.04,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c12_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c16_0p2us,576,57600.0,31.259999999999998,26.14,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,576,57600.0,31.68,26.09,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c13_0p2us,197,19700.0,31.65,25.97,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c16_0p2us,671,67100.0,31.240000000000002,26.080000000000002,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,578,57800.0,31.520000000000003,26.080000000000002,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c13_0p2us,1079,107900.0,31.73,26.12,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c16_0p2us,893,89300.0,31.31,26.099999999999998,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,579,57900.0,31.31,25.89,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c13_0p2us,1640,164000.0,31.349999999999998,25.939999999999998,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c13_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c16_0p2us,1081,108100.0,31.37,26.150000000000002,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c16_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,631,63100.0,31.66,25.9,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c14_0p2us,30,3000.0,31.259999999999998,25.979999999999997,/mnt/d/cypx/test3_Deep_Adaptive_2/c14_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c14_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c17_0p2us,469,46900.0,31.58,26.0,/mnt/d/cypx/test2_AL_RL_rep3/c17_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c17_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,644,64400.0,31.400000000000002,26.05,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c14_0p2us,1351,135100.0,31.259999999999998,26.200000000000003,/mnt/d/cypx/test3_Deep_Adaptive_2/c14_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c14_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c17_0p2us,539,53900.0,31.490000000000002,25.979999999999997,/mnt/d/cypx/test2_AL_RL_rep3/c17_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c17_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,934,93400.0,31.25,25.97,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c17_0p2us,26,2600.0,31.25,26.14,/mnt/d/cypx/test3_Deep_Adaptive_2/c17_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c17_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c17_0p2us,643,64300.0,31.33,25.990000000000002,/mnt/d/cypx/test2_AL_RL_rep3/c17_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c17_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,1530,153000.0,31.47,26.04,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c17_0p2us,133,13300.0,31.31,25.9,/mnt/d/cypx/test3_Deep_Adaptive_2/c17_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c17_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c17_0p2us,1940,194000.0,31.589999999999996,26.07,/mnt/d/cypx/test2_AL_RL_rep3/c17_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c17_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,1661,166100.0,31.269999999999996,26.03,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,90,9000.0,31.589999999999996,26.16,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c18_0p2us,309,30900.0,31.520000000000003,25.950000000000003,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,1726,172600.0,31.589999999999996,25.96,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,388,38800.0,31.230000000000004,26.18,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c18_0p2us,313,31300.0,31.74,26.05,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,1904,190400.0,31.349999999999998,26.07,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,632,63200.0,31.5,26.259999999999998,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c18_0p2us,361,36100.0,31.400000000000002,25.910000000000004,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c12_0p2us,1924,192400.0,31.549999999999997,25.979999999999997,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c12_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,707,70700.0,31.32,25.89,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c18_0p2us,692,69200.0,31.669999999999998,25.92,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c13_0p2us,20,2000.0,31.389999999999997,25.950000000000003,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,807,80700.0,31.54,25.89,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c18_0p2us,772,77200.0,31.349999999999998,26.16,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c13_0p2us,87,8700.0,31.549999999999997,25.910000000000004,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.tpr
+Shared by all three,Deep Adaptive,3,test3_Deep_Adaptive_2,c19_0p2us,875,87500.0,31.230000000000004,26.02,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive_2/c19_0p2us.tpr
+Shared by all three,AL+RL,3,test2_AL_RL_rep3,c18_0p2us,814,81400.0,31.32,26.32,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.xtc,/mnt/d/cypx/test2_AL_RL_rep3/c18_0p2us.tpr
+Shared by all three,Deep Adaptive,1,test3_Deep_Adaptive,c13_0p2us,993,99300.0,31.41,26.18,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.xtc,/mnt/d/cypx/test3_Deep_Adaptive/c13_0p2us.tpr

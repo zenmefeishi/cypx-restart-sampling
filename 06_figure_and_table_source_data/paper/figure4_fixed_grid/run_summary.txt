@@ -1,0 +1,27 @@
+
+Fixed-grid analysis completed.
+Grid: mouth 24.0–34.0 Å
+      cover 21.0–29.0 Å
+Bins: 18 × 18 = 324
+
+Final-cycle coverage, mean ± SD:
+Random          visited= 35.91 ±  9.01%   robust= 30.04 ±  7.94%
+MSM–RMSD        visited= 43.00 ± 12.76%   robust= 36.63 ± 11.37%
+AL+RL           visited= 36.52 ±  5.99%   robust= 31.38 ±  6.48%
+Deep Adaptive   visited= 36.32 ±  7.04%   robust= 29.94 ±  7.26%
+
+Fraction outside the fixed physical grid:
+Random         rep1: 0.0000%
+Random         rep2: 0.0000%
+Random         rep3: 0.0320%
+MSM–RMSD       rep1: 0.4958%
+MSM–RMSD       rep2: 0.0140%
+MSM–RMSD       rep3: 0.1279%
+AL+RL          rep1: 0.0100%
+AL+RL          rep2: 0.1999%
+AL+RL          rep3: 0.0000%
+Deep Adaptive  rep1: 0.0000%
+Deep Adaptive  rep2: 0.3878%
+Deep Adaptive  rep3: 0.0000%
+
+Outputs written to: paper/figure4_fixed_grid

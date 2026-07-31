@@ -1,0 +1,1 @@
+Figure S4. MSM state-occupancy heatmaps on the discretized CV plane. For each restart-selection strategy, the merged trajectory pool was discretized into 18×18 states on (d_mouth, d_cover). Color intensity reports log10(n_occ+1). Model-informed strategies redistribute sampling compared with uniform random restarts.

@@ -1,0 +1,5 @@
+definition_current,strategy,mean_coverage_percent_current,sd_coverage_percent_current,mean_sparse_discovered_current,replicate_supported_sparse_cells_current,coverage_rank_current,definition_fixed,mean_coverage_percent_fixed,sd_coverage_percent_fixed,mean_sparse_discovered_fixed,replicate_supported_sparse_cells_fixed,coverage_rank_fixed
+d_cover_current_A,Random,0.0,0.0,0.0,0,1,d_cover_fixed_A,0.0,0.0,0.0,0,1
+d_cover_current_A,MSM–RMSD,0.0,0.0,0.0,0,1,d_cover_fixed_A,0.0,0.0,0.0,0,1
+d_cover_current_A,AL+RL,0.0,0.0,0.0,0,1,d_cover_fixed_A,0.0,0.0,0.0,0,1
+d_cover_current_A,Deep Adaptive,0.0,0.0,0.0,0,1,d_cover_fixed_A,0.0,0.0,0.0,0,1

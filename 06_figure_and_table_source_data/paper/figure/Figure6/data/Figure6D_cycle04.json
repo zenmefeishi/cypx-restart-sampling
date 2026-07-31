@@ -1,0 +1,13 @@
+{
+  "cycle": 4,
+  "mode": "exploit",
+  "epsilon": 0.12,
+  "trr": "c01_0p2us.trr",
+  "time_ps": 74152.80789618181,
+  "reward": 0.7982857729372046,
+  "msm": 0.5,
+  "rmsd_min_nm": 0.2473217,
+  "mouth_norm": 0.15968586387392752,
+  "crowded_closed": 0.005795269904317727,
+  "state": 66.0
+}

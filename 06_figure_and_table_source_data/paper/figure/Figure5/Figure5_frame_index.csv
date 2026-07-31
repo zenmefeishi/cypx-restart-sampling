@@ -1,0 +1,5 @@
+panel,strategy,bundle,segment,time_ps,mouth_A,cover_A,fel_min_mouth_A,fel_min_cover_A,trajectory,pdb_path,source_png,note
+A,Random,random,p0_1us,637800.0,29.049999999999997,24.660000000000004,29.041875,24.6588125,p0_1us.xtc,D:\cypx\paper\figure\Figure5\Figure5A.pdb,D:\cypx\paper\figure\Figure5\Figure5_lowestFEL\Fig6_Random_lowestFEL.png,frame nearest merged-pool FEL global minimum
+B,MSM–RMSD,test1,c15_0p2us,600.0,28.79,23.93,28.791375000000002,23.9299375,c15_0p2us.xtc,D:\cypx\paper\figure\Figure5\Figure5B.pdb,D:\cypx\paper\figure\Figure5\Figure5_lowestFEL\Fig6_test1_lowestFEL.png,frame nearest merged-pool FEL global minimum
+C,AL+RL,test2_AL_RL,c02_0p2us,109400.0,29.04,25.7,29.041875,25.7000625,c02_0p2us.xtc,D:\cypx\paper\figure\Figure5\Figure5C.pdb,D:\cypx\paper\figure\Figure5\Figure5_lowestFEL\Fig6_AL_RL_lowestFEL.png,frame nearest merged-pool FEL global minimum
+D,Deep Adaptive,test3_Deep_Adaptive,c06_0p2us,131600.0,30.04,24.660000000000004,30.043875,24.6588125,c06_0p2us.xtc,D:\cypx\paper\figure\Figure5\Figure5D.pdb,D:\cypx\paper\figure\Figure5\Figure5_lowestFEL\Fig6_Deep_Adaptive_lowestFEL.png,frame nearest merged-pool FEL global minimum

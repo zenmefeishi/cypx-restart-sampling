@@ -1,0 +1,25 @@
+open /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/structures/AL_RL_specific.pdb
+delete solvent
+delete ions
+delete H
+hide atoms
+show cartoons
+color #B3B3B3 cartoons
+surface protein
+color white surfaces
+transparency 75 surfaces
+color #1E90FF :55-90 cartoons,surfaces
+color #D81B60 :198-203 cartoons,surfaces
+show :HEM atoms
+show :HEME atoms
+style :HEM stick
+style :HEME stick
+color firebrick :HEM atoms
+color firebrick :HEME atoms
+color red :HEM@FE atoms
+color red :HEME@FE atoms
+set bgColor white
+lighting soft
+view
+save /mnt/d/cypx/paper/figure6D_representative_rare_states_fullmouth/renders/AL_RL_specific.png width 1800 height 1800 supersample 3
+close all

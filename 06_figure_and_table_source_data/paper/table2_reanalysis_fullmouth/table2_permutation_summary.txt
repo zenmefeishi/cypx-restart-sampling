@@ -1,0 +1,77 @@
+Exact permutation analysis for full-mouth Table 2
+==================================================================================
+
+Full-mouth grid input: /mnt/d/cypx/paper/figure3_fixed_grid_fullmouth/figure3_fixedgrid_metrics.csv
+Restart RMSD input: /mnt/d/cypx/paper/figure3_fixed_grid/recalculated_restart_rmsd/restart_rmsd_per_replicate.csv
+
+Figure 3 / Figure 4 coverage cross-check:
+  Maximum absolute replicate-level difference = 0.000000000000 percentage points
+
+Replicate-level observations: 12
+Strategies: 4
+Replicates per strategy: 3
+Exact labelled assignments: 369600
+
+Overall tests:
+
+Final fixed-grid coverage (%)
+  H = 0.743590
+  Asymptotic p = 0.862906
+  Exact permutation p = 0.900584
+  Holm-adjusted exact p across three metrics = 1.000000
+  Exploratory epsilon-squared = 0.000000
+
+Robust sparse-state filling (%)
+  H = 1.067836
+  Asymptotic p = 0.784844
+  Exact permutation p = 0.819675
+  Holm-adjusted exact p across three metrics = 1.000000
+  Exploratory epsilon-squared = 0.000000
+
+Mean cycle-wise minimum restart Cα RMSD (Å)
+  H = 7.461538
+  Asymptotic p = 0.058555
+  Exact permutation p = 0.029286
+  Holm-adjusted exact p across three metrics = 0.087857
+  Exploratory epsilon-squared = 0.557692
+
+Spearman correlations among metrics:
+  Final fixed-grid coverage (%) vs Robust sparse-state filling (%): rho=0.991245, p=0.000000
+  Final fixed-grid coverage (%) vs Mean cycle-wise minimum restart Cα RMSD (Å): rho=0.517483, p=0.084869
+  Robust sparse-state filling (%) vs Mean cycle-wise minimum restart Cα RMSD (Å): rho=0.563924, p=0.056167
+
+Strategy summaries:
+Random
+  Final fixed-grid coverage (%): 37.757202 ± 9.564582; median=35.802469; range=29.320988–48.148148; CV=25.33%
+  Robust sparse-state filling (%): 25.828970 ± 13.756123; median=20.942408; range=15.183246–41.361257; CV=53.26%
+  Mean cycle-wise minimum restart Cα RMSD (Å): 1.573447 ± 0.191524; median=1.575015; range=1.381144–1.764182; CV=12.17%
+MSM–RMSD
+  Final fixed-grid coverage (%): 44.032922 ± 14.562974; median=36.728395; range=34.567901–60.802469; CV=33.07%
+  Robust sparse-state filling (%): 35.951134 ± 20.720905; median=26.701571; range=21.465969–59.685864; CV=57.64%
+  Mean cycle-wise minimum restart Cα RMSD (Å): 1.877936 ± 0.093444; median=1.826287; range=1.821717–1.985804; CV=4.98%
+AL+RL
+  Final fixed-grid coverage (%): 36.625514 ± 5.743837; median=37.345679; range=30.555556–41.975309; CV=15.68%
+  Robust sparse-state filling (%): 26.003490 ± 9.883138; median=28.272251; range=15.183246–34.554974; CV=38.01%
+  Mean cycle-wise minimum restart Cα RMSD (Å): 1.901450 ± 0.154364; median=1.955923; range=1.727235–2.021191; CV=8.12%
+Deep Adaptive
+  Final fixed-grid coverage (%): 36.728395 ± 5.632188; median=33.950617; range=33.024691–43.209877; CV=15.33%
+  Robust sparse-state filling (%): 23.560209 ± 10.588350; median=19.371728; range=15.706806–35.602094; CV=44.94%
+  Mean cycle-wise minimum restart Cα RMSD (Å): 1.685670 ± 0.051628; median=1.707595; range=1.626697–1.722717; CV=3.06%
+
+Recommended main-table rows:
+Random                           | 37.76 ± 9.56       | 1.573 ± 0.192
+MSM–RMSD                         | 44.03 ± 14.56      | 1.878 ± 0.093
+AL+RL                            | 36.63 ± 5.74       | 1.901 ± 0.154
+Deep Adaptive                    | 36.73 ± 5.63       | 1.686 ± 0.052
+Exact permutation p, unadjusted  | 0.9006             | 0.0293
+Holm-adjusted pᵃ                 | 1.0000             | 0.0879
+
+Outputs:
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/table2_replicate_values.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/table2_strategy_summary.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/table2_permutation_results.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/table2_metric_correlations.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/Table2_main_draft.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/Table2_main_word_ready.tsv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/TableS_full_metrics_draft.csv
+/mnt/d/cypx/paper/table2_reanalysis_fullmouth/Table2_footnote_draft.txt

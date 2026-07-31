@@ -1,0 +1,13 @@
+definition_current,strategy,run,n_frames_current,in_grid_fraction_current,robust_cells_current,coverage_percent_current,sparse_discovered_current,definition_fixed,n_frames_fixed,in_grid_fraction_fixed,robust_cells_fixed,coverage_percent_fixed,sparse_discovered_fixed
+d_cover_current_A,Random,random,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,Random,random1,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,Random,random2,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,MSM–RMSD,test1,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,MSM–RMSD,test1_1,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,MSM–RMSD,test1_2,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,AL+RL,test2_AL_RL,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,AL+RL,test2_AL_RL_rep2,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,AL+RL,test2_AL_RL_rep3,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,Deep Adaptive,test3_Deep_Adaptive,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,Deep Adaptive,test3_Deep_Adaptive_1,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0
+d_cover_current_A,Deep Adaptive,test3_Deep_Adaptive_2,8004,0.0,0,0.0,0,d_cover_fixed_A,8004,0.0,0,0.0,0

@@ -1,0 +1,23 @@
+
+Exact Table 2 permutation tests completed.
+==============================================================================
+Exact assignments enumerated: 369600
+
+Final fixed-grid coverage (%)
+  H=1.1538, asymptotic p=0.764094, exact p=0.805649, epsilon²=0.0000
+Robust sparse-state filling (%)
+  H=1.0421, asymptotic p=0.791065, exact p=0.827922, epsilon²=0.0000
+Mean cycle-wise minimum restart Cα RMSD (Å)
+  H=7.4615, asymptotic p=0.058555, exact p=0.029286, epsilon²=0.5577
+
+Metric correlations:
+  rho=0.9597, p=0.000001: Final fixed-grid coverage (%) vs Robust sparse-state filling (%)
+  rho=0.5734, p=0.051266: Final fixed-grid coverage (%) vs Mean cycle-wise minimum restart Cα RMSD (Å)
+  rho=0.5324, p=0.074756: Robust sparse-state filling (%) vs Mean cycle-wise minimum restart Cα RMSD (Å)
+
+Outputs:
+paper/table2_reanalysis/table2_replicate_values.csv
+paper/table2_reanalysis/table2_strategy_summary.csv
+paper/table2_reanalysis/table2_permutation_results.csv
+paper/table2_reanalysis/table2_metric_correlations.csv
+paper/table2_reanalysis/table2_permutation_summary.txt

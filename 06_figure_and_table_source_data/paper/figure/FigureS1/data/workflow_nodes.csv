@@ -1,0 +1,12 @@
+node,x,y
+step4.1,0.1,0.52
+Phase 0,0.26,0.52
+Shared,0.42,0.52
+Trajectory pool,0.64,0.52
+select_frame,0.5,0.72
+md_cycle,0.42,0.18
+fel,0.82,0.18
+strategy_Random,0.22,0.86
+strategy_MSM–RMSD,0.4,0.86
+strategy_AL+RL,0.58,0.86
+strategy_Deep_Adaptive,0.76,0.86

@@ -1,0 +1,30 @@
+Separate smooth Figure 2 panels
+========================================================================
+Occupancy input: /mnt/d/cypx/paper/figure2_fixed_grid_occupancy/figure2_occupancy_grids.npz
+Baseline FEL input: /mnt/d/cypx/paper/figure2_fixed_grid_occupancy_fel/baseline/Shared_baseline_FEL.npz
+Original grid: 18 x 18
+Smoothing sigma: 1.0 bins
+Support threshold: 0.04
+Upsampling factor: 10
+
+Outputs:
+  Random:
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2A_Random.png
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2A_Random.svg
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2A_Random.pdf
+  MSM–RMSD:
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2B_MSM_RMSD.png
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2B_MSM_RMSD.svg
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2B_MSM_RMSD.pdf
+  AL+RL:
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2C_AL_RL.png
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2C_AL_RL.svg
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2C_AL_RL.pdf
+  Deep Adaptive:
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2D_Deep_Adaptive.png
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2D_Deep_Adaptive.svg
+    /mnt/d/cypx/paper/figure2_individual_smooth_panels/Figure2D_Deep_Adaptive.pdf
+
+Colored field: relative -kBT ln(P/Pmax) from three-replicate mean empirical occupancy.
+Dashed contours: shared baseline FEL at 2, 4, 6, and 8 kJ/mol.
+Interpretation: sampling landscape, not equilibrium FEL.

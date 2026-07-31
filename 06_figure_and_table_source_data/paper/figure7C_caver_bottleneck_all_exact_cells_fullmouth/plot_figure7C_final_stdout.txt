@@ -1,0 +1,17 @@
+[INFO] Loading completed Figure 7C CSV files.
+[INFO] Directory: /mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth
+[INFO] Bottleneck mode: detected-only-recomputed
+
+Figure 7C dual-metric forest plot completed.
+========================================================================================
+Baseline bottleneck: median=1.0039 Å; IQR=0.9684–1.0461 Å; p95=1.0858 Å
+Baseline tunnel detection fraction: 0.7567
+Rare-state tunnel detection fraction: 0.8757
+Cells above baseline bottleneck p95: 0/32
+
+Outputs:
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_dual_metric_forest_fullmouth_final.png
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_dual_metric_forest_fullmouth_final.svg
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_dual_metric_forest_fullmouth_final.pdf
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_dual_metric_plot_values_final.csv
+/mnt/d/cypx/paper/figure7C_caver_bottleneck_all_exact_cells_fullmouth/Figure7C_dual_metric_summary_final.txt

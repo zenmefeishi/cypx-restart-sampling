@@ -1,0 +1,70 @@
+Figure 7A — all exact Figure 6C cells: cell-level nearest-baseline Cα RMSD
+================================================================================================
+
+Analysis hierarchy:
+  frame RMSD -> supporting-run median -> strategy median -> cell median
+
+Figure 6C cells analyzed: 32
+Decorrelated trajectory frames analyzed: 1134
+Supporting run×cell observations: 105
+Supporting strategy×cell observations: 48
+
+Baseline internal control:
+  median = 1.0431 Å
+  IQR = 0.9779–1.1340 Å
+  95th percentile = 1.2609 Å
+
+Cells above the baseline internal-control 95th percentile: 32/32
+
+MSM–RMSD only
+-------------
+  n_cells = 9
+  median cell RMSD = 2.5059 Å
+  range = 1.8418–2.8287 Å
+  cells above baseline p95 = 9/9
+
+AL+RL only
+----------
+  n_cells = 1
+  median cell RMSD = 2.4258 Å
+  range = 2.4258–2.4258 Å
+  cells above baseline p95 = 1/1
+
+Deep Adaptive only
+------------------
+  n_cells = 8
+  median cell RMSD = 2.0034 Å
+  range = 1.8313–2.2616 Å
+  cells above baseline p95 = 8/8
+
+MSM–RMSD + AL+RL only
+---------------------
+  n_cells = 11
+  median cell RMSD = 2.3552 Å
+  range = 1.9558–2.5765 Å
+  cells above baseline p95 = 11/11
+
+AL+RL + Deep Adaptive only
+--------------------------
+  n_cells = 1
+  median cell RMSD = 1.7300 Å
+  range = 1.7300–1.7300 Å
+  cells above baseline p95 = 1/1
+
+All three
+---------
+  n_cells = 2
+  median cell RMSD = 1.8230 Å
+  range = 1.7449–1.9011 Å
+  cells above baseline p95 = 2/2
+
+Figure outputs:
+  /mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_all_exact_cells_cell_level_rmsd_fullmouth.png
+  /mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_all_exact_cells_cell_level_rmsd_fullmouth.svg
+  /mnt/d/cypx/paper/figure7A_all_exact_cells_cell_level_rmsd_fullmouth/Figure7A_all_exact_cells_cell_level_rmsd_fullmouth.pdf
+
+Interpretation note:
+  Each plotted point is one Figure 6C grid cell, not one trajectory frame.
+  Pairwise/all-three cells use equal strategy weighting after equal run weighting.
+  The plot is therefore not dominated by high-occupancy cells or by strategies
+  contributing more raw frames.

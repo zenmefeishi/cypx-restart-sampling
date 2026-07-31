@@ -1,0 +1,5 @@
+Table S2. Overall statistical comparison of final fixed-grid coverage, robust sparse-state filling, and restart-structure novelty across the four restart-selection strategies.
+Kruskal–Wallis statistics were calculated from the 12 replicate-level observations, comprising three stochastic replicates for each of four strategies. Exact permutation p-values were obtained by enumerating all 369,600 labelled assignments of the 12 observations to four groups of three. ᵃHolm adjustment was performed across the three exploratory metrics. Exploratory ε² was truncated at zero when the conventional estimator yielded a negative value.
+
+Table S3. Spearman rank correlations among replicate-level fixed-grid coverage, robust sparse-state filling, and restart-structure novelty.
+Correlations were calculated across all 12 stochastic replicates. The coefficients describe associations among exploration metrics and should not be interpreted as causal relationships. No multiplicity adjustment was applied to these descriptive correlation analyses.

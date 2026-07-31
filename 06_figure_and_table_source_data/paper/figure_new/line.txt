@@ -1,0 +1,18 @@
+补figure1研究问题 + matched-budget 比较框架
+Figure 1：系统定义 + 构象坐标
+Figure 2：四种策略的构象景观分布
+Figure 3：探索广度与结构新颖性的策略偏好
+Figure 3A：稀疏状态填充—结构新颖性权衡
+Figure 3B：逐循环 restart 新颖性热图
+Figure 4：网格覆盖随计算预算的增长
+Figure 4A：累计覆盖曲线
+Figure 4B：cycle 10 与 cycle 20 的阶段性比较
+Figure 5：景观最小值/代表构象/结构可视化
+Figure 6A：定义 baseline pooled robust support 内部的 sparse vs robust
+Figure 6B：四种策略中，哪些 baseline-sparse cells 被重复发现
+Figure 6C：这些的格子之间的交集结构
+Figure 6D：从这些 exact classes 里选代表结构（可展示构象）
+Figure 7：这些稀有状态到底是不是“真有意义”
+Figure 7A：全局 core-aligned Cα RMSD
+Figure 7B：mouth / cover 局部 RMSD
+Figure 7C：通道 bottleneck + tunnel detection fraction

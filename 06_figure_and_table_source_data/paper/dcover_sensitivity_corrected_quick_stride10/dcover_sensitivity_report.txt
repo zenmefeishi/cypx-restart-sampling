@@ -1,0 +1,40 @@
+Corrected CypX d_cover sensitivity analysis
+========================================================================
+Mode: quick
+Stride: 10
+Frames: 10649
+
+Selection source:
+  PROA.itp one-based atom numbers converted to zero-based indices
+  Mouth Cα count: 23
+  Cover Cα count: 6
+  Core Cα count:  351
+
+Coordinate ranges:
+  d_mouth: 26.4119–33.4399 Å
+  d_cover current: 21.0992–29.9475 Å
+  d_cover fixed: 21.8717–28.5578 Å
+  Current in-grid fraction: 0.999249
+  Fixed in-grid fraction:   1.000000
+
+Frame-level agreement:
+  Pearson r:     0.607437
+  Spearman rho:  0.581293
+  Median |delta|: 0.620772 Å
+  P95 |delta|:    1.567697 Å
+
+Coverage-rank Spearman rho: 0.39999999999999997
+
+Strategy coverage comparison:
+definition_current      strategy  mean_coverage_percent_current  sd_coverage_percent_current  mean_in_grid_fraction_current  mean_sparse_discovered_current  replicate_supported_sparse_cells_current  coverage_rank_current definition_fixed  mean_coverage_percent_fixed  sd_coverage_percent_fixed  mean_in_grid_fraction_fixed  mean_sparse_discovered_fixed  replicate_supported_sparse_cells_fixed  coverage_rank_fixed
+ d_cover_current_A        Random                      14.300412                     3.908111                       1.000000                       20.666667                                        13                    1.0  d_cover_fixed_A                    11.111111                   3.638835                          1.0                     11.333333                                       1                  2.0
+ d_cover_current_A      MSM–RMSD                      12.757202                     4.190414                       1.000000                       17.000000                                        18                    3.0  d_cover_fixed_A                    12.757202                   4.258066                          1.0                     16.666667                                      16                  1.0
+ d_cover_current_A         AL+RL                      13.374486                     3.834289                       0.996683                       21.000000                                        12                    2.0  d_cover_fixed_A                    10.905350                   2.189691                          1.0                     11.333333                                       9                  3.0
+ d_cover_current_A Deep Adaptive                      11.316872                     0.992145                       1.000000                       18.666667                                        14                    4.0  d_cover_fixed_A                     9.979424                   0.471458                          1.0                     10.666667                                      10                  4.0
+
+Replicate-supported baseline-sparse overlap:
+     strategy  current_supported_cells  fixed_supported_cells  shared_cells  union_cells  jaccard                                 current_only                          fixed_only                      shared
+       Random                       13                      1             0           14 0.000000 44;62;64;81;82;96;99;100;118;119;137;138;155                                 226                            
+     MSM–RMSD                       18                     16             7           27 0.259259         59;77;78;79;80;81;99;100;118;137;150 131;149;167;168;187;225;226;243;244   95;96;113;114;132;205;224
+        AL+RL                       12                      9             6           15 0.400000                        63;80;118;137;155;174                         210;226;227       81;99;100;119;156;192
+Deep Adaptive                       14                     10             7           17 0.411765                   99;100;118;120;137;155;174                         139;176;210 119;138;156;157;175;192;193

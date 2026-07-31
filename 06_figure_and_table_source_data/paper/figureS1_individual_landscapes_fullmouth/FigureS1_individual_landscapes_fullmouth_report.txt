@@ -1,0 +1,19 @@
+Figure S1 full-mouth individual landscapes
+==================================================================================
+Grid: 65 x 65; d_mouth=24.0-34.0 Å; d_cover=21.0-29.0 Å
+Gaussian smoothing sigma: 1.6
+Mask threshold: 0.040 of smoothed Pmax
+Temperature: 310.0 K
+
+Random         rep1: run=random; frames=50021; in-grid=50021; out-grid=0.0000%
+Random         rep2: run=random1; frames=50021; in-grid=50021; out-grid=0.0000%
+Random         rep3: run=random2; frames=50021; in-grid=50005; out-grid=0.0320%
+MSM–RMSD       rep1: run=test1; frames=50021; in-grid=49838; out-grid=0.3658%
+MSM–RMSD       rep2: run=test1_1; frames=50021; in-grid=50014; out-grid=0.0140%
+MSM–RMSD       rep3: run=test1_2; frames=50021; in-grid=49957; out-grid=0.1279%
+AL+RL          rep1: run=test2_AL_RL; frames=50021; in-grid=50016; out-grid=0.0100%
+AL+RL          rep2: run=test2_AL_RL_rep2; frames=50021; in-grid=49921; out-grid=0.1999%
+AL+RL          rep3: run=test2_AL_RL_rep3; frames=50021; in-grid=50021; out-grid=0.0000%
+Deep Adaptive  rep1: run=test3_Deep_Adaptive; frames=50021; in-grid=50021; out-grid=0.0000%
+Deep Adaptive  rep2: run=test3_Deep_Adaptive_1; frames=50021; in-grid=49740; out-grid=0.5618%
+Deep Adaptive  rep3: run=test3_Deep_Adaptive_2; frames=50021; in-grid=50021; out-grid=0.0000%

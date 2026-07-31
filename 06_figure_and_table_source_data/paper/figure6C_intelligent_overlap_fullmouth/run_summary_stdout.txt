@@ -1,0 +1,26 @@
+
+Building Figure 6C: intelligent-strategy overlap and specificity
+==================================================================================
+Union of intelligent discovery sets: 32 cells
+
+MSM–RMSD set size: 22
+AL+RL set size: 15
+Deep Adaptive set size: 11
+
+Nonzero exact intersections:
+  MSM–RMSD ∩ AL+RL: 11
+  MSM–RMSD only: 9
+  Deep Adaptive only: 8
+  All three: 2
+  AL+RL ∩ Deep Adaptive: 1
+  AL+RL only: 1
+
+Outputs:
+/mnt/d/cypx/paper/figure6C_intelligent_overlap_fullmouth/Figure6C_intelligent_overlap_upset_fullmouth.png
+/mnt/d/cypx/paper/figure6C_intelligent_overlap_fullmouth/Figure6C_intelligent_overlap_upset_fullmouth.svg
+/mnt/d/cypx/paper/figure6C_intelligent_overlap_fullmouth/Figure6C_intelligent_overlap_upset_fullmouth.pdf
+/mnt/d/cypx/paper/figure6C_intelligent_overlap_fullmouth/Figure6C_intersection_cells_fullmouth.csv
+/mnt/d/cypx/paper/figure6C_intelligent_overlap_fullmouth/Figure6C_intersection_summary_fullmouth.csv
+/mnt/d/cypx/paper/figure6C_intelligent_overlap_fullmouth/Figure6C_set_summary_fullmouth.csv
+/mnt/d/cypx/paper/figure6C_intelligent_overlap_fullmouth/Figure6C_jaccard_matrix_fullmouth.csv
+/mnt/d/cypx/paper/figure6C_intelligent_overlap_fullmouth/Figure6C_summary_fullmouth.txt

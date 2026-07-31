@@ -1,0 +1,5 @@
+definition_current,strategy,mean_coverage_percent_current,sd_coverage_percent_current,mean_in_grid_fraction_current,mean_sparse_discovered_current,replicate_supported_sparse_cells_current,coverage_rank_current,definition_fixed,mean_coverage_percent_fixed,sd_coverage_percent_fixed,mean_in_grid_fraction_fixed,mean_sparse_discovered_fixed,replicate_supported_sparse_cells_fixed,coverage_rank_fixed
+d_cover_current_A,Random,14.300411522633745,3.9081110932556755,1.0,20.666666666666668,13,1.0,d_cover_fixed_A,11.111111111111112,3.638835223009752,1.0,11.333333333333334,1,2.0
+d_cover_current_A,MSM–RMSD,12.757201646090536,4.190413961814053,1.0,17.0,18,3.0,d_cover_fixed_A,12.757201646090536,4.258066272957793,1.0,16.666666666666668,16,1.0
+d_cover_current_A,AL+RL,13.37448559670782,3.8342891262518974,0.9966832504145936,21.0,12,2.0,d_cover_fixed_A,10.905349794238683,2.1896910137646874,1.0,11.333333333333334,9,3.0
+d_cover_current_A,Deep Adaptive,11.31687242798354,0.9921451400198512,1.0,18.666666666666668,14,4.0,d_cover_fixed_A,9.979423868312757,0.4714584048308477,1.0,10.666666666666666,10,4.0

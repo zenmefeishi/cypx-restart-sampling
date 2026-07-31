@@ -1,0 +1,82 @@
+{
+  "source": "picks_jsonl",
+  "per_cycle": [
+    {
+      "cycle": 2,
+      "min_rmsd_nm": 0.3924561
+    },
+    {
+      "cycle": 3,
+      "min_rmsd_nm": 0.262325
+    },
+    {
+      "cycle": 4,
+      "min_rmsd_nm": 0.2035066
+    },
+    {
+      "cycle": 5,
+      "min_rmsd_nm": 0.1920247
+    },
+    {
+      "cycle": 6,
+      "min_rmsd_nm": 0.1819476
+    },
+    {
+      "cycle": 7,
+      "min_rmsd_nm": 0.172476
+    },
+    {
+      "cycle": 8,
+      "min_rmsd_nm": 0.1684017
+    },
+    {
+      "cycle": 9,
+      "min_rmsd_nm": 0.1687777
+    },
+    {
+      "cycle": 10,
+      "min_rmsd_nm": 0.1690967
+    },
+    {
+      "cycle": 11,
+      "min_rmsd_nm": 0.1673764
+    },
+    {
+      "cycle": 12,
+      "min_rmsd_nm": 0.1959991
+    },
+    {
+      "cycle": 13,
+      "min_rmsd_nm": 0.1513646
+    },
+    {
+      "cycle": 14,
+      "min_rmsd_nm": 0.1378933
+    },
+    {
+      "cycle": 15,
+      "min_rmsd_nm": 0.2582328
+    },
+    {
+      "cycle": 16,
+      "min_rmsd_nm": 0.2240343
+    },
+    {
+      "cycle": 17,
+      "min_rmsd_nm": 0.1460702
+    },
+    {
+      "cycle": 18,
+      "min_rmsd_nm": 0.1560737
+    },
+    {
+      "cycle": 19,
+      "min_rmsd_nm": 0.2950412
+    },
+    {
+      "cycle": 20,
+      "min_rmsd_nm": 0.1898219
+    }
+  ],
+  "mean_min_rmsd_nm": 0.20173261052631578
+}

@@ -1,0 +1,13 @@
+Full-mouth Figure 4 cumulative coverage completed.
+============================================================================
+Grid: 18 x 18; d_mouth=24.0-34.0 Å; d_cover=21.0-29.0 Å
+
+Cycle 20 visited coverage, mean ± SD:
+Random         37.76 ± 9.56%
+MSM–RMSD       44.03 ± 14.56%
+AL+RL          36.63 ± 5.74%
+Deep Adaptive  36.73 ± 5.63%
+
+Outputs:
+/mnt/d/cypx/paper/figure4_fixed_grid_fullmouth/fixed_grid_cycle_coverage.csv
+/mnt/d/cypx/paper/figure4_fixed_grid_fullmouth/fixed_grid_cycle_coverage_summary.csv

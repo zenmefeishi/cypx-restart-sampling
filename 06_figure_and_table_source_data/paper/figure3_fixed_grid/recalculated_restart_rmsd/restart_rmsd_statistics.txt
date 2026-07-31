@@ -1,0 +1,18 @@
+Recalculated restart C-alpha RMSD novelty
+========================================================================
+
+Definition:
+For cycles 2-20, each restart structure was fitted to every
+previously selected restart structure using 380 protein C-alpha
+atoms. The minimum fitted RMSD was retained.
+
+Statistical unit: replicate-level mean of 19 minimum-RMSD values.
+
+Random         0.157345 ± 0.019152 nm (n=3)
+MSM–RMSD       0.187794 ± 0.009344 nm (n=3)
+AL+RL          0.190145 ± 0.015436 nm (n=3)
+Deep Adaptive  0.168567 ± 0.005163 nm (n=3)
+
+Kruskal-Wallis test across four strategies:
+H=7.461538
+p=0.058555
