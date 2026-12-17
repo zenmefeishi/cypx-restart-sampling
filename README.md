@@ -13,6 +13,13 @@ supporting the CypX restart-sampling benchmark.
 
 2. `02_final_analysis_scripts`
    - Final scripts used to generate manuscript figures and statistics
+   - Figure 5E is drawn by `make_figure5E_from_original_coverage.py`
+   - The submitted local mouth/cover panel is drawn by
+     `make_figure7B_all_exact_cells_local_rmsd_fullmouth.py`
+   - `contact_pca_highdim_revision.py` refits the 7,413-feature contact PCA
+     and repeats the cluster-coverage analysis at 50%, 70%, 80%, and 90%
+     cumulative variance. It needs the original `contact_features.float32.mmap`,
+     which is not in this repository because of its size.
 
 3. `03_restart_selection_records`
    - Machine-readable restart-selection and run-summary records
